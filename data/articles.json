@@ -1,45 +1,9 @@
 {
- "updated": "2026-12-14T08:00:23.971886+00:00",
+ "updated": "2026-12-14T08:08:16.315088+00:00",
  "countries": {
   "us": {
    "name": "미국",
    "articles": [
-    {
-     "title": "동원F&B, 인플루언서 김무비와 붓기 관리 제품 출시…이너뷰티 시장 공략",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rQjZnNjRCMGpmU21HdVp0ODloRk9pRVN3Vzc4b0xPdnBIU0VacGNHWmphMG16UTh4OXV1ZGk3OUVOU0hkNm90N1JkY0V2aEdTbnhzc1BOMFVTMXAxQzlMSVhwblQ?oc=5",
-     "source": "PRESS9",
-     "date": "2026-12-13T23:58:29+00:00"
-    },
-    {
-     "title": "7 Foods High in Collagen",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96b1pzVG1QZndzcGlxb2JxRW5hZVVLRmpSakNJd1RTVmhJSTVWZUJyTmJkLXNsc2tJaFViU21JV1dOTTVHQXNSLWtvZTFwOW1hS01XOXBmbmZkdFVuSF9uNjBXNDk5WFZZbjhBckZFcDhPMXpJWU5Z?oc=5",
-     "source": "GoodRx",
-     "date": "2026-12-11T17:38:08+00:00"
-    },
-    {
-     "title": "Meet the collagen-packed drink that tastes like a summer mocktail",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSlpfQWlxeWFJZm5xUC1QZVRZZkhHQVREbUdWQXF0MkVYTDJ4WV90NEtMSVVfMEp5ODg5Nm9PTzZqbkliYlBkLV9hS0k4a3F3d3J1TDlkcWEzOEEyQ3lreTRkTExjczlGNHA5VDFqOWtNcnlEdV9FMkl0UVpPU0JESWxET2hkYUJyTEhnUC11RURFa2VzM2J2MUl4TzV0U2JEa1g3SUo2MWR6Z2hsTzQtRjFVY9IBuAFBVV95cUxQaUNBVVpTSy1ZWlFRaGtpVVlpenNwUFY2ZFhSZ1EzWDVzcmxuVEhjN1c0bks0dkFIMWpzN0pMT1Jvdk9ZQkZLVUNYREh1bko0SWNrQl9DTlFfTGRmWlQyMWN2QnFPMlRlbHFFcFFIV2MzeUFMTnd6enFtbGFXY0ozZHZ4UU01RUFSaGtYaUV5bk5tZkFBMnNkeUY3cXlhWXhlenk0eUZJdHp5WXpnSlRLbzlnTWVKRExZ?oc=5",
-     "source": "News.com.au",
-     "date": "2026-12-10T08:00:00+00:00"
-    },
-    {
-     "title": "The Collagen Co promo codes, coupons, and deals for December 2026",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAxQUhxNERyRlJXLTUwdjl1VnlqMDNLZEt3RjJ0LVFrd0YwbUl6RU5uZUEzSUdjc00tU3FHSUhuSEt3Vk5hRlF6NlJxOGNldl9oSlIzU2c4c1lEUQ?oc=5",
-     "source": "USA Today",
-     "date": "2026-12-09T13:18:00+00:00"
-    },
-    {
-     "title": "Dermatologists Say This Is the Only Way to Boost Collagen",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRy15M1pYajZfLUlxME9XMXhuSGFhOWtOcHJlZVBwNHBTdXZ3Y1FBaDlRVzBTZEVyYi1aYWJDT1BPYkVKQmp0Yy1vcmxuSjNkSDhpNXp2ZkpaR241aWdlNWRpbEF6WkwtX2pfMjZSd0tScXE5MExyMUJtYVh5RHZkRzdVX0FyMFVJX3ZjV3IxQQ?oc=5",
-     "source": "Good Housekeeping",
-     "date": "2026-12-09T08:00:00+00:00"
-    },
-    {
-     "title": "How this nutricosmetics brand defied expectations in social commerce",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc1VNVXRtV3lhRC1rLWxhTUVPcWRFSUNjWDVDeV9YRXdUSHBJazZkXzB4c1dEZ3Vkc05SMndTWDlUWEprYkMxcElEeFVvVHFvNTVGS2h0MVIxd0cxWXBSdTdaejNDU1FhcnRFcHJIYllOUUw2dW1vc3R4anVQMWdtLXVOZmJHN09hd1VaMF9WZmN0b0I0SDlWcVFRQ1JHdw?oc=5",
-     "source": "Manila Bulletin",
-     "date": "2026-12-04T08:00:00+00:00"
-    },
     {
      "title": "Mediterranean Citrus Nutricosmetic Complex Market to Reach USD 433.80 Million by 2036 at 8.6% CAGR, Reports FMI",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1lQU2I2V2RGRHBkbTJIYTJJSUhBOWZZQ29na21RRGE4cFRsc2N4TG1tTkVuU1laRHE4d25xZndpVU5KQkVzUmhPT0xFbmVXT0xEZGZJTHQ5NDhFSFhiRGZUM2JRRGg2VTVBNDFIa1NVZkZKd0txblZCMDBZQlpSYUNUb1poRm84ZnRBb3M2Z05LVmN1dHdJZHM2emh6YlE?oc=5",
@@ -51,18 +15,6 @@
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUE9hX0FhREstZWhEY2JDLUxDRmw0LTVsUEpjU0Y3OHVZQkFzdmNXbVpOTy1XNTRjdFVQVUV1OXZFT2dBaDRJTThrMXBLazBfYmw1MVJVb1ZBak90UW9Xb3lwRjBVc1RQdEZxd0cxS3FmczZmRGd4TExrZ3hoZmNIMnU3ODJkOHNTbFZwOWlBTmlVSzFwQVAwNzQtTGhxVUpFbno1Zk5pZ0RuUUk?oc=5",
      "source": "Personal Care Insights",
      "date": "2026-11-30T15:16:08+00:00"
-    },
-    {
-     "title": "Beauty drinks: Can collagen and functional beverages turn wellness into a daily habit?",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOXzJOU1Z1VFV1WHZMWlMtazRvMzAta3hsRmIxanlkY2plT21lVnVlODBCZUhvMGk1b1VOeDFRS09TSWtNWHFVWEVWb3A1aXA0Q2lrbF9kZ3F1RDVTUXo3OVFRMHFBdlN4TjhoQzN0TFUtY24tZzZWWEtUQ0k0X1Y2cHZ1TG0tSTBHRkpFdDA5N0w0VV80SDBtaE9QbXhGQQ?oc=5",
-     "source": "SIAL Network",
-     "date": "2026-11-30T08:00:00+00:00"
-    },
-    {
-     "title": "Drinking Collagen For Glowing Skin? New Study Raises Questions About Its Anti-Ageing Benefits",
-     "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxObmlFdnVEZm1FRDljU0pES1AwaGVLRklUNkY0cS03ZWxTMnlicDZGRE1iWTVtZWp1VHlmWGMtTHZjMHlORXdXSTFRcVl0c0ktRENkOWlFbGJSOGl5MXAxcEcyZkgweGI5SDd3S0djYU9PZFdhZVZLUjNpOWsxdHFNa3Jxb0NWeWk0Z2xwZkZRamx2eEU2ZTdkMGdlbkhOWWlOa2xTbGlGZkU1OFFnbmZzeWNielhiUksybGhvVzNqdDQ5cU5NT1lhNGdWTG12TFo4N0w4eWJlbTljNE1pUlVzSlJONmZKU0RPek1jOEhqN3BGaFRFNmFSU01URjBQZ9IBgwJBVV95cUxQaXFnbWF0UnpmcTZHVElYaE41aFVqeXJfaGxkanZlUVJjM1M3MmdtTC1iTGJpOFE5WjdCWTdxb0Y3MzVqajk5eUVzb0FpY0s0dWs2WEpPWGlFVExvclUtQVI2MEN0OEkzeXduVWhtUDNVWURTcC1ocGZtcU5kZnR3VFBySDhDOGszblpTWDRTZTRIVWVTN09rT3hPXy10dlp5V3hTdU9lUXE1U0FoQ2dCRXpvdjhpVl9yRmRQVUtmWDlQNXI2Rkk4ZDN5LVoxYmdoQjViQ0M1N25LMDNocVBYakFCNFBxVTkwV0h2blpWbm8zTl9Ldk9fY1JwYnFReW5TWE1J?oc=5",
-     "source": "News18",
-     "date": "2026-11-27T08:00:00+00:00"
     },
     {
      "title": "Beauty-from-within to inside-out healthy ageing: New CaroRite study broadens the science of nutricosmetics",
@@ -83,76 +35,10 @@
      "date": "2026-11-25T08:00:00+00:00"
     },
     {
-     "title": "에이피알 메디큐브, 콜라겐 스킨케어 1억개 판매...미국·일본·유럽서 성장",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1WFJUTWpxTi1ob2VGdS0tcmxwV001cnBTUUx3RjJMbEJPM090NHNobmZBVWk2MGhwSjgtY3lQQkZiaEtrQzFZMUFHS0Jsc3ZEVEJrbTA3UUw3eWNZbmYwb2VHc3BwV3ZjNmhZajZJS2pHT3hXVUFz?oc=5",
-     "source": "하이뉴스",
-     "date": "2026-11-24T08:00:00+00:00"
-    },
-    {
-     "title": "에이피알 메디큐브, 콜라겐 스킨케어 글로벌 1억개 판매…해외 비중 80% 이상",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84d1JQZnJRVlJPQkdfWWpvZi1BMVVsaXhiYUhaQUE4WmEzSU90ei1PTTUzLVg1ejB4UThsYTlVUG1NampfXzdGZW53d3djazA1NUpjRlZR?oc=5",
-     "source": "피앤피뉴스",
-     "date": "2026-11-24T08:00:00+00:00"
-    },
-    {
-     "title": "에이피알, 메디큐브 콜라겐 스킨케어 글로벌 누적 판매 1억 개 돌파",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fNGlOWnJWdHZvTWszU2ppVGtMOTVETFlSYW9md0lTb0s2VEMzVVpUeW1nX0tQQkw3VllQWFhfVUoxb29BMU5lMlRxR0Y4REVhUnVnV05uWkVJVHFmRXRYZUtaclBPOHZpYmc?oc=5",
-     "source": "컨슈머타임스",
-     "date": "2026-11-24T01:15:25+00:00"
-    },
-    {
-     "title": "바르는 K뷰티 넘어 ‘먹는 뷰티’로…푸드올로지, 美 울타 뷰티 입점",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JVER4R1JvRC00Y0VvcjZhRnBXZGNhUkF6QzZmUVAtb1hxYVZUVVBIdXM0UkFzOFFYd3g4UGRabmpBUmRfV2g4ZWx3LUVPUXhUMExmcDN0bjBMYzlCTGs0QTYtcWpPY3Q4WWJVWHd1Nzd1MllILXfSAWZBVV95cUxPTFgtQmNHeGNYb1dRWTZHSFJ0b1VKNktTdmxWdFNGNlQ0S2Rkam1LcDFpeGh3dGFLRlB3Yzc1bGpPOU9oME5lRTNxTW5sNGo2XzFyUWtQb1VlR1BkSzc1TGJLS1dsMVE?oc=5",
-     "source": "동아일보",
-     "date": "2026-11-23T08:00:00+00:00"
-    },
-    {
-     "title": "푸드올로지, 美 울타 뷰티 입점 기념 행사…K-이너뷰티 알린다",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xaURHR29mRzhNMF9BZXhWYzRBMTFzOUJvQjFfaUtnOWcwVTN2MW5vRXVDQkQ4TzhvUWpLQUlja0xkOVhZcnFma3cwWDJGa2tRSnNoM1FHWC1vVUw5ME8tMjdjbmVjQQ?oc=5",
-     "source": "푸드투데이",
-     "date": "2026-11-22T22:56:37+00:00"
-    },
-    {
-     "title": "Are Your Patients Expecting Too Much From Collagen?",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT3JFem1WaVZNOWpTeHZ4d01nc2wwMzVpQ2lVdnRiS2hqNmJ1ZUxLYW0zOVJMLUtKb1YyTmc2Vk5VTFg4a1lvRGtxWjBFNlBJVTVWdTN4dDN4ZzhXb3haWkhZUXY3NXdIYXJhWGhYaVNXSEZ6TEJibVNQY0pGNy1GN1BKbUlrMEtpcVpmdUkxbW5Qdmgy?oc=5",
-     "source": "Verywell Health",
-     "date": "2026-11-21T08:00:00+00:00"
-    },
-    {
      "title": "Inner beauty: The best hair and nail supplements for women",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdEQ0SmlCbVlRY2ZxSHJJNlNYOE5NTXV4cHdlRE8tQXlJaWJOMVBTSVB5amI3SWJERlNYOEkzRlB6WEVwNEJCVVozN1FHTXFrT1M5YVk4aU96UGI4R25pQ0tCcmV0RTNsaUdLNk9rNFl6ZDBWRVJsbEdGYkliV3Z1Q01ReDdJYWRNVFllYVF3?oc=5",
      "source": "Luxury London",
      "date": "2026-11-19T08:00:00+00:00"
-    },
-    {
-     "title": "11 Of The Best Collagen Supplements For 2026, As Recommended By Experts And Editors",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9kVHhfX0tCZW1xV0xENU82Ym13Tmk1Q05EX0JhTlZQeVVnMTdidmJfNV9Zam5kN3JYUlNVdjROakNhTmVTb1RWVzl5ZE1MX0ZvbkZXZlJLMy1aVWtnSlA5QVE0REd5dTl5aHFPRHUxRmFidw?oc=5",
-     "source": "British Vogue",
-     "date": "2026-11-18T08:00:00+00:00"
-    },
-    {
-     "title": "Live Conscious Beyond Collagen is up to 44% off ahead of the holidays",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTEo4Y1RfWkY1cGFJMTlVN0E4Ykx4TWFSSnRVX05fUlpsaF9rQXpBLURFSW1abkxHeFYwZnUyVUx6aHF6RzBkdUlrQ1NSNDNTRGhFVnNpU3Q4VnVpUkpPcXJDWkVxMzRQWUZTSC16UVlERl9HdGJrM2s1MHJzVzlPMzNJZ0xESUdGZTVZSHFwNmEwVWxmN1FxYVlwYlI3bXVQTGp0OFpySmFKZ1E?oc=5",
-     "source": "USA Today",
-     "date": "2026-11-18T08:00:00+00:00"
-    },
-    {
-     "title": "푸드올로지, 美 울타 뷰티 건기식 첫 입점…304개 매장 진출",
-     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JT09sOUFsbWhSMlhJZm14SDlYUEc3Z04tMUdWOHJtalFQNk1GYjNQQWxsbW5QdERoSXZncFI2UzJPT3RndnpibE9Bc2toUGxWY01KTVF3OVlQdE5VQ2hzNk81SXlWdw?oc=5",
-     "source": "푸드투데이",
-     "date": "2026-11-17T08:00:00+00:00"
-    },
-    {
-     "title": "5 Best Collagen Supplements, Powders & Peptides, Dietitian Approved, 2023",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObkhqeldIdHpERUMwcGI2blE2WnFjLVNVZXZrUnYwLWJ1WlpLQVc2aDNiSHF5N2g5MUV4NXJXaHFCVGpsVVNWRWk5d1JTbkUzWGNhMm5YV0N2RTdGS1JEcFQ4QW5mVjJhOTI5ZWtDWXUwVjFGdl9GMHl1MkFyQnltZDFwRlZ2MlRhdVMwODBWS0YxZlkzZmxYMXR5YWZrSG9OUUJUWQ?oc=5",
-     "source": "Organic Authority",
-     "date": "2026-11-16T08:00:00+00:00"
-    },
-    {
-     "title": "푸드올로지, 美 울타 뷰티 입점… 한국 브랜드 최초 건기식 카테고리 진출",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE04SHJTQ1NWdzA4QUs3M0xPemplZFBIcnhodVhGc29FSy0zX3RTLVdGUlhzajdselktdnVRalNFaS1HOWlPd3hrWDl6enpjUXJM?oc=5",
-     "source": "패션비즈",
-     "date": "2026-11-16T08:00:00+00:00"
     },
     {
      "title": "Can Collagen Supplements Improve Skin and Joint Health? Experts Explain",
@@ -167,24 +53,6 @@
      "date": "2026-11-11T08:00:00+00:00"
     },
     {
-     "title": "This exclusive Absolute Collagen discount code saves you an extra 10%",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZzhsazBUN0kwTVJXMHBlVFFkbEJmdTBZWDhSNG1BbV9ZejJlVnF3RjdxendvYkFWWnBYOFVBaUdrbXRjcjJyME1kdjVaQk0yVkhJVFl1dVB6RW5lSnd5ei05SEpnVEg5VlFlMTk0YXFGUF85SW92VDJzQ2Q5VEZpc3BSQkxlOGJDOGMxWkRfY3pUZXM3MngxeWxXYll0SmtTbFR1Mg?oc=5",
-     "source": "The Independent",
-     "date": "2026-11-10T08:00:00+00:00"
-    },
-    {
-     "title": "Spending money on collagen pills? Harley Street expert shares what your skin really needs",
-     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdFhtZHAyODJ4WU9NQTZKa1NSd1lvUkN6SlpWaENsS29aeFFPN3Q1SVdHQTJ3REo4T2E1cWdHWVR6SE1YQVYtRWdiR0Y2U1hIcjFRN1g1OTg0S2hiT2ozWEgtejdCYU85OFgzVUNJanRwd0poSGxtQjM3LWZvRlNNbjMxdzdRcFJEQUQyYWpRQ2NGN01fOVdrQTVlcTIxREpiZS1wUDBZMXJOVVVKaW1vUXN3V2VlNWpFc3F3WW1Tdw?oc=5",
-     "source": "InYourArea",
-     "date": "2026-11-07T08:00:00+00:00"
-    },
-    {
-     "title": "Best Collagen Capsules UK 2027: 7 Ranked by Dose",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVSnpONmFWR3JwRmk4clpVUW90NUwzdjdRWng5bktjY3g0SnlKYVE2V1ZJaG5qcTFLZFlSY003WTItWndJVHNjZ1A2SHpLZEE3MGdQalNFakxBUVFQeTN0UkJaeHdPUk9VU3hXTg?oc=5",
-     "source": "https://balancejournal.co/",
-     "date": "2026-11-06T08:00:00+00:00"
-    },
-    {
      "title": "Collagen Supplement Market Size, Share, Trends 2036",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81OExMNnFNODlhTlNYYVZZREtERTZ6YnhKQ01zLXZzTERJY2FMZ242WmJFQTFhRkFXNmRVanMtRTdDeFdRTjdnb0psWkdxbG9YaUp0eTBNM2t0MEx2UnZZQnlCRUZRaDV3Yzdsa1ZCaTE0ZC1RcGFNN3dhdHg?oc=5",
      "source": "Future Market Insights",
@@ -195,12 +63,6 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2xJbE1rWnhhR2p2T291LUlVRDdIbkF6Q2d1X0dYdFl5TzZtRmRuWk9xREVNZWE2eEJ3Qm1kZWoyaHdNdFYtV3JTMjMzSjRPMUJiRHNrSEpjSkdZMXQ3NHpPNXFOeUhNZGl3RnByV3VSVHlKNVl6dDJiajVWSjY5LWpsNlk3QdIBiwFBVV95cUxOUl9PYUZYZmpYRXJVTFp0QnN0VUcxWC0yb01tOWpwV3JibnMwbVhndzVCMnhkZ0ZZVEVJZWhrSERlU3FXSXZOY3NjNmlOMzJ6Rk1GTHhxbTNOekNTd3J6NHFXTU9vVGxPWmJ4MG1Pd0toUnNlaWtaTWQ5VnNsZklPR1pISENTdy01cG9R?oc=5",
      "source": "The Mirror",
      "date": "2026-11-04T08:00:00+00:00"
-    },
-    {
-     "title": "Can Collagen Drinks Improve Your Skin? What Research Shows",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUkdYelh6dnU4WFJmSVVHRXdDRFVCSkZjUVdIdnkwMnNrSE5RNHJBdGVBZTFiMlcwNUZOSS1VTDh1RFF5MWlLQzk3NHAtclB0TTF3M3pPbmpkMUVSWEZjenZDaGg5SWR0dHRyX3dhQmUydDZnUWE1bGhmZUJ5SUdqa0hFX25EWUJ2NE43a29zenZOWVQ5aEZCYzh5YUVaeE4zZk1zWUJBaTRvS3R1b3BFS3ozdVh0R3gxb0pEZkVaMDRHYzRkVjdETXZoS1ZoUDBFOGdpWE1jaw?oc=5",
-     "source": "USA Today",
-     "date": "2026-11-02T08:00:00+00:00"
     },
     {
      "title": "Hydrolyzed Collagen Market Size, Share, Trend Analysis, 2034",
@@ -227,52 +89,16 @@
      "date": "2026-10-24T07:00:00+00:00"
     },
     {
-     "title": "Rin Brings Korean Inner-Beauty Supplements to the UK",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WVWFtTG5yQUp2NmdnWUN5cng0WW83X0RIY0RGUGNDYnh0OUY1eVRoMkptVF9DSlN3TmRDZmFtaENDQ184SHgzbDJydU0xaFptemktM2lIUHY4NFZBRDFKaVZybGg?oc=5",
-     "source": "BeautyNewsDaily",
-     "date": "2026-10-23T07:00:00+00:00"
-    },
-    {
-     "title": "The truth about collagen and younger looking skin, according to experts",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSmZ5SUxCaTlxY3BRa0xxSGV3Z09LZHNqUlg1UEJuZDRwQ01uXzVnaXpjVUVTRjduMU5oUUxZdDN6dndVcmwzS2NhVUR2VUpUWHlVeW1sRWpPZU5RMmc4QzJfWlVKbzRfNUZpVGJPSDFWb3Zzb0dBZEx0QlFhSVBaRnJPaw?oc=5",
-     "source": "BBC Science Focus Magazine",
-     "date": "2026-10-23T07:00:00+00:00"
-    },
-    {
      "title": "Are collagen supplements the secret to anti-ageing? The pros weigh In",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1I3VVcxLXQwWXQ2Q1N2dHBxSG9VVTJIUkVDcUx3cjZKREtZVUhNVDBPMUwwM2NRWU1aMmZDWHo0eTUtSjhFdGJqZEEwSnp3UF8xS1FxY1RvVkt0WlktWS1XMDhXSVdIUjF4RG1tbHFVQW5mVGVkR3VlZlZyRUV5SHg4bnI3bFczVUxYMDl1NVA5WG9ZVWww?oc=5",
      "source": "Women's Health",
      "date": "2026-10-21T07:00:00+00:00"
     },
     {
-     "title": "How Collagen Jelly Pouches Became Beauty’s Latest Viral Craze",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWmZ2dDlieUxBM3gzd2hnV043VG9UeS1PWGNiR3NJbkxCSmxNS3NXbThEVmhGVHZzcEgzNDNiZ2lZS2VqTUJiSjVmMGpZSmVJc3dFM2k5VVc1R1VrNHZRQjlDNmxwYm5udmFDRXRxWkY1TjJPZGxCbHlLa0IyWmxydy1IOC0yVkM3VjU5ZUdTR1hmSTh4YW5wOXlkZkc?oc=5",
-     "source": "The Business of Fashion",
-     "date": "2026-10-20T07:00:00+00:00"
-    },
-    {
-     "title": "This Celebrity-Backed Collagen Product Is Making Promises Of Glossier Skin In Just 12 Weeks",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX3o0UWo1cWVqaG10enZEazZMZ3JRd0FzVGY3M3NxeU1vTFRpQkFDMVdZX0Q0dXNsa1l3d1ZHcE1sYk5sNFJJYXJCb21XdnQ1RGpCR3hGQ252VzE3S3o2cGVkN2NqMDJ4dWh0UVBRSG9YeVBYVDRRVW9NUFpDZ05LbkxqdEllQ0pXZWI5OUJfNWVUS3dTODBtYWlNd1duWHRkZXpLdnR0UmdiZw?oc=5",
-     "source": "HuffPost UK",
-     "date": "2026-10-19T07:00:00+00:00"
-    },
-    {
      "title": "Do collagen supplements really work?",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdHRGMGpHb3pYOVZOQWFqS3Zwd3ZMWTBKU1RhWUVGeU9DRFVXZk0tWlQtR0NISm13eVpCTmt4MVA3d0lVamtSSDZlSDVjNzBzT3U3aU1qTkxxWHVZazJKZUJicXVQbHZKRzBxN0dNMGoweGRVT1NvUTh1aUdIM2tOdFQxWlg5MS1vRXUxSUVXbGMyM2Rqa3FqcGtrVWtvZw?oc=5",
      "source": "www.which.co.uk",
      "date": "2026-10-15T07:00:00+00:00"
-    },
-    {
-     "title": "14 best collagen supplements, tested by 350 panellists",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd2owSlloMmdmYU9tQWk5UmxEV2RaR2p6WTVjR1ZxVXg3dnM1a090UHBRMzg0NFlKQjRhZnhHdGVERG1CRHZhUnJkcGNtWF9pSHQxekw4WlJodmlwaGFEVndDV2pFcnN4OXZxdDBrX1FzVG5EYmtjb3N6YUNvQWxBZng1MzdjbkxkN2Q1NVRVRlBQUQ?oc=5",
-     "source": "Good Housekeeping",
-     "date": "2026-10-13T07:00:00+00:00"
-    },
-    {
-     "title": "Is the collagen in bone broth good for your skin and joints?",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXRjUW9EMnZLMzRsSDRYYlRZQnJmcm9mSk9LcVl5OHFmVVZZOGI3Mm9KUk5yYTlwdFZkOWdjUXU3THJYcFlOWXgxajhJR05MWVRrYmxOdE1RZG9EeE1pbUtJZS1tdl9ZZHVmNC1SZFh6T25fakhldkdOWEpTU0JmRkRZcG1hbkN2Ulp1WHVCenJ2SmZERHJPT21oME5qdFcxNW14Ukc5WjNLdmt1MlE?oc=5",
-     "source": "Which?",
-     "date": "2026-10-12T07:00:00+00:00"
     },
     {
      "title": "Hunter & Gather taps into beauty from within with new collagen and creatine blend",
@@ -291,18 +117,6 @@
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzhDcEtHTE1QWmdIVDJvYTcwamQ0SXFLUUFJNGs2LUo3c2RvVGYxRTVUc2NiU1loODh2RUxBanljWkRtNHhuZENPMHE1bVMtNHloWXJXS1hHUGQtS29ONGJBRGtTTmkwSFFiUXBhbE9BLVV5WWZzV0FPdmdtUmpEcmNycndodllmY1F1VlNyRUpKazVVRmJ3b3UtU2JiUGZWRnc?oc=5",
      "source": "ScienceAlert",
      "date": "2026-10-07T07:00:00+00:00"
-    },
-    {
-     "title": "The best collagen supplements – what are the benefits & do they really work?",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXZm5JTkp2QzM5UHpTUzJRaWpudWlnSDRTNGFfbFRxSzBuN2J5TFRHSVRnSWFtV2pOMEdIRkxzSldkdWRNVlJhaF85bkRoWnZFWFMzSkZTSDc4WU13SXE2UmZEZXp0REd6Y3lmaFVZZWxHS3UzNk9YT0ZhdnY?oc=5",
-     "source": "HELLO!",
-     "date": "2026-10-06T07:00:00+00:00"
-    },
-    {
-     "title": "Does Collagen Powder Actually Work? Here’s What the Research Says",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMWRyTG5GYk5ZQWpYdlQ2X0ZJQlYzWUpNMVdha1Blb052NkZHTGdhVlcybzhIaVZhS20walpKdV9GaXloOWduQi12N3EyX1JpaW1TZ2dOMkZIVzFrclZ6cTI0X3hLdUd1c2xmVHpYYVZHMjhyUVFSb0dTdkFoZ0MyeGFxZUI?oc=5",
-     "source": "Hartford HealthCare",
-     "date": "2026-10-06T07:00:00+00:00"
     },
     {
      "title": "The Collagen Supplement Jennifer Aniston Uses 'Every Day' Is Just $15 for Amazon's Prime Big Deal Days",
@@ -329,27 +143,9 @@
      "date": "2026-10-02T07:00:00+00:00"
     },
     {
-     "title": "We Spoke To Nutritionists To Find The Best Collagen Supplements",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGNCXzdtX2dZWEdKQ3dPam9IR3JwTTRmbXVHNUZ2UWx2Z1Z4UHZ6R0ZtVktwWlhNWTlYSW1kREpXY3RFajhmYXduRlZ2MkVENU12TkF0SGVHemxpUGRPQUVDZ0ZMeEJ0c3FaSy16dzNQRlc2YUstWTc2TnlVQUtZVjhzVmlnYmlpWURKSmhJX18?oc=5",
-     "source": "Forbes",
-     "date": "2026-09-28T07:00:00+00:00"
-    },
-    {
-     "title": "12 Foods High in Collagen To Add to Your Diet",
-     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA3X0s5TWo0QmtvY1FycW1oczZKWFY1TUVxV0cxNmFtVVc2LVNQekg3TXBzM3QyLTRUUi1UYVN3YnJsdjB2QUpYNGlqblVrRWZBa1NsdmNKWXBoSVFBbkdlSGN6VQ?oc=5",
-     "source": "Health.com",
-     "date": "2026-09-28T07:00:00+00:00"
-    },
-    {
      "title": "PDRN: The next trending ingredient for beauty from within?",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVdXcjlMVGRQZl9WTU5pZno4bVdYRTQ3YTdtX011MzhDSUFPZnpvYkFHQlk0cXlZUHBLcV9oMTJlTmpROHRoaTB6dEl2bUFCeGpfeWxPbWFZeUVWcE9UTUFKRFpIdnJVZG9xQTd3MTFTMVppcno1cEU0RHUxRmFUYjRMX18xalFWcWlpU2EyUzE2bkRBU0R2V1hzczJQUHNqaGFQLTZYN1p5MDB3VUw0V2U5cks?oc=5",
      "source": "NutraIngredients.com",
-     "date": "2026-09-28T07:00:00+00:00"
-    },
-    {
-     "title": "India Wants Tighter Skin, But Does Science Support Collagen Supplements? The $50 Million Question",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQzBjV0U5RGNmakFGZHUyZkdlMlJxeUd2N3EtTUtCMHBBQ204ZVNNM29EX0RGeWdiSFY1TXdMV3hGclByS24zUDdOR2x1NnZ4Y2g2R3EyTWw0S1VuaEdXZ3kxeEJHbEJORHBKQ1ZpX3pKeDZkMWdQMGpLTmJfQzVMYkhQUU5YR2ZPWGFZVFFySmtsUUxsYWoxT3Y2SUFyY0dibTRsSEpSWlB1dnZDWXE2WVNtQVEwVENVODFKc2IteHNOSW9VNWJLd1dxdC01YW0xanpJMQ?oc=5",
-     "source": "Startup Pedia",
      "date": "2026-09-28T07:00:00+00:00"
     },
     {
@@ -363,6 +159,30 @@
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlZ3ZkF5NkJDdHJlaWxsVTN4SVEtZ0h2dk5lV0NWNEY4TGRqLVdjTFVlOG9ld3JGcU5FRXh2WnFYZ2tGeVhIcWJsTUJjeWRTUzl4enVUREVOVnN0SmpPUFpsSklOcGJld3dTemsxZU1UQjNYUW11QWxnZzUtNVU0NWtpelpqZw?oc=5",
      "source": "TheIndustry.beauty",
      "date": "2026-09-25T07:00:00+00:00"
+    },
+    {
+     "title": "The Top-Rated Collagen Supplements Experts Actually Recommend",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYM3ZjWnE2QkJOWElxMnFIRXpWQUU3UllSbkw4X3BfYUVPTmhFMXUwSnlyZVFOU080X3lhdW1ZOF9PSmYyVTNfV1VyZXlXc1J2VTA0Ums1eXQtZUplSHAtODJMSzRSU09pZUMzeWdMeERfOHRWODBFdjNLUGdiQQ?oc=5",
+     "source": "Elite Traveler",
+     "date": "2026-09-24T07:00:00+00:00"
+    },
+    {
+     "title": "FDA Advisory No.2026-1246 || Public Health Warning Against the Purchase and Consumption of the Unregistered Food Supplement “KIRKLAND SIGNATURE Biotin Collagen & Keratin Beauty Complex Softgels Dietary Supplement”",
+     "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOakYxUFZvWFEzdnJSMFh0Z1RLR3p0a09NanJtRVhUZnEwZmxDaVhvT2RGZG9SOXZWYXNyYnFaUVAzc0lhb2xqamdwbThWWF9tUkFLMUVWa2E5Z01VMklWT2RIVzNDczRjdW9tWmNUc05uQUYtcHc1YmUyX1MtRU50Q0FZSkJUTGZxVzhmbWt5M1VsaWppdGZVSmcwYmNWbHN5Z3NJZmxMdEltaEVEeC1TNE5MTG9Ba041UGJHTmFNWXVLNzdzZllVTzQ1djlsd1FLTUpxT2YzRDJETnNyeWlWa1NObmhtVUpoaVhib0VCRVRlYTVaVXFWeHJlNlBlSUhUU2ItSFh4TG53bkF0LVE3U25HMmVzcmwwRlpVNFhhTzFKOUFNWW0yTDN0dUlVUTZwcXVELVBydFVsM3JrSWc?oc=5",
+     "source": "https://www.fda.gov.ph/",
+     "date": "2026-09-24T01:10:57+00:00"
+    },
+    {
+     "title": "GLP-1 beauty side effects expose nutricosmetic niche as deficiencies rise.",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0ozYWlTRVJrOTc4OTNnbDlZVWw4eHY2MjMwUlUwVUl4aW4tdlpwaGMxQTN4SFFWQXBIcG5PUllndjZRd1hWQk54RXhWRVBwbzVyRnk3RTFiN2ZsNzU0UWVJT3BqN293VllWU3dLUmVzNTJQQ01lNlp6VkkwZ01Mek8xRm9FRUd6M2EzVw?oc=5",
+     "source": "Personal Care Insights",
+     "date": "2026-09-16T07:00:00+00:00"
+    },
+    {
+     "title": "Liposomal Beauty Supplements: Cymbiotika’s Beauty Peptide Complex Supports Hair, Skin…",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTYVo5S1o4NEE0VlpxRjg5YktCZ0dodnltblJtZzFNRVFrR1BmMEZ2Q3NOZWpxNzRiM2pQNEdEMnhMcTQydjFTUG56amtFVmtTTmdHcDVoZ0habGtUMFd2bVI4eFhaQW1sWXpnTXlfRXZ4aFV0ZEE?oc=5",
+     "source": "Trend Hunter",
+     "date": "2026-09-16T07:00:00+00:00"
     }
    ]
   },
@@ -372,12 +192,6 @@
     {
      "title": "無糖コラーゲンパウダー市場、2035年までの予測：インナービューティー需要と利便性フォーマットが成長を牽引",
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVVJuc1UzVmJqaUtiREJHMDhBd05FRVF4eVJieExta0hmUzNoWDNGdmxIdGR3SjAwN3ZMRC1peGQyZ2hjUUlwY2UzVTF0bFpJaFBwUkc3eGlRcDBHVFNocTBvQUpfVGt0c2owbGQ0dVprMmlveXBBSkFxVW95U1h5a3Zsc0FaYlA3X0M2bXRJV0pwRndoNjhfV3JMcnZBU21RREpFdzN3aUNYMG14UFFuazNGVVloMkdYRzlTdXZLUVROOWVzSHo2eEdsZVRHbGFlMTFteU9EQ0FoblE?oc=5",
-     "source": "IndexBox",
-     "date": "2026-12-12T16:41:06+00:00"
-    },
-    {
-     "title": "무설탕 콜라겐 파우더 시장 2035년 전망: 이너뷰티 수요와 편의성 포맷이 성장 견인 - 뉴스 및 통계",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc21HM0lobWJYWFJDUzFKWlBWMzU1azNYZFl5NVhobHpjYk5oU0JxTHkwWnVQUkFkVmw4QnZ4UDhVWTU0UHI2ME55SkJNWmEwYlQ3NXNBVV91WUNWQlV1ZXJDdEhDTFQtQnhhQVRQX1g1UEVmMDRaQWhTV2paUG9HcGJvR2NUVWRISmRlSlRjNWRRUzhnc0lFY0o1a3YtS051YVpEeVQ0Mmk1SmZqMXRJV0dWN2Z3SXBDR19rQjB1M3MxOHdXMkpmbEpJVk9XOF9nNGpyUWI4UGJob2M?oc=5",
      "source": "IndexBox",
      "date": "2026-12-12T16:41:06+00:00"
     },
@@ -418,34 +232,10 @@
      "date": "2026-11-29T08:00:00+00:00"
     },
     {
-     "title": "2035년 프로 콜라겐 원료 시장 전망: 프리미엄 펩타이드와 임상 소구가 성장을 이끈다 - 뉴스 및 통계",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdnhHVENhR2hucHNPM25KQkp4VW92al9JZXVmdHhzaC1ocEhZRW5pckQ5WE9MTHZVM2s1Qy0yM3RKVnF1RlQyczdfSldqZ3l0dnlyVFZyOEw2TkNnanRpR2J5bzVsU0JYRVRRRE9HNHZfc2F1Tkl3Mzh6ZF9kNWY4OWdxTkZ1d2NZdDBzaURlZUNoVE50ako4MGktSEpIS2RiNU5JRDIwZFZvYTN6VFNObkc4Z0tvWDMxTHBoN0dpT2FYMVhHalp6dUtoX3l5RDBuZmlqdEVMY3NmaE5iOFN5MzQzUXdtUkY5Q1o3TGhzZ3pLcGYwVHVpdQ?oc=5",
-     "source": "IndexBox",
-     "date": "2026-11-29T08:00:00+00:00"
-    },
-    {
      "title": "コスパ最強！マツキヨで買える！リピ10回以上の愛用美容サプリ #美容部｜＠BAILA（バイラ）",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NM2VDaHJ2VWlQVlQ4QTVTSm5yenlqbHFpRHRJR3luUFl4OVJELTc2NlNabHNacnlhWE5LS3pRblE4NEpzNDJXSzRWLTRHRjA0SFBKV3ZXZGZxN28z?oc=5",
      "source": "BAILA（バイラ）",
      "date": "2026-11-28T08:00:00+00:00"
-    },
-    {
-     "title": "에이피알 메디큐브, 콜라겐 스킨케어 1억개 판매...미국·일본·유럽서 성장",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1WFJUTWpxTi1ob2VGdS0tcmxwV001cnBTUUx3RjJMbEJPM090NHNobmZBVWk2MGhwSjgtY3lQQkZiaEtrQzFZMUFHS0Jsc3ZEVEJrbTA3UUw3eWNZbmYwb2VHc3BwV3ZjNmhZajZJS2pHT3hXVUFz?oc=5",
-     "source": "하이뉴스",
-     "date": "2026-11-24T08:00:00+00:00"
-    },
-    {
-     "title": "에이피알 메디큐브, 콜라겐 스킨케어 글로벌 1억개 판매…해외 비중 80% 이상",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84d1JQZnJRVlJPQkdfWWpvZi1BMVVsaXhiYUhaQUE4WmEzSU90ei1PTTUzLVg1ejB4UThsYTlVUG1NampfXzdGZW53d3djazA1NUpjRlZR?oc=5",
-     "source": "피앤피뉴스",
-     "date": "2026-11-24T08:00:00+00:00"
-    },
-    {
-     "title": "에이피알, 메디큐브 콜라겐 스킨케어 글로벌 누적 판매 1억 개 돌파",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fNGlOWnJWdHZvTWszU2ppVGtMOTVETFlSYW9md0lTb0s2VEMzVVpUeW1nX0tQQkw3VllQWFhfVUoxb29BMU5lMlRxR0Y4REVhUnVnV05uWkVJVHFmRXRYZUtaclBPOHZpYmc?oc=5",
-     "source": "컨슈머타임스",
-     "date": "2026-11-24T01:15:25+00:00"
     },
     {
      "title": "【美容習慣】運動・食事・インナービューティーで、楽しく健康的な毎日へ",
@@ -544,18 +334,6 @@
      "date": "2026-11-04T08:00:00+00:00"
     },
     {
-     "title": "이너뷰티 성분 소비 확산, 레티놀·PDRN이 이끈다",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96SmR4UHFsbldzMmJLck5rei1LSkZaeGZCY2V1ZnFuV1JQODQ0eDJaVHRJR0daN09nZ1ppVFlKeks1dDdVS19mQm5FbWM4TnlBbFBVemVNanU3Y25NUlNkN2tYcmEybHdPbkxV?oc=5",
-     "source": "kmjournal",
-     "date": "2026-11-04T08:00:00+00:00"
-    },
-    {
-     "title": "서울라이프 팝업서 만나는 프리미엄 이너뷰티… ‘시그널 온’, 도쿄 오모테산도 출격",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15cThwWkJ3dG1lcnFIcFFLM0M5VWxhQnNveUw2VHQtQUJuMWNYRGE3cF9ZWG00R1lTeTYyWWs5SWFOT3NvWHZXZF9jRV9TeExwSTNHYXN6OGNBWTNNd2RmckpQZkw5bmhHMDRUYm1ZRQ?oc=5",
-     "source": "월드투데이",
-     "date": "2026-10-29T07:00:00+00:00"
-    },
-    {
      "title": "韓国コスメの最先端は？ 泡の美容液やインナービューティー…「ロフト」で見つけた、2026年秋冬の注目トレンド（Lmaga.jp）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nRS00cWc0OEplalJ3b1ZDQmhtYlo2cUU3S3Z5UzVYQlVINk1HanR3Q2RtRGxVQ29VQkh0eG40THIxOWRkWGc4SkRuNDVFYzVJS0k1cVVnaWlOVFNmU0hvZ09pNFhFa3g5RG8tVEMtQ1VWenJ5WG1FYWtudTF4Ujg?oc=5",
      "source": "Yahoo!ニュース",
@@ -586,12 +364,6 @@
      "date": "2026-10-16T07:00:00+00:00"
     },
     {
-     "title": "푸드올로지, 日 오프라인 매장 1만 4천 개 돌파... K-이너뷰티 영토 확장",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJOE1HNkkyMldQUjNOV3V1bXRfNVZtakNScFFicExKclBPQWhJSFRxZklTMDYwd0xYcV9neFVqbmlYMFRmS1V5QWZueEpvZw?oc=5",
-     "source": "www.insight.co.kr",
-     "date": "2026-10-16T07:00:00+00:00"
-    },
-    {
      "title": "【第2回インナービューティーフードアワード】受賞商品を発表！美腸と健康を支える2つの商品を選出",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwNVVlY0hPSkYxUzJpbUlJOFRhV3p5N1plWXU1UFVFbTFZWUUyamtET2RVTVAyRmFYUVJQUlp4eHNrdFRZOXV0emo2WXNRUU14R19wdnE4dzJLVjB0OHRVampmalBjbWhTWlE?oc=5",
      "source": "PR TIMES",
@@ -607,12 +379,6 @@
      "title": "女性の美容インナーケア実態調査 20代〜70代の半数以上が美容サプリを摂取",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XZHQtRG4taEUzdVNJNzZuMHJ3UHRVS0RxaHlid3RtS1hYaVNOeTdnRzNVRzNidlAteko2UER1Yl9Ka0psUFJFcVNQMFgtMXZMTHNDQThB?oc=5",
      "source": "ウェルネスデイリーニュース",
-     "date": "2026-10-08T07:00:00+00:00"
-    },
-    {
-     "title": "[창간22주년 특집: K뷰티, 플랫폼이 되다]① 구다이글로벌, 1.5조 K뷰티 다음 승부는 ‘먹는 뷰티’…'이세비'로 넓히는 성장판",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1mY1JjcTRVY1BwN2lGZzlwaE11RmE3LUdZRDMzdVZoVU1WSU5jX2VGSHcxWnd2eHh0YUFlU0xRUUxqcTZUZlBuMmZYYy1ucVpVOWItRmtuS3FWM21NR0lJNnNnR0FzeG9HYXpnSnJR?oc=5",
-     "source": "업코리아",
      "date": "2026-10-08T07:00:00+00:00"
     },
     {
@@ -652,45 +418,15 @@
      "date": "2026-09-30T07:00:00+00:00"
     },
     {
-     "title": "“화장품 회사가 음료를?” 조선미녀 키운 구다이, 이너뷰티로 간다 [김연하의 킬링이슈]",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5DNTBjbGhwdWpmS3lzeV8xTkVZLWxmVzd0TDh5YjE5dkduMV9YUHRETVhFMG84OHpqQnpPVDF4QV96Zk1KbU9TczgtLTJ6WTBiRUHSAVNBVV95cUxNb3ZDMnJPR0RNQ1A5VmtFajhHRVRfWF9TR1RUdDRTUzR4V1VWUU1wSUtoNGkyakU0Tjc2dllBSkdTaGFLNXd4VnU3NnI1VllPeW1lcw?oc=5",
-     "source": "서울경제",
-     "date": "2026-09-30T07:00:00+00:00"
-    },
-    {
-     "title": "이너뷰티 뛰어든 K뷰티, 구다이글로벌 '이세비' 출격",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBKVmJSX0traWxLSGg5U05aRHU2eXlKRUpvNXpUVkpzdXdGRGZ4b05oZmNvdW85RWZxb1pQMV9KalQwanNPVnNfNDhvbU9kV3VueTY5bHM1cjFNSWZhMVU1eGxnQXA5U3lmUEhz?oc=5",
-     "source": "kmjournal",
-     "date": "2026-09-30T07:00:00+00:00"
-    },
-    {
-     "title": "기미 알약·PDRN 음료·이중 제형...이너뷰티, 제각각의 길을 걷다",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QSG1JZXdEamxyd3Njbi1aWDRlckRkSmtrUzFtZkpqbk9lLUtPNHVCa2hER3RvOFBqNHg4MTV4dHFXV1JOcFRUWUJNVnNjR3lKaHRfUWhGRHFlNXl5cUdEbXF3Y2tNVUpKOERv?oc=5",
-     "source": "kmjournal",
-     "date": "2026-09-24T07:00:00+00:00"
-    },
-    {
      "title": "이너뷰티 일본 상륙, 건강기능식품 수입 1위는 한국",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rUXg3T2NiYTExUmp2blFIbkEzdTlaNXlJNHBkeUFQbTY4NkpSR0hxdVlLS05rN3p1VmFFeld2VE41YThfOGQzR25BNHZSODlVamo2QUU3UnBvaHFoWHp2Sk82cXktUXFPRG53?oc=5",
      "source": "kmjournal",
      "date": "2026-09-22T07:00:00+00:00"
     },
     {
-     "title": "무신사뷰티에 입점하는 낫띵베럴…단백질 쉐이크·이너뷰티 음료 선보인다",
-     "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQRmRDdDhuQ3ZEa19GRVVIRWpxQ0E2Z3RhM2s2aUVqU3NJVERlVEVTd2p3NnltaGFsNGdtN3FfVFpuRjc5YmVVQm9vTWZScDc1dTV3LTN6QU1ZejB4eHV2RzlJSXJYYURRMkhBZUZKZGFkSWE3UlNzRTBVYTdHTmluZURUckFQRVpZUU96bktqc0plRFR3SHpCR3JVRDdTcFlZZFhibFhST0h5bDlzdlNSdldSM2tldlZDa0xabmY3STE0WWFHOF8yNU90OThkeWhadGdIa0FlTjctMUlSV3pCWV9oUWZJWkNXeXJqY1FYUG50VkU4YnYxb0d6eFVYNUVBNzNFOXJyRGptVmhPMmhjakh2aURHUE1vU1dXMDlEaGFMUHRIZEpFUmxTVVp1QQ?oc=5",
-     "source": "데일리안",
-     "date": "2026-09-20T07:00:00+00:00"
-    },
-    {
      "title": "「持続型×速攻型」2種のビタミンCを配合した美容サプリメント「THE LYPO®（ザリポ）」リニューアル | ニュース",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIandGU2JhYzVnMUZQVklzXzNjYTRKR0RGcTg4M0VFd19ycUN1Rk5xa2VvMHFuUHpWVTktLUQ3ejlVTGVhZ3hYQVBac0Yxa3ljSG9DTkVUSW9TSHFzZEE?oc=5",
      "source": "ロート製薬株式会社",
-     "date": "2026-09-18T07:00:00+00:00"
-    },
-    {
-     "title": "낫띵베럴, 무신사뷰티서 이너뷰티 13개 품목 운영",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IWHd0bTJIWWpzMkJCaTBYa3laX1ZFeHRZZDd2anRmRVpiU0gyOWQ5c1AtSnd6d3ZMZ1BuTGNBVnpJS3l3Sjk0TjBVVG1qZUstNXUzUExTN0VfSmM1SWNJWmotdkoxSTd5RWpZYVdCQjV2bmxBVlVJS1F3?oc=5",
-     "source": "로이슈",
      "date": "2026-09-18T07:00:00+00:00"
     },
     {
@@ -711,40 +447,10 @@
    "name": "중국",
    "articles": [
     {
-     "title": "무설탕 콜라겐 파우더 시장 2035년 전망: 이너뷰티 수요와 편의성 포맷이 성장 견인 - 뉴스 및 통계",
-     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc21HM0lobWJYWFJDUzFKWlBWMzU1azNYZFl5NVhobHpjYk5oU0JxTHkwWnVQUkFkVmw4QnZ4UDhVWTU0UHI2ME55SkJNWmEwYlQ3NXNBVV91WUNWQlV1ZXJDdEhDTFQtQnhhQVRQX1g1UEVmMDRaQWhTV2paUG9HcGJvR2NUVWRISmRlSlRjNWRRUzhnc0lFY0o1a3YtS051YVpEeVQ0Mmk1SmZqMXRJV0dWN2Z3SXBDR19rQjB1M3MxOHdXMkpmbEpJVk9XOF9nNGpyUWI4UGJob2M?oc=5",
-     "source": "IndexBox",
-     "date": "2026-12-12T16:41:06+00:00"
-    },
-    {
-     "title": "LG생활건강, '플라셀 나이트 콜라겐' 출시…이너뷰티 강화",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OaExKS1FpSVFaZnBCT2xIYTRTcHlseURmcjJUUnhNSWtYZTJFYy12U19KdE9zSTRxTXQxSnF6VjB1ZDhvVkxIVWxxcEE2WlVIejhzR1NNemxETk93?oc=5",
-     "source": "뉴스핌",
-     "date": "2026-11-30T06:58:00+00:00"
-    },
-    {
-     "title": "2035년 프로 콜라겐 원료 시장 전망: 프리미엄 펩타이드와 임상 소구가 성장을 이끈다 - 뉴스 및 통계",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNdnhHVENhR2hucHNPM25KQkp4VW92al9JZXVmdHhzaC1ocEhZRW5pckQ5WE9MTHZVM2s1Qy0yM3RKVnF1RlQyczdfSldqZ3l0dnlyVFZyOEw2TkNnanRpR2J5bzVsU0JYRVRRRE9HNHZfc2F1Tkl3Mzh6ZF9kNWY4OWdxTkZ1d2NZdDBzaURlZUNoVE50ako4MGktSEpIS2RiNU5JRDIwZFZvYTN6VFNObkc4Z0tvWDMxTHBoN0dpT2FYMVhHalp6dUtoX3l5RDBuZmlqdEVMY3NmaE5iOFN5MzQzUXdtUkY5Q1o3TGhzZ3pLcGYwVHVpdQ?oc=5",
-     "source": "IndexBox",
-     "date": "2026-11-29T08:00:00+00:00"
-    },
-    {
      "title": "[K-beauty] 韩国Suheung亮相2026亚太区美容展展示内服美容ODM实力",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0NE5aQ1RROVZhbEs4NWpjQ3pnUTNfdE9MOGNmdFRoRlRwVXA0R2JCbzg1RWJpQnpsNmhQVV81S1hhdGVvcE8tVnE5LUMzWkxCMkVtal9nZ2IwWjdvQWNkNjB2bmdKY1ljS3lR?oc=5",
      "source": "헬스경향",
      "date": "2026-11-13T08:00:00+00:00"
-    },
-    {
-     "title": "라포즈미, 2026 푸드위크 코리아서 이너뷰티 신제품 '마이브이샷' 공개... \"K-웰니스로 성장\"",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YcjhZNHE4Y1RycWF4eEFjN19pLThBelJRTTJqLUNodnpLQ0pEeU9hQ3VRaGV1aVBUeVlrODg5eXh5WnRkMTVnX3JuaVNJcXJ5OXJuX2E3d1ZhcGpyV2l6YlQ4djVscXc?oc=5",
-     "source": "에이빙",
-     "date": "2026-11-10T08:00:00+00:00"
-    },
-    {
-     "title": "胶原蛋白肽哪个好？2026高性价比推荐，助力重塑肌肤紧致水润感",
-     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3dWhmSFRkYUR6aVhiRTEtcVExeHhFUzJxTjBMZk9kdlJXWUZpX01qVnJpTE1lRW9WcHlxcjJnQVJtOEVqUUVJVTJmMVQ?oc=5",
-     "source": "凤凰网",
-     "date": "2026-11-02T08:00:00+00:00"
     },
     {
      "title": "NMN能和胶原蛋白一起吃吗？看懂它在口服美容赛道的真实层级｜2026年NMN品牌效果横评",
@@ -757,18 +463,6 @@
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51eXlXdFd1bUtzdjNzb0E2YzFCWjhjSHM2bTlEdFlJWFkzNnJaM29YNEFXQ0NwbGNFWVRnaFpjSnBFd290WDNpLWNGWVo1WW1XQ3d2RlRxNGp2aWdZQXdqRXVuRlV5RC1IczZlczZDYmJVVjR2Q0E?oc=5",
      "source": "中华网",
      "date": "2026-10-13T07:00:00+00:00"
-    },
-    {
-     "title": "이너뷰티 일본 상륙, 건강기능식품 수입 1위는 한국",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rUXg3T2NiYTExUmp2blFIbkEzdTlaNXlJNHBkeUFQbTY4NkpSR0hxdVlLS05rN3p1VmFFeld2VE41YThfOGQzR25BNHZSODlVamo2QUU3UnBvaHFoWHp2Sk82cXktUXFPRG53?oc=5",
-     "source": "kmjournal",
-     "date": "2026-09-22T07:00:00+00:00"
-    },
-    {
-     "title": "무신사뷰티에 입점하는 낫띵베럴…단백질 쉐이크·이너뷰티 음료 선보인다",
-     "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQRmRDdDhuQ3ZEa19GRVVIRWpxQ0E2Z3RhM2s2aUVqU3NJVERlVEVTd2p3NnltaGFsNGdtN3FfVFpuRjc5YmVVQm9vTWZScDc1dTV3LTN6QU1ZejB4eHV2RzlJSXJYYURRMkhBZUZKZGFkSWE3UlNzRTBVYTdHTmluZURUckFQRVpZUU96bktqc0plRFR3SHpCR3JVRDdTcFlZZFhibFhST0h5bDlzdlNSdldSM2tldlZDa0xabmY3STE0WWFHOF8yNU90OThkeWhadGdIa0FlTjctMUlSV3pCWV9oUWZJWkNXeXJqY1FYUG50VkU4YnYxb0d6eFVYNUVBNzNFOXJyRGptVmhPMmhjakh2aURHUE1vU1dXMDlEaGFMUHRIZEpFUmxTVVp1QQ?oc=5",
-     "source": "데일리안",
-     "date": "2026-09-20T07:00:00+00:00"
     }
    ]
   },
@@ -788,18 +482,6 @@
      "date": "2026-12-03T08:00:00+00:00"
     },
     {
-     "title": "膠原蛋白不是只有養顏美容！專家解析功效、種類、第一型第二型差別與補充關鍵",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fUWktMWw5YUZsZ1M3MVUyazRYTzZBSlR1RVBQdTFDU1NZRTFHNUFrN05FZHhCS3ZwOTV2Zm9haDczSE5mZk9ZVzZRX3E1b0dFbFJHTWdBQTYzZU9oTGxaeFdNVXRoVEtMaU03bnVjLXBxSzRLSF9JVzBuRlQxejQ?oc=5",
-     "source": "Women's Health",
-     "date": "2026-11-27T08:00:00+00:00"
-    },
-    {
-     "title": "原來補膠原蛋白不一定要喝粉！營養師點名12種「天然膠原蛋白食物」",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONi1kQWJ4WVJ1SzhKQVRqcTFtQXYxODJqcldmNFIxM19KREpmNGxLT0M3eGp1ZGNDMjh0STZPYXNHS2lGTHdYRlpSX2xPQndkZVNkNGR2cjZub19KeTRIS3ozV3F4c2JVMngxTFlKS25ObHM0Z0dGVmhKWDljR1hpMmdZWnUxVnZqZlhqOGpHazlsRkV0b1N6OWVwRGhxWjlXUXptalluZ3l5ZkZKYXFR?oc=5",
-     "source": "Women's Health",
-     "date": "2026-11-26T08:00:00+00:00"
-    },
-    {
      "title": "全球口服美容新趨勢！綠茵生技擴大國際布局 攜手韓國、挪威原廠搶進植物性膠原替代與 PDRN 口服新藍海",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Pajg3QTBGREg2WmQ3Rzd0QnU2RTNuaW5reDRLTXVrV3Zfa2xzSG9DTURCbExzZG1zeXlvQ1kxaF9nOGhJNHRZcldZaURKRV9QWl9r?oc=5",
      "source": "優活健康網",
@@ -816,18 +498,6 @@
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HaUQtUWoxYVdzQVkxc0ZIWUJLcFRUX0NxQWRLbF90YVlXLUU5d3JWMlVqNVRoVHpDQ2VkNUozTjNzQWZVX1UzYVdISzNCakxfSlE?oc=5",
      "source": "中華新聞雲／中華日報",
      "date": "2026-10-19T07:00:00+00:00"
-    },
-    {
-     "title": "凍齡要內外兼修！「吃的保養」趨勢正夯，從膠原蛋白到睡眠保養一次看！",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1wTE1ocHhNeGxHdVgzYzFaempHMUtqcVlpLVAweDE0NDNNR3pweHo0QzBRM2c1NkZUOEc1aWZfbmJxRUJQcEMzTWc1R0VUZU0?oc=5",
-     "source": "女人我最大",
-     "date": "2026-09-24T07:00:00+00:00"
-    },
-    {
-     "title": "吃膠原蛋白會致癌？醫揭真相：真正危險是這些添加物恐擾亂荷爾蒙- 營養好食",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzXzRrRXFmLTFjQnBtUnBHY3AwcXZZYlVyQWxRMHd1SWZMbkJ2VDZJSHVlZ3E2OTRCUmYzalU0TDJ5bkpSdHNMOERZejRPRVB5SzBTbXd3?oc=5",
-     "source": "TVBS 健康2.0",
-     "date": "2026-09-24T07:00:00+00:00"
     }
    ]
   }
