@@ -32,7 +32,7 @@ h1{font-size:26px;margin:0 0 6px}
 <p class="foot">기사 제목과 링크만 자동 수집해 보여주며, 저작권은 각 언론사에 있습니다. 제목을 누르면 원문으로 이동합니다. 일본어·중국어 기사는 번역 없이 원문 제목 그대로 표시됩니다.</p>
 </div>
 <script>
-var ORDER=["us","jp","cn","tw"], FLAG={us:"🇺🇸",jp:"🇯🇵",cn:"🇨🇳",tw:"🇹🇼"}, DATA=null, CUR="us";
+var ORDER=["us","jp","cn","tw"], FLAG={us:"",jp:"",cn:"",tw:""}, DATA=null, CUR="us";
 function fmt(iso){var d=new Date(iso);return d.getFullYear()+"."+String(d.getMonth()+1).padStart(2,"0")+"."+String(d.getDate()).padStart(2,"0")}
 function render(){
   var list=document.getElementById("list");list.innerHTML="";
@@ -48,7 +48,7 @@ function render(){
 function tabs(){
   var box=document.getElementById("tabs");box.innerHTML="";
   ORDER.forEach(function(c){
-    var b=document.createElement("button");b.textContent=FLAG[c]+" "+(DATA.countries[c]?DATA.countries[c].name:c);
+    var b=document.createElement("button");b.textContent=(DATA.countries[c]?DATA.countries[c].name:c);
     b.setAttribute("aria-selected",c===CUR?"true":"false");
     b.onclick=function(){CUR=c;tabs();render()};box.appendChild(b);
   });
