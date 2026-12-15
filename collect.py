@@ -1,5 +1,5 @@
 """국가별 이너뷰티 기사를 구글 뉴스 RSS에서 수집해 data/articles.json에 저장합니다."""
-import base64, json, os, re, urllib.parse, urllib.request
+import base64, html, json, os, re, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -117,6 +117,9 @@ def parse(xml_bytes):
         link = (it.findtext("link") or "").strip()
         src_el = it.find("source")
         source = (src_el.text or "").strip() if src_el is not None else ""
+        domain = ""
+        if src_el is not None and src_el.get("url"):
+            domain = urllib.parse.urlparse(src_el.get("url")).netloc.lower().removeprefix("www.")
         if source and title.endswith(" - " + source):
             title = title[: -len(" - " + source)].strip()
         try:
@@ -126,7 +129,7 @@ def parse(xml_bytes):
         except Exception:
             continue
         if title and link.startswith("http"):
-            items.append({"title": title, "link": link, "source": source,
+            items.append({"title": title, "link": link, "source": source, "domain": domain,
                           "date": dt.astimezone(timezone.utc).isoformat()})
     return items
 
@@ -149,6 +152,8 @@ def local_decode(link):
 
 def real_url(link):
     """구글 뉴스 링크를 실제 기사 주소로 바꿉니다."""
+    if "news.google.com" not in link:
+        return link
     u = local_decode(link)
     if u:
         return u
@@ -195,25 +200,81 @@ def enrich_images(arts, limit=None):
         except Exception as e:
             STATS["err"] = "image: " + repr(e)[:120]
 
-def translate_titles(arts):
-    """DEEPL_API_KEY가 있을 때만 한국어가 아닌 제목을 한국어로 번역합니다."""
-    if not DEEPL_KEY:
-        return
-    todo = [a for a in arts if "title_ko" not in a and lang_of(a["title"]) != "ko"]
-    host = "api-free.deepl.com" if DEEPL_KEY.endswith(":fx") else "api.deepl.com"
+def _deepl(todo):
+    hosts = ["api-free.deepl.com", "api.deepl.com"] if DEEPL_KEY.endswith(":fx") else ["api.deepl.com", "api-free.deepl.com"]
+    done = 0
     for i in range(0, len(todo), 40):
         chunk = todo[i:i + 40]
-        try:
-            body = urllib.parse.urlencode([("text", a["title"]) for a in chunk] + [("target_lang", "KO")]).encode()
-            req = urllib.request.Request(f"https://{host}/v2/translate", data=body,
-                headers={"Authorization": f"DeepL-Auth-Key {DEEPL_KEY}"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                out = json.load(r)["translations"]
-            for a, t in zip(chunk, out):
-                a["title_ko"] = t["text"]
-        except Exception as e:
-            print(f"[경고] 번역 실패: {e}")
+        body = urllib.parse.urlencode([("text", a["title"]) for a in chunk] + [("target_lang", "KO")]).encode()
+        err = None
+        for h in hosts:
+            try:
+                req = urllib.request.Request(f"https://{h}/v2/translate", data=body,
+                    headers={"Authorization": f"DeepL-Auth-Key {DEEPL_KEY}"})
+                with urllib.request.urlopen(req, timeout=30) as r:
+                    out = json.load(r)["translations"]
+                for a, t in zip(chunk, out):
+                    a["title_ko"] = t["text"]
+                    done += 1
+                hosts = [h] + [x for x in hosts if x != h]
+                err = None
+                break
+            except Exception as e:
+                err = e
+        if err is not None:
+            print(f"[경고] DeepL 번역 실패: {err!r}")
             break
+    return done
+
+def _mymemory(todo):
+    """API 키 없이 쓰는 무료 임시 번역입니다. 하루 한도가 작아 최신 기사부터 번역합니다."""
+    email = os.environ.get("MYMEMORY_EMAIL", "").strip()
+    budget, used, done, errors = (45000 if email else 4500), 0, 0, 0
+    code = {"en": "en", "ja": "ja", "zh": "zh-CN"}
+    for a in todo:
+        src = code.get(lang_of(a["title"]))
+        if not src or used + len(a["title"]) > budget:
+            continue
+        params = {"q": a["title"], "langpair": f"{src}|ko"}
+        if email:
+            params["de"] = email
+        try:
+            req = urllib.request.Request("https://api.mymemory.translated.net/get?" + urllib.parse.urlencode(params),
+                                         headers={"User-Agent": "Mozilla/5.0"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+                resp = json.load(r)
+            txt = html.unescape(resp["responseData"]["translatedText"] or "")
+            if int(resp.get("responseStatus", 200)) != 200 or txt.upper().startswith("MYMEMORY WARNING"):
+                print("[번역] 무료 번역의 오늘 한도에 도달했습니다.")
+                break
+            if txt and txt != a["title"]:
+                a["title_ko"] = txt
+                done += 1
+            used += len(a["title"])
+        except Exception as e:
+            errors += 1
+            print(f"[경고] 무료 번역 실패: {e!r}")
+            if errors >= 3:
+                break
+        time.sleep(0.4)
+    return done
+
+def translate_titles(arts):
+    """한국어가 아닌 제목을 한국어로 번역합니다. DEEPL_API_KEY가 있으면 DeepL, 없으면 무료 임시 번역을 씁니다."""
+    ko = {a["link"]: a["title_ko"] for a in arts if a.get("title_ko")}
+    uniq = {}
+    for a in sorted(arts, key=lambda x: x["date"], reverse=True):
+        if a["link"] not in ko and a["link"] not in uniq and lang_of(a["title"]) != "ko":
+            uniq[a["link"]] = a
+    todo = list(uniq.values())
+    done = _deepl(todo) if DEEPL_KEY else _mymemory(todo)
+    for a in todo:
+        if a.get("title_ko"):
+            ko[a["link"]] = a["title_ko"]
+    for a in arts:
+        if a["link"] in ko:
+            a["title_ko"] = ko[a["link"]]
+    print(f"[번역] {'DeepL' if DEEPL_KEY else '무료 임시 번역'}으로 {done}건 번역, 남은 대기 {len(todo) - done}건")
 
 # ───────── 태그(성분·제형·이벤트)와 브랜드 ─────────
 TAGS = {
@@ -287,16 +348,55 @@ def collect_pool(pool, queries, ok):
             print(f"[경고] '{q}' 수집 실패: {e}")
 
 def finalize(pool, cutoff, cap):
-    seen, arts = set(), []
+    idx, arts = {}, []
     for a in sorted(pool.values(), key=lambda x: x["date"], reverse=True):
         if datetime.fromisoformat(a["date"]) < cutoff:
             continue
         key = re.sub(r"\W+", "", a["title"].lower())
-        if key in seen:
+        if key in idx:
+            old = arts[idx[key]]
+            if not old.get("image") and a.get("image"):
+                arts[idx[key]] = a
             continue
-        seen.add(key)
+        idx[key] = len(arts)
         arts.append(a)
     return arts[:cap]
+
+GDELT_QUERIES = {
+    "global": ['("beauty from within" OR nutricosmetic OR "ingestible beauty") sourcelang:english'],
+    "kr": ['(이너뷰티 OR "먹는 뷰티" OR "뷰티 서플리먼트") sourcelang:korean'],
+    "us": ['("inner beauty" OR nutricosmetics OR "beauty supplements") sourcecountry:US sourcelang:english'],
+    "jp": ['(インナービューティー OR 美容サプリ) sourcelang:japanese'],
+    "cn": ['(口服美容 OR 内服美容) sourcecountry:CH'],
+    "tw": ['(口服美容 OR 美容保健食品) sourcecountry:TW'],
+}
+
+def gdelt(query):
+    q = urllib.parse.urlencode({"query": query, "mode": "artlist", "format": "json", "maxrecords": "75", "sort": "datedesc", "timespan": "60d"})
+    req = urllib.request.Request("https://api.gdeltproject.org/api/v2/doc/doc?" + q, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        data = json.loads(r.read().decode("utf-8", "ignore"))
+    items = []
+    for it in data.get("articles", []):
+        try:
+            dt = datetime.strptime(it["seendate"], "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
+        except Exception:
+            continue
+        img = it.get("socialimage") or ""
+        items.append({"title": (it.get("title") or "").strip(), "link": it["url"], "source": it.get("domain", ""),
+                      "domain": (it.get("domain") or "").lower().removeprefix("www."),
+                      "date": dt.isoformat(), "image": img if img.startswith("http") else ""})
+    return items
+
+def collect_gdelt(pool, queries, ok):
+    for q in queries:
+        try:
+            for a in gdelt(q):
+                if a["title"] and ok(a):
+                    pool.setdefault(a["link"], a)
+        except Exception as e:
+            print(f"[경고] GDELT 수집 실패: {e!r}")
+        time.sleep(6)   # GDELT는 5초에 한 번만 요청하길 권장합니다
 
 def main():
     import time
@@ -315,6 +415,7 @@ def main():
         pool = {a["link"]: a for a in old.get(code, {}).get("articles", [])
                 if relevant(a["title"], a.get("source", ""), code)}
         collect_pool(pool, cfg["queries"], lambda a, code=code: relevant(a["title"], a.get("source", ""), code))
+        collect_gdelt(pool, GDELT_QUERIES.get(code, []), lambda a, code=code: relevant(a["title"], a.get("source", ""), code))
         arts = finalize(pool, cutoff, MAX_PER_COUNTRY)
         enrich_images(arts)
         result[code] = {"name": cfg["name"], "articles": arts}
