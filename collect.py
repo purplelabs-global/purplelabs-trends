@@ -1,5 +1,5 @@
 """국가별 이너뷰티 기사를 구글 뉴스 RSS에서 수집해 data/articles.json에 저장합니다."""
-import json, os, re, urllib.parse, urllib.request
+import base64, json, os, re, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -19,6 +19,13 @@ COUNTRIES = {
         ("site:innovamarketinsights.com beauty from within", "en-US", "US", "US:en"),
         ("site:dream.kotra.or.kr 이너뷰티", "ko", "KR", "KR:ko"),
         ("beauty from within market trend", "en-US", "US", "US:en"),
+    ]},
+    "kr": {"name": "한국", "queries": [
+        ("이너뷰티", "ko", "KR", "KR:ko"),
+        ("먹는 뷰티", "ko", "KR", "KR:ko"),
+        ("뷰티 서플리먼트", "ko", "KR", "KR:ko"),
+        ("이너뷰티 시장", "ko", "KR", "KR:ko"),
+        ("콜라겐 건기식 신제품", "ko", "KR", "KR:ko"),
     ]},
     "us": {"name": "미국", "queries": [
         ("inner beauty supplements", "en-US", "US", "US:en"),
@@ -90,8 +97,8 @@ def relevant(title, source="", country=""):
     if any(k in t for k in EXCLUDE_TITLE): return False
     if any(k in (source or "").lower() for k in EXCLUDE_SOURCES): return False
     lang = lang_of(title)
-    if country != "global" and lang == "ko" and not any(w in title for w in KO_COUNTRY_WORDS.get(country, [])): return False
-    if country != "global" and lang == "en" and any(w in (t + " ") for w in OTHER_COUNTRIES_EN): return False
+    if country in KO_COUNTRY_WORDS and lang == "ko" and not any(w in title for w in KO_COUNTRY_WORDS[country]): return False
+    if country == "us" and lang == "en" and any(w in (t + " ") for w in OTHER_COUNTRIES_EN): return False
     if any(k.lower() in t for k in STRONG): return True
     return any(k.lower() in t for k in WEAK) and any(k.lower() in t for k in BUSINESS)
 
@@ -123,19 +130,36 @@ def parse(xml_bytes):
                           "date": dt.astimezone(timezone.utc).isoformat()})
     return items
 
+
 # ───────── 이미지 · 번역 (실패해도 수집은 계속됩니다) ─────────
 MAX_ENRICH = 30   # 한 번 실행할 때 이미지를 찾아볼 기사 수 (새 기사부터)
 DEEPL_KEY = os.environ.get("DEEPL_API_KEY", "").strip()
 
+STATS = {"tried": 0, "decoded": 0, "found": 0, "err": ""}
+
+def local_decode(link):
+    """예전 형식의 구글 뉴스 링크는 네트워크 없이도 실제 주소를 꺼낼 수 있습니다."""
+    try:
+        token = re.search(r"/articles/([^?/]+)", link).group(1)
+        raw = base64.urlsafe_b64decode(token + "=" * (-len(token) % 4))
+        m = re.search(rb"https?://[\x21-\x7e]+", raw)
+        return m.group(0).decode() if m else None
+    except Exception:
+        return None
+
 def real_url(link):
     """구글 뉴스 링크를 실제 기사 주소로 바꿉니다."""
+    u = local_decode(link)
+    if u:
+        return u
     try:
         from googlenewsdecoder import gnewsdecoder
         r = gnewsdecoder(link, interval=1)
         if r.get("status"):
             return r["decoded_url"]
-    except Exception:
-        pass
+        STATS["err"] = "decoder: " + str(r.get("message"))[:120]
+    except Exception as e:
+        STATS["err"] = "decoder: " + repr(e)[:120]
     return None
 
 def og_image(url):
@@ -152,19 +176,24 @@ def og_image(url):
                 return img
     return ""
 
-def enrich_images(arts):
+def enrich_images(arts, limit=None):
     done = 0
     for a in arts:
-        if "image" in a or done >= MAX_ENRICH:
+        if a.get("image") or a.get("image_tries", 0) >= 3 or done >= (limit or MAX_ENRICH):
             continue
         done += 1
+        STATS["tried"] += 1
+        a["image_tries"] = a.get("image_tries", 0) + 1
         a["image"] = ""
         try:
             u = real_url(a["link"])
             if u:
+                STATS["decoded"] += 1
                 a["image"] = og_image(u)
-        except Exception:
-            pass
+                if a["image"]:
+                    STATS["found"] += 1
+        except Exception as e:
+            STATS["err"] = "image: " + repr(e)[:120]
 
 def translate_titles(arts):
     """DEEPL_API_KEY가 있을 때만 한국어가 아닌 제목을 한국어로 번역합니다."""
@@ -186,43 +215,132 @@ def translate_titles(arts):
             print(f"[경고] 번역 실패: {e}")
             break
 
+# ───────── 태그(성분·제형·이벤트)와 브랜드 ─────────
+TAGS = {
+    "ing": {
+        "콜라겐": ["collagen", "콜라겐", "コラーゲン", "胶原", "膠原"],
+        "프로바이오틱스": ["probiotic", "프로바이오틱스", "유산균", "乳酸菌", "益生菌"],
+        "히알루론산": ["hyaluron", "히알루론", "ヒアルロン", "玻尿酸", "透明质酸", "透明質酸"],
+        "세라마이드": ["ceramide", "세라마이드", "セラミド", "神经酰胺", "神經醯胺"],
+        "비타민C": ["vitamin c", "비타민c", "비타민 c", "ビタミンc", "维生素c", "維生素c"],
+        "엘라스틴": ["elastin", "엘라스틴", "エラスチン", "弹性蛋白", "彈性蛋白"],
+        "글루타치온": ["glutathione", "글루타치온", "グルタチオン", "谷胱甘肽"],
+    },
+    "form": {
+        "젤리": ["jelly", "gummy", "gummies", "젤리", "구미", "ゼリー", "グミ", "软糖", "軟糖", "果冻", "果凍"],
+        "음료": ["drink", "beverage", "shots", "음료", "드링크", "ドリンク", "飲料", "饮料"],
+        "정제·캡슐": ["tablet", "capsule", "softgel", "정제", "캡슐", "錠", "カプセル", "胶囊", "膠囊"],
+        "분말·스틱": ["powder", "stick pack", "분말", "파우더", "스틱", "粉末", "スティック"],
+    },
+    "ev": {
+        "신제품": ["launch", "unveil", "introduces", "new product", "debut", "출시", "신제품", "선보", "新発売", "発売", "新品", "上市", "推出"],
+        "투자·증설": ["investment", "invests", "investing", "investor", "funding round", "acquir", "capacity", "투자", "증설", "인수", "増産", "買収", "投資", "收购", "收購", "融资", "融資"],
+        "진출·유통": ["enters", "expands", "expansion", "retail", "진출", "입점", "수출", "進出", "入驻", "入駐", "海外"],
+        "규제": ["regulat", "fda", "banned", "approval", "규제", "승인", "인증", "規制", "機能性表示", "监管", "監管", "gmp"],
+    },
+}
+BRAND_CONTEXT = ["beauty", "supplement", "collagen", "probiotic", "inner", "뷰티", "이너뷰티", "건기식", "건강기능식품", "보충제", "콜라겐", "유산균",
+                 "美容", "サプリ", "コラーゲン", "栄養", "保健", "营养", "營養", "胶原", "膠原", "益生菌", "乳酸菌"]
+CTX_QUERY = {"kr": ["이너뷰티", "신제품"], "us": ["supplement", "launch"], "jp": ["サプリ", "新発売"],
+             "cn": ["口服美容", "新品"], "tw": ["保健食品", "新品"]}
+COUNTRY_LANG = {"kr": ("ko", "KR", "KR:ko"), "us": ("en-US", "US", "US:en"), "jp": ("ja", "JP", "JP:ja"),
+                "cn": ("zh-CN", "CN", "CN:zh-Hans"), "tw": ("zh-TW", "TW", "TW:zh-Hant")}
+
+def load_brands():
+    try:
+        return json.load(open("brands.json", encoding="utf-8")).get("brands", [])
+    except Exception as e:
+        print(f"[경고] brands.json을 읽지 못했습니다: {e}")
+        return []
+
+def term_in(t, term):
+    term = term.lower()
+    if term.isascii() and len(term) <= 5:
+        return re.search(r"(?<![a-z0-9])" + re.escape(term) + r"(?![a-z0-9])", t) is not None
+    return term in t
+
+def brand_hits(title, brands):
+    t = title.lower()
+    return [b["name"] for b in brands if any(term_in(t, x) for x in b["terms"])]
+
+def relevant_brand(title, source, b):
+    t = title.lower()
+    if any(k in t for k in EXCLUDE_TITLE) or any(k in (source or "").lower() for k in EXCLUDE_SOURCES):
+        return False
+    if not any(term_in(t, x) for x in b["terms"]):
+        return False
+    return (not b.get("strict")) or any(k in t for k in BRAND_CONTEXT)
+
+def tag(a, brands):
+    t = (a["title"] + " " + (a.get("title_ko") or "")).lower()
+    for key, groups in TAGS.items():
+        a[key] = [name for name, words in groups.items() if any(w in t for w in words)]
+    a["brands"] = brand_hits(a["title"], brands)
+
+def collect_pool(pool, queries, ok):
+    for q, hl, gl, ceid in queries:
+        try:
+            for a in parse(fetch(q, hl, gl, ceid)):
+                if ok(a):
+                    pool.setdefault(a["link"], a)
+        except Exception as e:
+            print(f"[경고] '{q}' 수집 실패: {e}")
+
+def finalize(pool, cutoff, cap):
+    seen, arts = set(), []
+    for a in sorted(pool.values(), key=lambda x: x["date"], reverse=True):
+        if datetime.fromisoformat(a["date"]) < cutoff:
+            continue
+        key = re.sub(r"\W+", "", a["title"].lower())
+        if key in seen:
+            continue
+        seen.add(key)
+        arts.append(a)
+    return arts[:cap]
+
 def main():
+    import time
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=KEEP_DAYS)
-    old = {}
+    raw = {}
     if os.path.exists(OUT):
         try:
-            old = json.load(open(OUT, encoding="utf-8")).get("countries", {})
+            raw = json.load(open(OUT, encoding="utf-8"))
         except Exception:
-            old = {}
+            raw = {}
+    old, old_brands = raw.get("countries", {}), raw.get("brands", {})
+    brands = load_brands()
     result = {}
     for code, cfg in COUNTRIES.items():
         pool = {a["link"]: a for a in old.get(code, {}).get("articles", [])
                 if relevant(a["title"], a.get("source", ""), code)}
-        for q, hl, gl, ceid in cfg["queries"]:
-            try:
-                for a in parse(fetch(q, hl, gl, ceid)):
-                    if relevant(a["title"], a.get("source", ""), code):
-                        pool.setdefault(a["link"], a)
-            except Exception as e:
-                print(f"[경고] {cfg['name']} '{q}' 수집 실패: {e}")
-        seen_titles, arts = set(), []
-        for a in sorted(pool.values(), key=lambda x: x["date"], reverse=True):
-            if datetime.fromisoformat(a["date"]) < cutoff:
-                continue
-            key = re.sub(r"\W+", "", a["title"].lower())
-            if key in seen_titles:
-                continue
-            seen_titles.add(key)
-            arts.append(a)
-        arts = arts[:MAX_PER_COUNTRY]
+        collect_pool(pool, cfg["queries"], lambda a, code=code: relevant(a["title"], a.get("source", ""), code))
+        arts = finalize(pool, cutoff, MAX_PER_COUNTRY)
         enrich_images(arts)
-        translate_titles(arts)
         result[code] = {"name": cfg["name"], "articles": arts}
-        print(f"{cfg['name']}: {len(result[code]['articles'])}건")
+        print(f"{cfg['name']}: {len(arts)}건")
+    brand_out, brand_arts = {}, []
+    for b in brands:
+        bid = re.sub(r"[^a-z0-9]+", "", b["name"].lower()) or b["name"]
+        pool = {a["link"]: a for a in old_brands.get(bid, {}).get("articles", [])
+                if relevant_brand(a["title"], a.get("source", ""), b)}
+        hl, gl, ceid = COUNTRY_LANG[b["country"]]
+        queries = [(f"{q} {c}", hl, gl, ceid) for q in b["q"] for c in CTX_QUERY[b["country"]]]
+        collect_pool(pool, queries, lambda a, b=b: relevant_brand(a["title"], a.get("source", ""), b))
+        arts = finalize(pool, cutoff, 40)
+        enrich_images(arts, limit=5)
+        brand_out[bid] = {"name": b["name"], "country": b["country"], "articles": arts}
+        brand_arts += arts
+        print(f"브랜드 {b['name']}: {len(arts)}건")
+        time.sleep(0.5)
+    all_arts = [a for v in result.values() for a in v["articles"]] + brand_arts
+    translate_titles(all_arts)
+    for a in all_arts:
+        tag(a, brands)
+    print(f"[이미지] 시도 {STATS['tried']} / 주소 변환 성공 {STATS['decoded']} / 이미지 발견 {STATS['found']} / 마지막 오류: {STATS['err'] or '없음'}")
     os.makedirs("data", exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
-        json.dump({"updated": now.isoformat(), "countries": result}, f, ensure_ascii=False, indent=1)
+        json.dump({"updated": now.isoformat(), "countries": result, "brands": brand_out}, f, ensure_ascii=False, indent=1)
 
 if __name__ == "__main__":
     main()
