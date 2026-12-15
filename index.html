@@ -11,164 +11,131 @@
 body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.6;font-size:16px}
 .wrap{max-width:1080px;margin:0 auto;padding:32px 20px 70px}
 h1{font-size:30px;margin:0 0 4px;letter-spacing:-.03em}
-h2{font-size:17px;margin:26px 0 6px}
+.brand{display:flex;align-items:center;gap:12px}
+#logo{height:38px;width:auto}
 .sub{color:var(--sub);font-size:14px;margin:0}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:14px 0 10px;margin-top:8px;border-bottom:1px solid var(--line)}
 .tabs{display:flex;gap:6px;flex-wrap:wrap}
-.tabs button{font:inherit;font-weight:600;border:0;background:transparent;color:var(--sub);padding:8px 16px;border-radius:999px;cursor:pointer}
+.tabs button{font:inherit;font-weight:600;border:0;background:transparent;color:var(--sub);padding:8px 15px;border-radius:999px;cursor:pointer}
 .tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
 .tabs small{font-weight:400;opacity:.7;margin-left:4px}
-.tabs.s button{font-size:14px;padding:6px 13px}
-.tabs.s button[aria-selected="true"]{background:var(--accbg);color:var(--acc)}
-.crow{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:8px 0}
-.clab{font-size:12.5px;color:var(--sub);min-width:46px}
+.panel{margin:16px 0 4px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row input,.row select{font:inherit;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px 14px}
+.row input{flex:1;min-width:220px;font-size:16px}
+.row select{max-width:240px}
+.crow{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:10px 0 4px}
 .crow button{font:inherit;font-size:13.5px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:5px 12px;border-radius:999px;cursor:pointer}
 .crow button[aria-pressed="true"]{border-color:var(--acc);background:var(--accbg);color:var(--acc);font-weight:600}
-.crow input{font:inherit;flex:1;min-width:180px;max-width:320px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:7px 12px}
-.count{color:var(--sub);font-size:13.5px;margin:16px 0 12px}
-.note{font-size:12.5px;color:var(--sub);margin:6px 0}
+.note{font-size:12.5px;color:var(--sub);margin:6px 0 0}
+.count{color:var(--sub);font-size:13.5px;margin:18px 0 12px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
 .card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s}
 .card:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(0,0,0,.10)}
 .thumb{aspect-ratio:16/9;background:var(--accbg);display:flex;align-items:center;justify-content:center;overflow:hidden}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.thumb img.fav{width:60px;height:60px;object-fit:contain;background:#fff;border-radius:14px;padding:8px}
 .thumb span{font-size:34px;font-weight:700;color:#fff}
 .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
 .meta{font-size:12.5px;color:var(--sub)}
 .meta b{color:var(--acc);font-weight:600}
 .t{font-size:17px;font-weight:700;line-height:1.45;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .o{font-size:13px;color:var(--sub);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.tags{display:flex;gap:5px;flex-wrap:wrap}
-.tag{font-size:11.5px;padding:1px 8px;border-radius:999px;background:var(--accbg);color:var(--acc)}
-.tag.b{background:var(--ink);color:var(--bg)}
 .go{margin-top:auto;padding-top:6px;font-size:13px;color:var(--acc);font-weight:600}
 .empty{color:var(--sub);padding:40px 0;text-align:center}
-.sc{overflow-x:auto}
-.tbl{border-collapse:collapse;width:100%;min-width:480px;font-size:13.5px}
-.tbl th,.tbl td{border:1px solid var(--line);padding:8px 10px;text-align:center}
-.tbl th{background:var(--card);font-weight:600}
-.tbl th:first-child{text-align:left}
-.tbl td.h{cursor:pointer;font-weight:700}
-.tbl td.z{color:var(--sub);opacity:.5}
 .foot{margin-top:36px;font-size:12.5px;color:var(--sub)}
 @media (max-width:560px){h1{font-size:25px}.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="wrap">
-<h1>이너뷰티 글로벌 동향</h1>
+<div class="brand"><img id="logo" alt="" hidden><h1 id="ttl">이너뷰티 글로벌 동향</h1></div>
+<p class="sub" id="tag" hidden></p>
 <p class="sub" id="updated">불러오는 중…</p>
 <div class="bar"><div class="tabs" id="nav"></div></div>
-<div id="ctl"></div>
+<div class="panel" id="panel">
+<div class="row"><input id="q" type="search" placeholder="검색어를 입력하세요 (예: 콜라겐 젤리 -할인)"><select id="src"><option value="">모든 언론사</option></select></div>
+<div class="crow" id="opt"></div>
+<p class="note">띄어쓰기로 구분한 단어가 모두 들어간 기사를 찾고, 단어 앞에 - 를 붙이면 그 단어가 있는 기사는 뺍니다. 한국어 번역 제목, 원문 제목, 언론사 이름에서 찾습니다.</p>
+</div>
 <div class="count" id="count"></div>
 <div class="grid" id="grid"></div>
-<p class="foot">기사 제목·대표 이미지·링크만 자동 수집해 보여주며, 저작권은 각 언론사에 있습니다. 태그(성분·제형·이벤트·브랜드)는 제목의 단어로 자동 분류해서 틀리거나 빠질 수 있습니다. 한국어 제목은 자동 번역입니다.</p>
+<p class="foot" id="foot">기사 제목·대표 이미지·링크만 자동 수집해 보여주며, 저작권은 각 언론사에 있습니다. 카드를 누르면 원문으로 이동합니다. 한국어 제목은 자동 번역이라 부정확할 수 있습니다.</p>
 </div>
 <script>
-var CN={kr:"한국",us:"미국",jp:"일본",cn:"중국",tw:"대만"},COUNTRY_TABS=["global","kr","us","jp","cn","tw"];
-var ING=["콜라겐","프로바이오틱스","히알루론산","세라마이드","비타민C","엘라스틴","글루타치온"],FORM=["젤리","음료","정제·캡슐","분말·스틱"],EV=["신제품","투자·증설","진출·유통","규제"];
-var VIEWS=[["news","기사"],["brands","경쟁사"],["new","신제품"],["idea","아이디어 보드"]];
-var DATA=null,IG=null,POOL=null,VIEW="news",CUR="global",DAYS=0,Q="",F={ev:"",ing:"",form:"",ctry:"",br:""},CELL=null;
+var TABS=[["all","전체"],["global","글로벌·종합"],["kr","한국"],["us","미국"],["jp","일본"],["cn","중국"],["tw","대만"]];
+var DATA=null,IG=null,POOL=null,TAB="all",DAYS=0,Q="",SRC="",PIC=false;
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
-function has(a,k,v){return (a[k]||[]).indexOf(v)>=0}
 function ago(iso){var d=Math.floor((Date.now()-new Date(iso))/864e5);return d<=0?"오늘":d===1?"어제":d<30?d+"일 전":new Date(iso).toISOString().slice(0,10)}
 function hue(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))%360;return h}
 function byDate(a,b){return a.date<b.date?1:-1}
+function srcOf(a){return a.source||a.domain||""}
 function pool(){
   if(POOL)return POOL;var m={},o=[];
   ["kr","us","jp","cn","tw","global"].forEach(function(c){((DATA.countries[c]||{}).articles||[]).forEach(function(a){if(!m[a.link]){a._c=c;m[a.link]=1;o.push(a)}})});
   var B=DATA.brands||{};Object.keys(B).forEach(function(k){(B[k].articles||[]).forEach(function(a){if(!m[a.link]){a._c=B[k].country;m[a.link]=1;o.push(a)}})});
   o.sort(byDate);POOL=o;return o;
 }
-function tagsOf(a){var w=el("div","tags");
-  (a.brands||[]).forEach(function(x){w.appendChild(el("span","tag b",x))});
-  (a.ev||[]).concat(a.ing||[],a.form||[]).forEach(function(x){w.appendChild(el("span","tag",x))});
-  return w.childNodes.length?w:null}
+function base(t){
+  if(t==="all")return pool();
+  if(t==="global")return ((DATA.countries.global||{}).articles||[]).slice().sort(byDate);
+  return pool().filter(function(a){return a._c===t});
+}
+function tokens(q){var inc=[],exc=[],re=/"([^"]+)"|(\S+)/g,m;while((m=re.exec(q))){var w=(m[1]||m[2]).toLowerCase();if(!m[1]&&w.charAt(0)==="-"&&w.length>1)exc.push(w.slice(1));else inc.push(w)}return [inc,exc]}
+function filtered(){
+  var tk=tokens(Q),cut=DAYS?Date.now()-DAYS*864e5:0;
+  return base(TAB).filter(function(a){
+    if(cut&&new Date(a.date)<cut)return false;
+    if(SRC&&srcOf(a)!==SRC)return false;
+    if(PIC&&!a.image)return false;
+    var h=((a.title_ko||"")+" "+a.title+" "+srcOf(a)).toLowerCase();
+    for(var i=0;i<tk[0].length;i++)if(h.indexOf(tk[0][i])<0)return false;
+    for(var j=0;j<tk[1].length;j++)if(h.indexOf(tk[1][j])>=0)return false;
+    return true});
+}
 function card(a){
   var c=el("a","card");c.href=a.link;c.target="_blank";c.rel="noopener noreferrer";
-  var th=el("div","thumb"),src=a.source||"기사";
-  function ph(){th.innerHTML="";th.style.background="hsl("+hue(src)+",38%,46%)";th.appendChild(el("span",null,src.trim().charAt(0).toUpperCase()))}
-  if(a.image&&/^https?:/.test(a.image)){var im=new Image();im.loading="lazy";im.referrerPolicy="no-referrer";im.alt="";im.onerror=ph;im.src=a.image;th.appendChild(im)}else ph();
-  var b=el("div","body"),m=el("div","meta");m.appendChild(el("b",null,src));m.appendChild(document.createTextNode(" · "+ago(a.date)));
+  var th=el("div","thumb"),src=srcOf(a)||"기사";
+  function letter(){th.innerHTML="";th.style.background="hsl("+hue(src)+",38%,46%)";th.appendChild(el("span",null,src.trim().charAt(0).toUpperCase()))}
+  function fav(){
+    if(a.domain&&/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(a.domain)){th.innerHTML="";th.style.background="hsl("+hue(src)+",30%,90%)";
+      var f=new Image();f.className="fav";f.alt="";f.referrerPolicy="no-referrer";f.onerror=letter;f.src="https://www.google.com/s2/favicons?domain="+a.domain+"&sz=128";th.appendChild(f)}else letter()}
+  if(a.image&&/^https?:/.test(a.image)){var im=new Image();im.loading="lazy";im.referrerPolicy="no-referrer";im.alt="";im.onerror=fav;im.src=a.image;th.appendChild(im)}else fav();
+  var b=el("div","body"),m=el("div","meta");m.appendChild(el("b",null,srcOf(a)));m.appendChild(document.createTextNode(" · "+ago(a.date)));
   b.appendChild(m);b.appendChild(el("div","t",a.title_ko||a.title));
   if(a.title_ko&&a.title_ko!==a.title)b.appendChild(el("div","o",a.title));
-  var tg=tagsOf(a);if(tg)b.appendChild(tg);
   b.appendChild(el("div","go","원문 보기 →"));c.appendChild(th);c.appendChild(b);return c;
 }
-function chipRow(label,opts,cur,fn){
-  var w=el("div","crow");if(label)w.appendChild(el("span","clab",label));
-  opts.forEach(function(o){var b=el("button",null,o[1]);b.setAttribute("aria-pressed",o[0]===cur?"true":"false");b.onclick=function(){fn(o[0]===cur?"":o[0])};w.appendChild(b)});
-  return w;
-}
-function opts(list){return [["","전체"]].concat(list.map(function(x){return [x,x]}))}
-function inDays(a){return !DAYS||(Date.now()-new Date(a.date))<=DAYS*864e5}
+function sync(){var p=new URLSearchParams();if(Q)p.set("q",Q);if(TAB!=="all")p.set("t",TAB);if(DAYS)p.set("d",DAYS);if(SRC)p.set("s",SRC);if(PIC)p.set("p","1");
+  try{history.replaceState(null,"",p.toString()?"?"+p.toString():location.pathname)}catch(e){}}
 function nav(){
-  var box=document.getElementById("nav");box.innerHTML="";
-  var v=VIEWS.slice();if(IG&&((IG.accounts||[]).length||(IG.posts||[]).length))v.push(["ig","인스타그램"]);
-  v.forEach(function(x){var b=el("button",null,x[1]);b.setAttribute("aria-selected",x[0]===VIEW?"true":"false");b.onclick=function(){VIEW=x[0];CELL=null;nav();render()};box.appendChild(b)});
+  var box=document.getElementById("nav");box.innerHTML="";var T=TABS.slice();
+  if(IG&&((IG.accounts||[]).length||(IG.posts||[]).length))T.push(["ig","인스타그램"]);
+  T.forEach(function(x){if(x[0]==="global"&&!DATA.countries.global)return;
+    var b=el("button",null,x[1]);if(x[0]!=="ig"){b.appendChild(el("small",null,String(base(x[0]).length)))}
+    b.setAttribute("aria-selected",x[0]===TAB?"true":"false");b.onclick=function(){TAB=x[0];sync();nav();render()};box.appendChild(b)});
 }
-function show(list,g){
-  document.getElementById("count").textContent=list.length+"건";
-  if(!list.length){g.appendChild(el("div","empty","조건에 맞는 기사가 없습니다."));return}
-  list.forEach(function(a){g.appendChild(card(a))});
+function opts(){
+  var box=document.getElementById("opt");box.innerHTML="";
+  [[0,"전체 기간"],[7,"최근 7일"],[30,"최근 30일"],[90,"최근 90일"]].forEach(function(p){var b=el("button",null,p[1]);b.setAttribute("aria-pressed",p[0]===DAYS?"true":"false");b.onclick=function(){DAYS=p[0];sync();opts();render()};box.appendChild(b)});
+  var pb=el("button",null,"사진 있는 기사만");pb.setAttribute("aria-pressed",PIC?"true":"false");pb.onclick=function(){PIC=!PIC;sync();opts();render()};box.appendChild(pb);
+  var rb=el("button",null,"조건 초기화");rb.onclick=function(){Q="";SRC="";DAYS=0;PIC=false;document.getElementById("q").value="";sync();opts();render()};box.appendChild(rb);
+}
+function srcList(){
+  var sel=document.getElementById("src"),cnt={};base(TAB).forEach(function(a){var s=srcOf(a);if(s)cnt[s]=(cnt[s]||0)+1});
+  var ks=Object.keys(cnt).sort(function(a,b){return cnt[b]-cnt[a]}).slice(0,60);
+  if(SRC&&ks.indexOf(SRC)<0)ks.push(SRC);
+  sel.innerHTML="";var o=el("option",null,"모든 언론사");o.value="";sel.appendChild(o);
+  ks.forEach(function(k){var x=el("option",null,k+" ("+(cnt[k]||0)+")");x.value=k;if(k===SRC)x.selected=true;sel.appendChild(x)});
 }
 function render(){
-  var ctl=document.getElementById("ctl"),g=document.getElementById("grid");ctl.innerHTML="";g.innerHTML="";document.getElementById("count").textContent="";
-  if(VIEW==="news")viewNews(ctl,g);else if(VIEW==="brands")viewBrands(ctl,g);else if(VIEW==="new")viewNew(ctl,g);else if(VIEW==="idea")viewIdea(ctl,g);else renderIG(g);
-}
-function viewNews(ctl,g){
-  var t=el("div","tabs s");
-  COUNTRY_TABS.forEach(function(c){var d=DATA.countries[c];if(!d)return;var b=el("button",null,d.name);b.appendChild(el("small",null,String((d.articles||[]).length)));b.setAttribute("aria-selected",c===CUR?"true":"false");b.onclick=function(){CUR=c;render()};t.appendChild(b)});
-  ctl.appendChild(t);
-  var r=el("div","crow");var inp=el("input");inp.type="search";inp.placeholder="제목·언론사 검색";inp.value=Q;
-  inp.oninput=function(e){Q=e.target.value.trim().toLowerCase();g.innerHTML="";list()};r.appendChild(inp);
-  [[0,"전체"],[7,"최근 7일"],[30,"최근 30일"]].forEach(function(p){var b=el("button",null,p[1]);b.setAttribute("aria-pressed",p[0]===DAYS?"true":"false");b.onclick=function(){DAYS=p[0];render()};r.appendChild(b)});
-  ctl.appendChild(r);
-  function list(){show(((DATA.countries[CUR]||{}).articles||[]).filter(function(a){return inDays(a)&&(!Q||((a.title_ko||"")+" "+a.title+" "+(a.source||"")).toLowerCase().indexOf(Q)>=0)}),g)}
-  list();
-}
-function viewBrands(ctl,g){
-  var B=DATA.brands||{},ids=Object.keys(B);
-  if(!ids.length){g.appendChild(el("div","empty","경쟁사 데이터는 다음 자동 수집 이후에 채워집니다."));return}
-  var cut=Date.now()-30*864e5;
-  ["kr","us","cn","jp","tw"].forEach(function(c){
-    var ks=ids.filter(function(k){return B[k].country===c}).sort(function(a,b){return n30(B[b])-n30(B[a])});
-    if(!ks.length)return;
-    var w=el("div","crow");w.appendChild(el("span","clab",CN[c]));
-    ks.forEach(function(k){var b=el("button",null,B[k].name+" "+n30(B[k]));b.setAttribute("aria-pressed",F.br===k?"true":"false");b.onclick=function(){F.br=F.br===k?"":k;render()};w.appendChild(b)});
-    ctl.appendChild(w);
-  });
-  function n30(b){return (b.articles||[]).filter(function(a){return new Date(a.date)>=cut}).length}
-  ctl.appendChild(chipRow("이벤트",opts(EV),F.ev,function(v){F.ev=v;render()}));
-  ctl.appendChild(el("div","note","브랜드 옆 숫자는 최근 30일 기사 수입니다. 브랜드를 누르면 그 브랜드 기사만 보입니다."));
-  var out=[];ids.forEach(function(k){if(F.br&&F.br!==k)return;B[k].articles.forEach(function(a){if(F.ev&&!has(a,"ev",F.ev))return;a._bn=B[k].name;out.push(a)})});
-  out.sort(byDate);show(out,g);
-}
-function viewNew(ctl,g){
-  ctl.appendChild(chipRow("성분",opts(ING),F.ing,function(v){F.ing=v;render()}));
-  ctl.appendChild(chipRow("제형",opts(FORM),F.form,function(v){F.form=v;render()}));
-  ctl.appendChild(chipRow("국가",[["","전체"]].concat(Object.keys(CN).map(function(k){return [k,CN[k]]})),F.ctry,function(v){F.ctry=v;render()}));
-  show(pool().filter(function(a){return has(a,"ev","신제품")&&(!F.ing||has(a,"ing",F.ing))&&(!F.form||has(a,"form",F.form))&&(!F.ctry||a._c===F.ctry)}),g);
-}
-function heat(rows,cols,colLabel,cnt,pick){
-  var mx=1,m=rows.map(function(r){return cols.map(function(c){var n=cnt(r,c);if(n>mx)mx=n;return n})});
-  var sc=el("div","sc"),t=el("table","tbl"),h=el("tr");h.appendChild(el("th",null,""));cols.forEach(function(c){h.appendChild(el("th",null,colLabel(c)))});t.appendChild(h);
-  rows.forEach(function(r,i){var tr=el("tr");tr.appendChild(el("th",null,r));cols.forEach(function(c,j){var n=m[i][j],td=el("td",n?"h":"z",n?String(n):"–");
-    if(n){var al=.12+.78*n/mx;td.style.background="rgba(47,125,109,"+al+")";td.style.color=al>.5?"#fff":"inherit";td.onclick=function(){CELL=pick(r,c);render();window.scrollTo(0,document.getElementById("grid").offsetTop-120)}}
-    tr.appendChild(td)});t.appendChild(tr)});
-  sc.appendChild(t);return sc;
-}
-function viewIdea(ctl,g){
-  var P=pool();
-  if(!P.some(function(a){return a.ing}))ctl.appendChild(el("div","note","태그는 다음 자동 수집 이후에 채워집니다."));
-  ctl.appendChild(el("h2",null,"성분 × 제형: 어떤 조합이 많이 다뤄지고 있나"));
-  ctl.appendChild(heat(ING,FORM,function(c){return c},function(r,c){return P.filter(function(a){return has(a,"ing",r)&&has(a,"form",c)}).length},function(r,c){return {t:r+" × "+c,f:function(a){return has(a,"ing",r)&&has(a,"form",c)}}}));
-  ctl.appendChild(el("div","note","진한 칸은 기사가 많은 조합, 비어 있는(–) 칸은 기사에서 덜 다뤄진 조합입니다. 숫자는 기사 수이며 시장 규모나 판매량이 아닙니다. 칸을 누르면 해당 기사가 아래에 나옵니다."));
-  ctl.appendChild(el("h2",null,"국가별 비교: 성분·제형별 기사 수"));
-  var ctr=Object.keys(CN);
-  ctl.appendChild(heat(ING.concat(FORM),ctr,function(c){return CN[c]},function(r,c){return P.filter(function(a){return a._c===c&&(has(a,"ing",r)||has(a,"form",r))}).length},function(r,c){return {t:CN[c]+" · "+r,f:function(a){return a._c===c&&(has(a,"ing",r)||has(a,"form",r))}}}));
-  ctl.appendChild(el("div","note","글로벌·종합 탭 기사는 국가 비교에서 제외됩니다."));
-  if(CELL){var l=P.filter(CELL.f);ctl.appendChild(el("h2",null,"선택: "+CELL.t));show(l,g)}
+  var g=document.getElementById("grid");g.innerHTML="";
+  var ig=TAB==="ig";document.getElementById("panel").style.display=ig?"none":"";
+  if(ig){renderIG(g);return}
+  srcList();var list=filtered();
+  document.getElementById("count").textContent="검색 결과 "+list.length+"건";
+  if(!list.length){g.appendChild(el("div","empty","조건에 맞는 기사가 없습니다. 검색어를 줄이거나 조건 초기화를 눌러 보세요."));return}
+  list.forEach(function(a){g.appendChild(card(a))});
 }
 function renderIG(g){
   document.getElementById("count").textContent="인스타그램은 직접 고른 계정과 게시물만 보여줍니다 (자동 수집 아님)";
@@ -187,11 +154,25 @@ function renderIG(g){
   });
   if(any){if(window.instgrm){window.instgrm.Embeds.process()}else if(!document.getElementById("igjs")){var s=document.createElement("script");s.id="igjs";s.async=true;s.src="https://www.instagram.com/embed.js";document.body.appendChild(s)}}
 }
+document.getElementById("q").addEventListener("input",function(e){Q=e.target.value.trim().toLowerCase();sync();render()});
+document.getElementById("src").addEventListener("change",function(e){SRC=e.target.value;sync();render()});
+fetch("site.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(s){
+  if(!s)return;var ttl=document.getElementById("ttl");
+  if(s.title)ttl.textContent=s.title;
+  document.title=ttl.textContent+(s.company?" | "+s.company:"");
+  if(s.tagline){var t=document.getElementById("tag");t.textContent=s.tagline;t.hidden=false}
+  if(s.logo&&/^[\w.\/-]+$/.test(s.logo)){var l=document.getElementById("logo");l.src=s.logo;l.hidden=false}
+  if(s.accent&&/^#[0-9a-fA-F]{6}$/.test(s.accent)){var r=document.documentElement.style;r.setProperty("--acc",s.accent);r.setProperty("--accbg","color-mix(in srgb,"+s.accent+" 15%,var(--card))")}
+  if(s.footer){var f=document.getElementById("foot");f.appendChild(document.createElement("br"));f.appendChild(document.createTextNode(s.footer))}
+}).catch(function(){});
 fetch("instagram.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){IG=d;if(DATA)nav()}).catch(function(){});
 fetch("data/articles.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
-  DATA=d;if(!d.countries[CUR])CUR=COUNTRY_TABS.filter(function(c){return d.countries[c]})[0]||"us";
+  DATA=d;var p=new URLSearchParams(location.search);
+  Q=(p.get("q")||"").toLowerCase();DAYS=parseInt(p.get("d")||"0",10)||0;SRC=p.get("s")||"";PIC=p.get("p")==="1";
+  var t=p.get("t");if(t&&TABS.some(function(x){return x[0]===t}))TAB=t;
+  document.getElementById("q").value=p.get("q")||"";
   var u=new Date(d.updated);document.getElementById("updated").textContent="마지막 업데이트 "+u.getFullYear()+"."+(u.getMonth()+1)+"."+u.getDate()+" · 매일 자동 갱신";
-  nav();render();
+  nav();opts();render();
 }).catch(function(){document.getElementById("updated").textContent="기사 데이터를 불러오지 못했습니다. 잠시 후 다시 시도해 주세요."});
 </script>
 </body>
