@@ -1,0 +1,42 @@
+{
+  "_설명": "국가별 바로가기 모음입니다. 링크가 바뀌었거나 추가하고 싶은 곳은 같은 형식으로 고치세요. name은 이름, url은 주소(https로 시작), note는 한 줄 설명입니다.",
+  "sections": [
+    {"name": "글로벌", "items": [
+      {"name": "Google 트렌드", "url": "https://trends.google.com/trends/", "note": "나라별 검색 관심도 비교"},
+      {"name": "KOTRA 해외시장뉴스", "url": "https://dream.kotra.or.kr/", "note": "국가별 현지 무역관 시장 보고서"},
+      {"name": "Euromonitor", "url": "https://www.euromonitor.com/", "note": "시장조사 기관 보도자료·인사이트"},
+      {"name": "Innova Market Insights", "url": "https://www.innovamarketinsights.com/", "note": "식품·건강 트렌드 분석"}
+    ]},
+    {"name": "한국", "items": [
+      {"name": "네이버 데이터랩", "url": "https://datalab.naver.com/", "note": "검색어 트렌드, 쇼핑 인사이트"},
+      {"name": "올리브영", "url": "https://www.oliveyoung.co.kr/", "note": "건강식품·이너뷰티 랭킹 확인"},
+      {"name": "쿠팡", "url": "https://www.coupang.com/", "note": "건강식품 판매 순위 확인"},
+      {"name": "식품의약품안전처", "url": "https://www.mfds.go.kr/", "note": "건강기능식품 규제·표시 기준"}
+    ]},
+    {"name": "미국", "items": [
+      {"name": "Amazon 베스트셀러", "url": "https://www.amazon.com/Best-Sellers/zgbs", "note": "카테고리별 판매 순위"},
+      {"name": "FDA 건강기능식품", "url": "https://www.fda.gov/food/dietary-supplements", "note": "미국 규제 가이드"},
+      {"name": "Google 트렌드", "url": "https://trends.google.com/trends/", "note": "지역을 미국으로 지정해 비교"}
+    ]},
+    {"name": "일본", "items": [
+      {"name": "楽天ランキング", "url": "https://ranking.rakuten.co.jp/", "note": "라쿠텐 판매 순위"},
+      {"name": "Amazon.co.jp ベストセラー", "url": "https://www.amazon.co.jp/gp/bestsellers", "note": "아마존 재팬 판매 순위"},
+      {"name": "@cosme", "url": "https://www.cosme.net/", "note": "뷰티 리뷰·랭킹"},
+      {"name": "Qoo10 Japan", "url": "https://www.qoo10.jp/", "note": "K-뷰티 인기 채널"},
+      {"name": "消費者庁", "url": "https://www.caa.go.jp/", "note": "기능성표시식품 제도 안내"}
+    ]},
+    {"name": "중국", "items": [
+      {"name": "天猫 (티몰)", "url": "https://www.tmall.com/", "note": "대표 이커머스 판매 순위"},
+      {"name": "京东 (징둥)", "url": "https://www.jd.com/", "note": "건강식품 판매 확인"},
+      {"name": "百度指数", "url": "https://index.baidu.com/", "note": "검색 관심도 지수"},
+      {"name": "小红书", "url": "https://www.xiaohongshu.com/", "note": "소비자 후기·트렌드"},
+      {"name": "国家市场监督管理总局", "url": "https://www.samr.gov.cn/", "note": "건강식품 규제 기관"}
+    ]},
+    {"name": "대만", "items": [
+      {"name": "蝦皮 (쇼피 대만)", "url": "https://shopee.tw/", "note": "대표 이커머스"},
+      {"name": "momo購物網", "url": "https://www.momoshop.com.tw/", "note": "대형 온라인 쇼핑몰"},
+      {"name": "PChome 24h", "url": "https://24h.pchome.com.tw/", "note": "온라인 쇼핑몰"},
+      {"name": "衛生福利部食品藥物管理署", "url": "https://www.fda.gov.tw/", "note": "대만 식품·약품 규제 기관"}
+    ]}
+  ]
+}
