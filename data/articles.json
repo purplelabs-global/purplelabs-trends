@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:28:00.867198+00:00",
+ "updated": "2026-12-15T06:52:40.733392+00:00",
  "countries": {
   "global": {
    "name": "글로벌·종합",
@@ -9,35 +9,828 @@
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTQ2wtVlVQazQ0bk9QQWRUbmFybVVVYmQySi1xSVJtUjZuVTRoRU84UzNQbE4wZmp4RDFVV2hfXzZhQkdPNllnalJXdElycTJBTWp4YkNDR0ktYkNoU0pWd1ZycFJ5VHdoeFNqZ1huU2EwbHB5ZTliLUNpUWVIWGs?oc=5",
      "source": "Fortune Business Insights",
      "date": "2026-11-23T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Collagen Beverage Market Size, Share & Industry Forecast 2034",
      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3QVJvNV8yS3M2Tzh6LXlvRUdXZ0o2TF9xN0VzQmFOMnJMVGZSTEtGQnR1WHZ0Q0lSZWlrWGh2SU1wYzRZbWZxZDAtd2pZNDVxaTlfdFllLThGRkVqUGRpQ3pGNzQybUJfOUtwOGpVLWptNlBqV05iMmhudw?oc=5",
      "source": "Fortune Business Insights",
      "date": "2026-11-23T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [
+      "음료"
+     ],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Beauty from within tipped to be top food trend in 2027",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeXp5Z1JpN1A5MEs2bldFb3lKMFJqdkN4LV9uSjUyY3dPaS1JbkVMOTE3d2habk13LXJYeUlZZ1pXdGpWaWFHQUszSjJET21idXFJNHhEbzlzTjF1UFZHTjZBWXBITWdXOUdrR2hNN043bUxRTHlVdjR5NkR6dWR2RGFMU3ctY0ZTaTgxS3ZSMEg5U2hmemxjZ0U0SXZWbENwT3c?oc=5",
      "source": "Ingredients Network",
      "date": "2026-11-19T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Collagen Supplement Market Size, Share, Trends 2036",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81OExMNnFNODlhTlNYYVZZREtERTZ6YnhKQ01zLXZzTERJY2FMZ242WmJFQTFhRkFXNmRVanMtRTdDeFdRTjdnb0psWkdxbG9YaUp0eTBNM2t0MEx2UnZZQnlCRUZRaDV3Yzdsa1ZCaTE0ZC1RcGFNN3dhdHg?oc=5",
      "source": "Future Market Insights",
      "date": "2026-11-04T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Hydrolyzed Collagen Market Size, Share, Trend Analysis, 2034",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9INjV1U19STWkyVFZOTVZkRm5mZVl4ZU1ZWGJnTFZET0lQS0djNVh2WkoycHVVNzV5SEx6Q1ZGSHozbFg3VXU5VEZ4LUFybV9jQ1lBSC0wQng1aHBEZHFDTzhHZ3hUVDRfNUJZVDIxOEE2dEM2cm9IMmpSMVpVZw?oc=5",
      "source": "Fortune Business Insights",
      "date": "2026-11-02T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
+    }
+   ]
+  },
+  "kr": {
+   "name": "한국",
+   "articles": [
+    {
+     "title": "이너뷰티 마케팅 전쟁, 셀럽모델 vs 크리에이터",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FQXdlWHFQclNjcVNNUUU0NlZ2ek9XNFB3cm1qUm8wZWI0LTF5VGNsYmZYb0JuMHJRWlR2TTNuVGpTbFdkQlIyUzVkRlFiOXBXeXNLRjlldnpNRXJDWnVzNFNoTXkyQnBsYjhz?oc=5",
+     "source": "kmjournal",
+     "date": "2026-12-15T03:14:14+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "스킨케어 넘어 이너뷰티·향수까지…영국 시장 파고드는 K뷰티",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1Qkh4cEl1azdXSG1TZDN1LTBDSFdRZ1BaNGFoWVI4bGlxdWVNaTNIZVUzQ1JzSGdOU0lwVHdfMVFEWjg5UjhVT0t6eDBCRzROSFBZcDZ3eTkydE1WWTNvZUx4X09uZ3JhTHdEZg?oc=5",
+     "source": "와이드경제",
+     "date": "2026-12-15T01:42:49+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "동원F&B 뷰틱, 김무비와 공동개발한 이너뷰티 신제품 출시",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GT0ZjYWtobVo1emdTVl95RGFUUEp3M09SRnExbjlVSjYwT1ZpOE00RnNHbmtvcTJyQkk2VnBwVzlERU15QXVVc05ZdUZxUQ?oc=5",
+     "source": "한국IT산업뉴스",
+     "date": "2026-12-15T01:30:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "동원F&B, 이너뷰티 시장 공략 강화…인플루언서 협업 제품 선봬",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83dmFVbEFZZ1MxSW5iYmREblNJUVEtZnJzQmVCZjZfRFdLSTM0OVJ5c0pVRDVGaXotSFNLQ3Q3UkREWlFYRXVGczlZZ1pwTzVaMXRzZnBCTUU2NXMwN2pfeWRFUkJfQnJfZWduM0Zsb2lOZ9IBckFVX3lxTE83dmFVbEFZZ1MxSW5iYmREblNJUVEtZnJzQmVCZjZfRFdLSTM0OVJ5c0pVRDVGaXotSFNLQ3Q3UkREWlFYRXVGczlZZ1pwTzVaMXRzZnBCTUU2NXMwN2pfeWRFUkJfQnJfZWduM0Zsb2lOZw?oc=5",
+     "source": "메가경제",
+     "date": "2026-12-14T11:17:26+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "동원F&B, 인플루언서 김무비와 이너뷰티 시장 공략…신제품 출시",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mdDlYbEY3S0Q5dEgzTDNtYjJmeFluYXRVWjVHbUYybDVKVnY0YnJ0ZDE2OWtKQVg1cExjM1JUUGlXaWhHRHFHWTJDeTB5cTg3eTJFNzdzTGEwZnNQU0E4aEQtR21KMlA0OHBUWjlRUHR5UQ?oc=5",
+     "source": "인더스트리뉴스",
+     "date": "2026-12-14T08:23:33+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "동원F&B ‘뷰틱’, 액상형 이너뷰티 ‘페이스 브이 이지 샷’ 선봬",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlMjNjaVFJc1pHVTJ2WHlSaU5VN0d4Ml9PcHFOdVI0WWMxekN0Zy1JXzdDaDhZaFlqcVVjNHMzUTk0alctMzNjQmVpTXpuWDFXZTZBbW43dlYxVUhFOWQ3REVZRlJuUQ?oc=5",
+     "source": "열린뉴스통신",
+     "date": "2026-12-14T08:22:11+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "세분화되는 이너뷰티 시장… 동원F&B 뷰틱, 김무비와 공동 개발한 ‘페이스 브이 이지 샷’ 출시",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04SkY3XzZfS28wa0F2czNkMmRJOEJ0Zl9vejVTR2NKWndXalVtaE1RRTBXRHlFbVhxQzBaRkw2Ml9teFg0NmtCclg0RFhaODk3aGlEYVh6Q21nOHZKWFZpaFNzZ3hpRkNjY2VUbTZn?oc=5",
+     "source": "S저널",
+     "date": "2026-12-14T08:14:48+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "이너뷰티 '루틴전쟁' 점화...성분 대신 섭취 타이밍",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zX1QwYmV4SE5pODI5TVhzVi15c3ItcTQyUGZNTkE5X1dsQW80WHhIc0lsSkxmTUxGWEhfNlZuZEx5Z3c0eTFrNlkzXzZVVzBKb3A5UGpZRU81b3Fsc0JEUFhvR0RjOTA4NlZB?oc=5",
+     "source": "kmjournal",
+     "date": "2026-12-14T06:34:11+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "“물 없이 하루 한 포”…동원F&B, 뷰틱 이너뷰티 신제품 출시",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XMy0tT3JUV0kzUEYyZWx0ZjNDMjFtdEFZVDdJSlhsVEhvQ09tTnNVZnVmdFRLUEx1dkFyOTNYTFZMSG1WS296dmRmNXlxWEIwdDA3eFpNb1VpYnFkNm9HWFZ0eVk1bjZvalHSAWxBVV95cUxNQndiM0RyOVNucThLZkEtaE5kdXJ6R1diM1JMR3NJY0Q3dUowODNWYmE2dUhOeXUwZjJMMlN0RTViN0ZvbEhFb0VOR1paVTh2emh0RlVSNEVtT0N2RE96bFJFUVBMR2NxRV9DRUk?oc=5",
+     "source": "더게이트",
+     "date": "2026-12-14T06:30:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "비비랩, 이너뷰티 넘어 데일리 웰니스 브랜드로 도약…‘올리브 듀얼샷’ 라인업 확대",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91dzV2R0VyTEFMU0lBNmRSTFhjczc4UHFoc2VwRE8zQ3M0c1NSbTZITGV1aWZqZ18zNzNjRnVFQUVKbW0tN1FpbTE4Q2x5ZmhxcU5ZaVNkdVI?oc=5",
+     "source": "스포츠서울",
+     "date": "2026-12-14T06:28:24+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "BB LAB"
+     ]
+    },
+    {
+     "title": "동원F&B, 이너뷰티 제품군 확대…‘페이스 브이 이지 샷’ 출시",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3Z3kxRWlBN09tWF9va3NOc3BhTUR0WGFVR2hUM1Z3NmtzcEVMYlNzWHpoZWdMcElBNHFvaDNPTmM3M2NvaEN5MmhVYldkWmo0bWlFVDgwb3MxRmQ5aURxOWJqeHA?oc=5",
+     "source": "디지털데일리",
+     "date": "2026-12-14T06:03:13+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "동원F&B 뷰틱, 김무비와 이너뷰티 신제품 개발…온라인 판매 확대",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hUGMydktmZnFiWUp2bng3VHBHMDJyRFlLWEtSdFhVNEl2ZFlPSGpmSzNYb1otUUlVVDdmTGlmZHRQbGY5cVFoeUJIUWw4aGwtSm1WV1JFdV9LY3JKdXlXOVJRR3BwZS1tQ1hHNQ?oc=5",
+     "source": "뉴스락",
+     "date": "2026-12-14T05:49:58+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "동원F&B 뷰틱, 인플루언서 김무비와 협업한 이너뷰티 출시",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6NGp2Y1N5U25KV29PWHZ5NEVfcWtkZF92OEt5MjdkVS1rQy1Wd3dIRWhzQ2dFa1diX3dQa2prd2puM1dQWEZfcVhmV1NkSnl5QzZhNmFha1ltb1g3MVlsZVRzZktxOU8yYU1LWmJJRzDSAXRBVV95cUxPWkp2MVViNjZFTTh2dGRoQ1hicWgwVWZnSjA1anFBTlFwNXpJVkNOOHBnU3gtTE53aElPUWZtRlJaNDZ1M1JMSkQ0MlRyaTRSRHZUR1p5QTRxNFdTNU05MGZkRU9TZWctV0dReWxlSC16aE00Sw?oc=5",
+     "source": "주간한국",
+     "date": "2026-12-14T05:07:55+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "동원F&B, 인플루언서 김무비와 협업… 이너뷰티 신제품 ‘페이스 브이 이지 샷’ 출시",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uSk8zWVAxdVlZcE5IS0FEVkdpRjhqb3dMZ3VSVHNfRjhheWc3eFFRTmZvVTJoUkdLVzRUd2tQLV8wU2VodUt4ZHpvOWlLbE1zVGROUHhpS2oyNl9jQjdmSTgwSkdrbXhXZG5oZFlJd3c?oc=5",
+     "source": "Korea IT Times",
+     "date": "2026-12-14T04:29:58+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "[뉴스워커_동원F&B] 구독자 30만 김무비와 손잡았다…2030 여성 이너뷰티 시장 공략",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5bUJ1NmdsdTJFYnA5LWFsRjhCeEhpVWhXdXozZlFaUzVkTy1wQzR0R1RGQTRka3A4bzQ1MGtBNjRpb1U0cFVDbmd0bDNJazNuOHFDQm9vODRGRVRaTldxRGVvMUh2R01RbmNyejlMMmvSAXRBVV95cUxQNXFoWkh5VTJlVnN1RklRQWprSHdkZEEwcHRkUHpOQnNZNGFlenZLZjg4RnplV2lWQk9jMUJSOGxxbXBUbE5ISW5EbGhZRkpydXh1cHdZdXRoOXI5LUhMS2ltcmJaMjBvb1RvclFnc3d3N1RtaA?oc=5",
+     "source": "뉴스워커",
+     "date": "2026-12-14T02:28:13+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "동원F&B, '페이스 브이 이지 샷' 선봬…이너뷰티 라인업 확대",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rM3BldFh4d2ZEczZiQ3JyYUlBM2JrcE81OGhlTEFVcHNBWExuelVsS29keUhObEhjWHI4ZUFvdEVRYzJod2J3WF9udEliVjlDVE1TakpNS1dTVGlRaWhDWndSaTk3Slh0ODc2Mg?oc=5",
+     "source": "미래경제",
+     "date": "2026-12-14T02:09:35+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "동원F&B 뷰틱, 인플루언서 김무비와 협업…이너뷰티 신제품 출시",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4b001cVB0MTA5dUV5VnhiM1JfWWxka2tsOXhLeTdreHUySFV2UF8xQTBIVXgzQktUOUNjel9CNzNiNC1TTlVxUnhxR3JRR1VORy1Na0NwUC1RT3VFcFVXZWR4SEpwMmV4QWdIR1luZ0c?oc=5",
+     "source": "스마트경제",
+     "date": "2026-12-14T02:00:13+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "동원F&B, 김무비와 이너뷰티 제품 공동개발…'페이스 브이 이지 샷' 출시",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHZnQ0WmxRX1d1SDNOVG1wVG5FZGR1TEIwQWtGOXJfR2hMdnNlZWQxYXk3UlBjcDMxc1FfOVRRQUJTUk44RXVjQU5jMnp3OHlhWVBTY0FXQ1hOc3RQQ09MV2lWUzUwNnU4Mk5QOFdaVm1PWWdvWTRZZzhVR3ZXQQ?oc=5",
+     "source": "더파워",
+     "date": "2026-12-14T01:52:52+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "동원F&B, 인플루언서 공동개발로 이너뷰티 공략...붓기 관리 제품 출시",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrSWxxQWNnU1pvVjBBRTFjZHhkai0tdUlUa3ZsS3pXRHppMmxfSV8wVjQ3NE5Za3NmcUpldmFrUllOcDl0QU5aOG54UlZBQ2NzMnNsWnJ2UFVaNmgwYnBHajNIWThUSkh4WDBramJqYw?oc=5",
+     "source": "이코노미사이언스",
+     "date": "2026-12-14T01:42:19+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "동원F&B 뷰틱, 인플루언서 김무비와 공동개발한 이너뷰티 신제품 출시",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pRWctaEE2SkJYOE5WN2lBZWw5dE1SR2pVMm1WaUJnamgzTTdraVdRYkVkVWVuMlBWS0d1RktIRVJNaVNRUmIwLVEtTjYzSUxMYXI2ZkdtLXZxbUF3bG5FdmVQNEZGT2xXUGQxd2FB0gFyQVVfeXFMUHdrNlE5TEpEa0JSd0xKOG1sUzlnT3paSTBPZVJuVkg2dVdkOGJSNDdKMDB4aGd0dno2UDJqR0hMUFhFZnFzUjFJcWRUR2lfT0RwYUtXS0s1ckFMU2p3YWxwRWNZdXNpWVpONDJ1c0p2eEF3?oc=5",
+     "source": "팝콘뉴스",
+     "date": "2026-12-14T00:37:40+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "동원F&B, 이너뷰티 사업 확대…인플루언서 협업 제품 출시",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IWUJrSldRNGFYVjRFX19pdGJFX2M4dTU2cjJ3Tlo1X21HaGV1YjdRVTlOMDRjQVB0MUZuR3ZtcEJyaEtlY0I5Y0gxX0pia3FEZGdieXhBbnRvangxdDdVZ05NS1VuZ19N?oc=5",
+     "source": "팍스경제TV",
+     "date": "2026-12-14T00:23:48+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "동원F&B 뷰틱, 김무비와 공동개발한 이너뷰티 제품 선보여",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qRjJFUWYwbm5WaktELUZNU0JHWm9nTXFVZlc2NzNWU3EtZ2NTdjZPWHR2WFk1SFpIUDNXN0xBMzh5OTFVamdWZF92TmhKaGlYWnRBZDF3cXNBblp2eFh3VTZUOHZsNmZvelJua1VEanptMFNzQ01abkxB?oc=5",
+     "source": "로이슈",
+     "date": "2026-12-14T00:10:35+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "30만 크리에이터와 식품기업의 이너뷰티 합작…동원F&B 뷰틱 ‘페이스 브이 이지 샷’ 출격",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByM1BMd0ZlX1d4aEZRYnB3cUoyamNWRTJPWGFOeXVkSmRuZ05yU0wxdzhEU2c4RUdPeW1mWG1hVjM0OGczOEtIMmo4am1iRGoxRkVnN0ZCVmJXSi1xa2dINXU4OFFtck5ENWpFWG9jb23SAXRBVV95cUxQak1ydDBUb2pKZE83Y1hjSE1KSHp3bUpIZW13c3dic0Y0Q3RyZ3ZMY0JPYVpUR2tkQkhiLXVKeE9TU0JEajFreXY1V2tHeU5rUVcxQTh0UGhWdEJfb28xVjdvMllzSy01ZVNEX2JsUDlFd0d6Vw?oc=5",
+     "source": "더페어",
+     "date": "2026-12-13T23:34:40+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "무설탕 콜라겐 파우더 시장 2035년 전망: 이너뷰티 수요와 편의성 포맷이 성장 견인 - 뉴스 및 통계",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQc21HM0lobWJYWFJDUzFKWlBWMzU1azNYZFl5NVhobHpjYk5oU0JxTHkwWnVQUkFkVmw4QnZ4UDhVWTU0UHI2ME55SkJNWmEwYlQ3NXNBVV91WUNWQlV1ZXJDdEhDTFQtQnhhQVRQX1g1UEVmMDRaQWhTV2paUG9HcGJvR2NUVWRISmRlSlRjNWRRUzhnc0lFY0o1a3YtS051YVpEeVQ0Mmk1SmZqMXRJV0dWN2Z3SXBDR19rQjB1M3MxOHdXMkpmbEpJVk9XOF9nNGpyUWI4UGJob2M?oc=5",
+     "source": "IndexBox",
+     "date": "2026-12-12T16:41:06+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [
+      "분말·스틱"
+     ],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "뷰틱, 이너뷰티 스틱→정관장, 홍삼 스틱 출시",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KRXN4YldfeENwM0hKTTNZN0VCTmR5OFc0XzVnOEJvZmtOS0x3MkpXWWEwVklWUEhUSEhuYlFtMjVrOG1aa19EUno5S0pGWk9jN1d0b0VaeWhDZW5xeWpQMVV3bnc1QQ?oc=5",
+     "source": "싱글리스트",
+     "date": "2026-12-12T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [
+      "분말·스틱"
+     ],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "홍삼에 콜라겐 더한 정관장…안은진 앞세워 이너뷰티 시장 공략",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJRmpvRngtV240U0RWMEF1ZU5wRUpGOXVmSjZqZWFIWGd0V3ZFR2c2cnc2NFJpLU92eUQwUXAtRFZDUUFiZ1Rtd20wS28wcEE5bVlmTmRxR0J5bmliLVF2S08tNTNuaFpNU3ozeQ?oc=5",
+     "source": "미래경제",
+     "date": "2026-12-12T06:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "정관장, 이너뷰티 브랜드 '이너제틱' 모델로 배우 안은진 발탁",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15WHR2WkFsdm53aFRuS0tZSXg0MTlMQ2dFRDUzQjVjR3hScjRhRDlzX094OWxoNVhteUFSelpHNEM5OXhjM2M1VTFZWFBWMDQ5NHRhaWdfZnRKU00tQVpLNktnQl8wUDY2OEswUThLbjU?oc=5",
+     "source": "신아일보",
+     "date": "2026-12-11T02:03:13+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "네이처드림, 일상 속 이너뷰티 위한 ‘인텐시브 저분자 콜라겐 비오틴 플러스’ 출시",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyUmRXWHJUbnVPejd3a21zQjcyb3lTaXhjTS1ueDRmeFF0cDFfV3o3NlltV2xkXzF2aF8wUHFsRmhWSTRBYk9tYnJUSzV4V1poUVl3WFh6UGhTU2xlWXNvVEtaaTVUSUk5XzhR0gFvQVVfeXFMTTQzN2ltQzE2WXJjZmhRaUNjNXpVX1JpMGdjR3JfS3dybVdPMXgwTERNR0xRTlJhVWpBaEFOak10cEV1Sy1CanNwdVBFTDNoTTFXdVdOazEyX241Wk5Bdzgta0pqZzFKT2NfSWEwb0tv?oc=5",
+     "source": "뉴스로드",
+     "date": "2026-12-10T04:59:12+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "이너뷰티 붐에 '건기식 아님' 표시 의무화 추진",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1HOVFxdVRjYnh1VHRKNVlZYjlvU2Zha25PSjJFLTBMYXZ6RWwxUFhMNWRETS1rZWlLQXAxVkxHTGh4NXNGd2ZtRFZ5UjVMYV9LSlhoRDBEMEwwZWF2SXZQc1pMd2k2MzhFZXVJ?oc=5",
+     "source": "kmjournal",
+     "date": "2026-12-09T00:51:56+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "아침 공복부터 잠들기 전까지…이너뷰티 시장, '하루 한 포' 루틴 경쟁",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LZTFYMnhySWpFYkQ1cGtZbm9TMjgwVjREblR2b0hjSzdocEE3ZFUtSmFZeHdEUTVYbzlqZTY4Q0x5aXpNNFZ2blNybU9oal95VXdfQXZWaU9FYjZVOG9F?oc=5",
+     "source": "MTN 머니투데이방송",
+     "date": "2026-12-08T01:53:42+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "판티오, ‘PDRN 콜라겐 부스터샷’ 출시…이너뷰티 라인업 강화",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONjJnd2liUEo2d1Itd0xKdTBMUkdTNkJqWUNNQ2VpbmRSejdOMzkxdGIwLTB4SnpISHdNWHB6ZWlnMkdINE0wUjJ0QWZSS2Y1dWx2bi1pcEFZVGdFRzF0NHo2aFVMUTdQcWVSWGJwSmt2czkweWtBX0hnT2NMeU9kVnNHMUwzS3FvamF2WNIBoAFBVV95cUxOc3BNN3NLdGtGLVc3dFdsSXBNaEpIdGxaZ29fRkx3QUFNS3RoMzg0bzRnUW1rSnBJbXZEUTAyVl9XRWVYY1U0N2dxZmNtVTJwdHJmMGlQWmxVbzRlUzhuSl9fTDFTdXhGZUZoZnREVXBNWEkwQ0V0YmpfdHZ2dTRFd0NiNWZMdldpREJOclpoSDRaU0Vrc1ZIVWdGZ2ttUTVK?oc=5",
+     "source": "Chosunbiz",
+     "date": "2026-12-07T00:00:00+00:00",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "LG생활건강 생활정원, 콜라겐 3000mg 담은 '플라셀 나이트 콜라겐' 출시",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaSXlyVHo5TjVZb2tJaVhaNkRsYWJfazFqY0hrM1d2Ni1xMnpoT1BGZ3pKZVVxWXRDM08zN0VfdndkbjZrMG12Q1JQMXJnSTBiSHF1amlqYzJ5TnE3MV9DUWRJV3BOVzU4bS0yaw?oc=5",
+     "source": "약사공론",
+     "date": "2026-11-30T08:00:00+00:00",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "LG생활건강, '플라셀 나이트 콜라겐' 출시…이너뷰티 강화",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9OaExKS1FpSVFaZnBCT2xIYTRTcHlseURmcjJUUnhNSWtYZTJFYy12U19KdE9zSTRxTXQxSnF6VjB1ZDhvVkxIVWxxcEE2WlVIejhzR1NNemxETk93?oc=5",
+     "source": "뉴스핌",
+     "date": "2026-11-30T06:58:00+00:00",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "데이튠 산양컷, ‘2026 소비자만족 브랜드 대상’ 이너뷰티 부문 1위 수상",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAweE5xdmN3Zy0xVEl2SGo0dWZWamtsWUoxcjU0ejU5b1BCNVJ6SUlZTVhmdHZLVllzT0tEem9jQTM0UzhGaHplVUZxV0FxX05iaWRNSkFGT0ZLNHBYNnJlTTVBNmE3ZDlEQzBRNDRVLWdCQ0dmUXfSAWZBVV95cUxPR1JJeFk4bWJNV2cwVG9RcFA3aWlyN0NJTjM4WHlsRk9nZ3U0LWhfOEZrbVBuWGRDWXE2MHJXQkYzMC1QZ1Iya0NadW82b0RDOFUtU0ZsNG5Sc0tjNTM1b1ppRjZkdWc?oc=5",
+     "source": "동아일보",
+     "date": "2026-11-27T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "이너뷰티 브랜드 사뮤르, 무신사 뷰티 성수 입점…오프라인 유통채널 확대",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPc040czlsUThIcU9YaWg3RVlZVEtPQUtNdFJhcDRockdfa1Rkb0NCMDVTWENkOWg3SXNrWXFyNklfeVZNV21PMFA5QlNDWHpXSnNWWlJnUk9HU0taX1E2TnNJVEZiS09QSFHSAW5BVV95cUxOZnpreldDSThsSzVXbEtQNmd3alh2OVNJblkwSDdORHJ3X0hqak96TnVvdEp1eWdXdGdJVTVFM0ttM0FITmJDZHQ3eUdwUVd2V0VvMW10dFVEUXNzNHlOVU5fOXZ0OFBubmVuLVQtdw?oc=5",
+     "source": "지피코리아",
+     "date": "2026-11-26T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
+     "brands": []
+    },
+    {
+     "title": "\"좋아하는 걸 즐기며 균형 지키는 게 웰니스\"…젠제네틱스 이지훈 대표가 말하는 K-이너뷰티",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxObUlramxfaTctWFZBLTVuRnQ1REpQd0RWWXdmSXBhdkQxOFptZ0lZNXVZalA0MHAybklyWldib3R2c3h0ZlBPQjJjOVd6d0xZTy10eFJRU0N3eHpreERWNkNwd3BpYkc4ZWI3cEI4WC1Qc1RiN2FwOWN4aXNuaEp5ZEVJZGpORGJLeWRiZy1zVHVLMlFkQnRoeEkzOVppeVdQdkFpQ0pMXzFzS3FuN1I5dWNpVTVxMXNiS3Nva0owUjF3UzVvMl9oRllBdUpHcEcyRVVWTWlRZTI3MGtLVWRzZkd0WmUyWFlxZ29KU2VHRDV6ZDQwNkVtMEdjV1NQVmZ1cDBwYXBPYUo4QlV0?oc=5",
+     "source": "데일리안",
+     "date": "2026-11-25T06:32:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "위고비·마운자로 시대, 뷰티 시장의 새 화두는 ‘얼굴 볼륨과 콜라겐’",
+     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XQ2k1ZEVqUTE2Q2dVN1YwZko2SmMxU3paQ3ZiQmpoWnMwREd5MVNLZUhmdmkxdTlXVFRxSHd1VUpYLTZVVmNCbkhEaUk1Y1dYQUlfdVJ1ZWRRS1ZtbHRwY2NB?oc=5",
+     "source": "㈜한국탑뉴스",
+     "date": "2026-11-23T11:10:16+00:00",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "바르는 K뷰티 넘어 ‘먹는 뷰티’로…푸드올로지, 美 울타 뷰티 입점",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JVER4R1JvRC00Y0VvcjZhRnBXZGNhUkF6QzZmUVAtb1hxYVZUVVBIdXM0UkFzOFFYd3g4UGRabmpBUmRfV2g4ZWx3LUVPUXhUMExmcDN0bjBMYzlCTGs0QTYtcWpPY3Q4WWJVWHd1Nzd1MllILXfSAWZBVV95cUxPTFgtQmNHeGNYb1dRWTZHSFJ0b1VKNktTdmxWdFNGNlQ0S2Rkam1LcDFpeGh3dGFLRlB3Yzc1bGpPOU9oME5lRTNxTW5sNGo2XzFyUWtQb1VlR1BkSzc1TGJLS1dsMVE?oc=5",
+     "source": "동아일보",
+     "date": "2026-11-23T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
+     "brands": []
+    },
+    {
+     "title": "푸드올로지, 美 울타 뷰티 입점 기념 행사…K-이너뷰티 알린다",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xaURHR29mRzhNMF9BZXhWYzRBMTFzOUJvQjFfaUtnOWcwVTN2MW5vRXVDQkQ4TzhvUWpLQUlja0xkOVhZcnFma3cwWDJGa2tRSnNoM1FHWC1vVUw5ME8tMjdjbmVjQQ?oc=5",
+     "source": "푸드투데이",
+     "date": "2026-11-22T22:56:37+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
+     "brands": []
+    },
+    {
+     "title": "[Mom's 리뷰] \"요즘엔 먹으면서 관리해요\"...이너뷰티 루틴, 나도 시작해 볼까?",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DY2psTF9TXzdrNGtRb1VRc0JhLXlGLVhIZ2lQVGpIUHVza1d4WjBzSnVldjFFWXNiOGtURERsbzZzWFpiMWt3aUwtU093SUlfYUM1UV9QZGtYb0ZsTHQ1VzdnTHB1NjJfZTQ5bVBR?oc=5",
+     "source": "맘스커리어",
+     "date": "2026-11-20T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "데이튠 무궁핏, ‘2026 히트브랜드 대상’ 이너뷰티 부문 1위 수상",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkMzFab19ONHNFd0tnOWxELTV6SDBlN1dQbVFKS3BUR3hacXVqYWkyV0pwRVpoZldSU1d4RlMyaDY5Sy1TZmdTbWgwZ3NnSHZHZUNWQmtDS25WVmoxUFRISEpxb09PLUo3M1NMZ0JaakJYSlRxVnfSAWZBVV95cUxPSFFvRnotc3Q4djZRMWw5bU9Gd1F6RHc1ZUwzenJna0VPVGdYTHhIVjVJbnlad2tNZmFJeWo5M2R1MWtEcjdTWmhlNkJxWWpVMTVXM2JMU0szTVJ0Z3dXWU1RNk9tN3c?oc=5",
+     "source": "동아일보",
+     "date": "2026-11-19T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "이너뷰티 성장률 110%, 건기식 시장은 제자리",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zbi1DSmVpNTFCb0czR1FpUGV1ZTVoZndWV2EtMjMxNTYwVU1jbXA1czlweUNxZzVqeV8yOXpGMXBxZ1cxTEtRbjRwYVNvTG1OME5GejZtRFU0bHZpMlBIUkEwMFV2NEQ3enJZ?oc=5",
+     "source": "kmjournal",
+     "date": "2026-11-18T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "시나몬랩, 씹어 먹는 이너뷰티 건기식 ‘세라모사이드’ 출시… 해외 수출 공략",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM2J4ZGNCanl6RGtYVmllcndCM2U0TW01MC1fNDVFV3M2WldHODdfeXlfUXlJVk1LSjZndV9ITzFPeURfbktvS2NwUnZuTVRlYmlkOUhDUFJzVDU0eDh1WTdQVk1XNTI2cVgtel96R3Q1UHpZdWNYcFRPaUs5Y3dVUDM5enczaHItOE4weNIBoAFBVV95cUxQSTVQWjR6WEptMG5pbEhHZE83cmFRVkY5cVMteWJPdFVWS1pmMTFFLVNnTmRRWUNSOHEteVBlYkJtLW10YThXRXFRQWMwakV5bzZrdDltNzBFM0VIRkJqNHl5U1JzZzVkQjdFcDFlLU9BZXBzd2NuU1RvUV8xSkRxdFNsN1lSdkZrRkV2NmNQalNWUVlmTEY3WVBGdld1NHd0?oc=5",
+     "source": "Chosunbiz",
+     "date": "2026-11-17T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품",
+      "진출·유통"
+     ],
+     "brands": []
+    },
+    {
+     "title": "시나몬랩, 씹어 먹는 이너뷰티 건기식 ‘세라모사이드’ 선보여···해외 수출 공략",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zR29ZTlJMbEFONl9EUHpORm1FdGlQM2RuUnpMSlU1dEl1akhiUFNWVWFCQTNHWjNBM2VVY0NGdkI3N0ZiT0xFektvN1BuUk1sQ09LY2VzZTZ1amRhbUlOenFsUGZmNW9LWm9nbtIBcEFVX3lxTFBnWXZiRHNaU0hncHNEOFNmTUNIbURPeWxja1hmbkVmN3pyZUs4NVBRWDdDaUJLcDh0eTdCc2xUTWdVb0ZoYmd1MENsbEd6aWlydTJpb0FVNFVQbmdiNXdMU1o4czVfX2pVTFlkQUxabW0?oc=5",
+     "source": "이넷뉴스",
+     "date": "2026-11-17T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품",
+      "진출·유통"
+     ],
+     "brands": []
+    },
+    {
+     "title": "시나몬랩 “간식처럼 씹어 먹는 이너뷰티” 신제품 세라모사이드, 올리브영 입점",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyNTRLbTViLVVOOVc5cXc1S1ZjQW56enNYQUFzUzB4Q0M5cGJQNk5OazJpZDZLR2xRZWpzRlVfVTRVUFNveExJM2NrQUhfYllTNkVYQ2JjS1Mtdw?oc=5",
+     "source": "파이낸셜뉴스",
+     "date": "2026-11-17T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품",
+      "진출·유통"
+     ],
+     "brands": []
+    },
+    {
+     "title": "티젠, 히알루론산 담은 '콤부차 이온 뷰티' 출시…이너뷰티 공략",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lVk15RFNTb3ZuMFlzT0hrdThMaEI1UTdIRkJDV0JuRkRDaU9yNTI2S0g5OGRsQ2RjcTlnTDY5STRFNG1NVE5vSGZGVGdSMEMtTmkyNVQzS3V6R3pFYnRZY2gyM2R3Zw?oc=5",
+     "source": "푸드투데이",
+     "date": "2026-11-16T08:00:00+00:00",
+     "ing": [
+      "히알루론산"
+     ],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "서흥, 홍콩 코스모프로프 아시아서 '이너뷰티 ODM' 역량 알려",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Sbm9meUtpU2RkYWI2cnlHM2pIZHRnSGZMN3o1ZVZOYUwzTkYxU2ZZeEgwMFZNY1dIdmtNUHVMRXppQ0JxX1hKZzJBNjVWTFNHTS10c3JadUhsRzZKcVBZQ3hLdzhCX1lFSmtJ?oc=5",
+     "source": "헬스경향",
+     "date": "2026-11-13T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "이너뷰티 열풍에 코스맥스·콜마 ODM 수혜",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55anFDWFdZbnhwd0NYMXVERmFVNmhHMzdwUWNuSVI1aGhxa0xaS2ZwQUxpZUpQQzhITGszLXc0TVJxdVVyYmswX2p1Z044R2pLN2UxVF9fQlE0anMxUk8yNmxWMkxXSkVLZVFv?oc=5",
+     "source": "kmjournal",
+     "date": "2026-11-12T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "[이너뷰티 열풍 下]먹는 뷰티 열풍, 제조업계로 확산…코스맥스·콜마 ODM 공략",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE04ZjZ4MnFibGpoTmxicy1Haktadm4xTm9CV0JOeGdOTllFaDdQcHoxVThTR2NRRk1NUDBwV1BPcWpsSEZLRVh5Y1p1alVna0Fjdy1ka0treDJ4N1lQRnc?oc=5",
+     "source": "아시아타임즈",
+     "date": "2026-11-10T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "라포즈미, 2026 푸드위크 코리아서 이너뷰티 신제품 '마이브이샷' 공개... \"K-웰니스로 성장\"",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9YcjhZNHE4Y1RycWF4eEFjN19pLThBelJRTTJqLUNodnpLQ0pEeU9hQ3VRaGV1aVBUeVlrODg5eXh5WnRkMTVnX3JuaVNJcXJ5OXJuX2E3d1ZhcGpyV2l6YlQ4djVscXc?oc=5",
+     "source": "에이빙",
+     "date": "2026-11-10T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "[이너뷰티 열풍 上] 먹는 화장품 ‘전성시대’…이너뷰티로 성장동력 만든다",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pVlVxM2h2YmxnV2tMeFhqSHpkVmZYVXQtMDV3cjBlZllLVjVSMExXWGE2UFRpcnl3U3ByMFA3c2VCNEVvTlE5WUttM1NQQmZDVGYzS0E3NGFtNHlWNlE?oc=5",
+     "source": "아시아타임즈",
+     "date": "2026-11-09T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "“먹으면서 피부 관리” 독일의 ‘이너뷰티’ 시장",
+     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9UM194RHA3Q2JPRzJnS1VxUENJZ0F5UktmdlAwOXVJdy1mbjNYZXM2UmlGaG9iUk5FYzRkSE45QzM1QV8takRxM1FXdjFJODUtZmQzUURONA?oc=5",
+     "source": "리얼푸드",
+     "date": "2026-11-08T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "이너뷰티 성분 소비 확산, 레티놀·PDRN이 이끈다",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96SmR4UHFsbldzMmJLck5rei1LSkZaeGZCY2V1ZnFuV1JQODQ0eDJaVHRJR0daN09nZ1ppVFlKeks1dDdVS19mQm5FbWM4TnlBbFBVemVNanU3Y25NUlNkN2tYcmEybHdPbkxV?oc=5",
+     "source": "kmjournal",
+     "date": "2026-11-04T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "낫띵베럴, 올리브영N 성수서 ‘K-이너뷰티 마켓’ 운영",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MblNVMG5sRTRuVllzc3JyR29zQWVCR1Rvb0NrUXFqQ1VoMTJ4d2l2WDE2Yi0yOUVtMzZPalhoR0FvWW9RTGY0bWtqQkVGSnFUNndGTldBTnlaSEpUM2pWT0dvdnhoZWpD?oc=5",
+     "source": "장업신문",
+     "date": "2026-11-04T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "바르고 먹고 체험하고… 성수동에 모인 이너뷰티·웰니스",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yZ3Z2aVFQTWFXZjc0ZmgzaHBsRlNwQWVDVzR4X2xjcTVwOGpzRkdBUHJRZm5GT0t5TmFaS2duMGR3Q3RjZU9ROTdWazZoRUFSQ0ZSQmI0V1BJN2xJdEpEbXlUQlNqSEJ2N1BMZA?oc=5",
+     "source": "뉴시안",
+     "date": "2026-10-29T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "서울라이프 팝업서 만나는 프리미엄 이너뷰티… ‘시그널 온’, 도쿄 오모테산도 출격",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15cThwWkJ3dG1lcnFIcFFLM0M5VWxhQnNveUw2VHQtQUJuMWNYRGE3cF9ZWG00R1lTeTYyWWs5SWFOT3NvWHZXZF9jRV9TeExwSTNHYXN6OGNBWTNNd2RmckpQZkw5bmhHMDRUYm1ZRQ?oc=5",
+     "source": "월드투데이",
+     "date": "2026-10-29T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "CJ웰케어, 이너뷰티 신제품 '이너비 브이캔디' 선보여",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MbEkwX2ZoR28yenFFZ1lJSFk4bXpmTjRIZDJGY2ZfdTBtd0h1Unk0TGdRWnRTd002QTdTYWgzZENNY09pOHNXaWhJQ2Z5V211UGItVkl4TFlrYU9MeE5SdU9zWXdfeG45aE1MT0poZFQyZkHSAXdBVV95cUxNTTRiQ0hacHhyWVlLU2ZCbmR0bFFmVkFBVGJsZ3ZVOUVRRGRnSEJSZEJBYVhkS3N6d2lJYlQ4TkhXd3pURXcweGVleE1EdG1SSThldDNSM1hCV09FWDBiczh5c3d6WkJTbS1ETWZMTmk5OHVvQ1RmVQ?oc=5",
+     "source": "스트레이트뉴스",
+     "date": "2026-10-26T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "이너비"
+     ]
+    },
+    {
+     "title": "CJ웰케어, 츄어블 이너뷰티 신제품 ‘이너비 브이캔디’ 출시",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KSUhhZkNjTk9oREpkbXQtZTlHbGFPY2pWdGo4c01DZEtfdzFUUk9DaUk4RVhHVXdkQmt1OVg0VmV1RUh4Zk5vcGFRVTJieE9kdmdfWFdTTnRHOEZWTW1UbE9WbEREOFFxOVZZMA?oc=5",
+     "source": "베이비타임즈",
+     "date": "2026-10-26T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "이너비"
+     ]
+    },
+    {
+     "title": "CJ웰케어, 츄어블 이너뷰티 ‘이너비 브이캔디’ 출시",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PMDNTMHZBVWFwN3A3M2V1VG50RGZ3QXhzaFZ3NEc3R2Q0QlBwdkpydWo4ZEV6WEEyd0dWOUlsWUx3RHg0Zl95WGtuS08zSXFZc3A0OHNTc1lnNjV1SVdramM3SWkyNFE?oc=5",
+     "source": "한국식품의약신문",
+     "date": "2026-10-26T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "이너비"
+     ]
+    },
+    {
+     "title": "산리오 입은 이너뷰티…올키 뷰티랩, ‘나트륨컷·PDRN 젤리’로 MZ 저격",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11Mi1RQmdocnJaYUd2S0xRMzFRU1FSUlYzLXhxZnF0R1pQekd5U0p2bXZQdUc0TzRBeHhMbThReUF0Vy1fNDBMV2YxSDN2LUlVUU05OXg0SkJJRG0wLV9GbDJzaFdibks2SHVF0gFvQVVfeXFMTTJQZ2c5dDRIOUFySlVvR3RmQVJ4b0t3SW12cHdmTnYzZHZyQlpCOWhPRnJuQ1hWUDE1aTFaMW0zZkJxTVN0R05qa1F3X05Rb0F3MFFhQTRmdTNJQ0xYNXotc2k3ZDIxb2FyNTd4a0VV?oc=5",
+     "source": "뉴스로드",
+     "date": "2026-10-26T07:00:00+00:00",
+     "ing": [],
+     "form": [
+      "젤리"
+     ],
+     "ev": [],
+     "brands": []
     }
    ]
   },
@@ -49,216 +842,422 @@
      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNenlkWHVzbDl5MG5JTTUtWThwYVhOUTVaS0RBRk4tN3VSbTVaOWtON01xVlJCZ0R4SW11VnFWTHJCYWpnNGZuQzQycFFHb3JQMURWbzZRTGtNSDBtMlBxS2F1T0F5OHNsVEtkd1FIM2ZhaWlKMDdjVnBXNmVDMG5oX3pqRnhCMElXUktEMWwySEw0SlpwMU9ZSjNHcG5CUmR3RnBaQjJxWGUxWDM0T2pjcHdUZGRJcWt1LWVnUmFCaTVkREVJYU8ycUtVSXU4UUZLQXpmdWUwN1JlSFFPM2dsTjRDb3R4RXdBNUdJ?oc=5",
      "source": "Macau Business",
      "date": "2026-12-14T12:08:52+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
     },
     {
      "title": "Mediterranean Citrus Nutricosmetic Complex Market to Reach USD 433.80 Million by 2036 at 8.6% CAGR, Reports FMI",
      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT1lQU2I2V2RGRHBkbTJIYTJJSUhBOWZZQ29na21RRGE4cFRsc2N4TG1tTkVuU1laRHE4d25xZndpVU5KQkVzUmhPT0xFbmVXT0xEZGZJTHQ5NDhFSFhiRGZUM2JRRGg2VTVBNDFIa1NVZkZKd0txblZCMDBZQlpSYUNUb1poRm84ZnRBb3M2Z05LVmN1dHdJZHM2emh6YlE?oc=5",
      "source": "openPR.com",
      "date": "2026-12-02T09:39:14+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Lubrizol bets on nutricosmetic delivery systems for healthy aging potential",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUE9hX0FhREstZWhEY2JDLUxDRmw0LTVsUEpjU0Y3OHVZQkFzdmNXbVpOTy1XNTRjdFVQVUV1OXZFT2dBaDRJTThrMXBLazBfYmw1MVJVb1ZBak90UW9Xb3lwRjBVc1RQdEZxd0cxS3FmczZmRGd4TExrZ3hoZmNIMnU3ODJkOHNTbFZwOWlBTmlVSzFwQVAwNzQtTGhxVUpFbno1Zk5pZ0RuUUk?oc=5",
      "source": "Personal Care Insights",
      "date": "2026-11-30T15:16:08+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Beauty-from-within to inside-out healthy ageing: New CaroRite study broadens the science of nutricosmetics",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOclNUVVZGdGlLNjNpMkpYY1pkT2NkT0lGY24yRGZaUGRVb0p1dVZhYkU2b2F0d0hpeHhPZXZfOXVvZzBUOFJFTFVmSTNWZ3NGMW1WXzVUVjVhZEV3Z1NWTndKVGxWZ3BqSlBVTnVVMUtxdjFLRW5PeGJ5WFNpcERNYVY4YnJac3RNT25RMnFTQkI?oc=5",
      "source": "Nutraceutical Business Review",
      "date": "2026-11-27T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "I Tried The Collagen Supplements Skin Experts Swear By – My Face Is Glowing",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZHNlNUFia2l2Tm10bUE5UDUzVlJmOUszVFhseVo1cmF5c2ltc2pyTjdUMGNCbk9vN01aWnpYWC1KR2xKNDk1a3ZiOC1sVXpvZS03ZncwanNBSlJsY1dyT2FNVVIxRWxEMGpmRHdWQkpISmxnYUFYSV85cTZhRlptVUJUVzdRa3k0Y2FVUHZNTFAxdi1RNTAzTU9EcVJTZlk3YXJtOEJBckk?oc=5",
      "source": "HuffPost UK",
      "date": "2026-11-26T08:36:55+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "What to Look for in a Collagen Supplement, According to Dietitians",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBickJhaEp4R0J3SGlHbW5heFh0c1RrZ2QzeEVfdTZLWVo0dzNOSnA3ZzFST1Q5RXhpSkI3TS0xcHg2OUY2V2t3Q3hCNElxNl9nRnR4NE5FS2FUbkpWSUd6TldGcl9aYUpmQ2c?oc=5",
      "source": "Health.com",
      "date": "2026-11-25T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Inner beauty: The best hair and nail supplements for women",
      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdEQ0SmlCbVlRY2ZxSHJJNlNYOE5NTXV4cHdlRE8tQXlJaWJOMVBTSVB5amI3SWJERlNYOEkzRlB6WEVwNEJCVVozN1FHTXFrT1M5YVk4aU96UGI4R25pQ0tCcmV0RTNsaUdLNk9rNFl6ZDBWRVJsbEdGYkliV3Z1Q01ReDdJYWRNVFllYVF3?oc=5",
      "source": "Luxury London",
      "date": "2026-11-19T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Can Collagen Supplements Improve Skin and Joint Health? Experts Explain",
      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUy1oY3NKQ010RVVjTmZtQ1JMaU8zdTFaZHByY3YwcGs2UjJkbFVRLUl5WVBWNFk2TVo5VENPTTBNRW9oQnVkQTBmTlF5V0w0M1VTeGwyTmlvcTY1NVp6N3BZTi0tMGxhVlFQR1p1eWpsZjgtSHlwZEdOY3hkclNpODRhMld2YkVoOXc?oc=5",
      "source": "Health.com",
      "date": "2026-11-12T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Triune founder on moving nutricosmetics beyond collagen with targeted ingestibles.",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUV9fSk9UWEpPZjRzaHdFT1QtdEhIQXdidnFXSFh1TlN0ZVVMX1NvRlpTODNXclpWV0Y0QnFUdGFnalM5RTlsS2tJNjVFYWYzbUQxNklIRmRlYWwtUGdBcG1ZakRIUm5QRTVkYmFWeXB5QmVfcWNURC1xQy1nV0JzMkdnWmlmVFg1bjJ2NnlUNWhJcjN0eUYzR2phNnB1QQ?oc=5",
      "source": "Personal Care Insights",
      "date": "2026-11-11T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Collagen Supplement Market Size, Share, Trends 2036",
      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81OExMNnFNODlhTlNYYVZZREtERTZ6YnhKQ01zLXZzTERJY2FMZ242WmJFQTFhRkFXNmRVanMtRTdDeFdRTjdnb0psWkdxbG9YaUp0eTBNM2t0MEx2UnZZQnlCRUZRaDV3Yzdsa1ZCaTE0ZC1RcGFNN3dhdHg?oc=5",
      "source": "Future Market Insights",
      "date": "2026-11-04T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Doctor's collagen 'no good evidence' skin warning as millions take supplement",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2xJbE1rWnhhR2p2T291LUlVRDdIbkF6Q2d1X0dYdFl5TzZtRmRuWk9xREVNZWE2eEJ3Qm1kZWoyaHdNdFYtV3JTMjMzSjRPMUJiRHNrSEpjSkdZMXQ3NHpPNXFOeUhNZGl3RnByV3VSVHlKNVl6dDJiajVWSjY5LWpsNlk3QdIBiwFBVV95cUxOUl9PYUZYZmpYRXJVTFp0QnN0VUcxWC0yb01tOWpwV3JibnMwbVhndzVCMnhkZ0ZZVEVJZWhrSERlU3FXSXZOY3NjNmlOMzJ6Rk1GTHhxbTNOekNTd3J6NHFXTU9vVGxPWmJ4MG1Pd0toUnNlaWtaTWQ5VnNsZklPR1pISENTdy01cG9R?oc=5",
      "source": "The Mirror",
      "date": "2026-11-04T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Hydrolyzed Collagen Market Size, Share, Trend Analysis, 2034",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9INjV1U19STWkyVFZOTVZkRm5mZVl4ZU1ZWGJnTFZET0lQS0djNVh2WkoycHVVNzV5SEx6Q1ZGSHozbFg3VXU5VEZ4LUFybV9jQ1lBSC0wQng1aHBEZHFDTzhHZ3hUVDRfNUJZVDIxOEE2dEM2cm9IMmpSMVpVZw?oc=5",
      "source": "Fortune Business Insights",
      "date": "2026-11-02T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Seppic triples Ceramosides production capacity as nutricosmetics grow.",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUUZrZVNseW5HSFg4LUU4T0F2SEdMbnc1aWNEX1EwT1U5S3VwMjNZeGhURFB6Z0dDLWFJV05tb2taOEM4WkNUeVJSM0Yta3dhWF9LdW1wTERNX3Y5bl8waFNiaF9NeURyOThIYzhLMW1TV1VWT3p6SVhSVEZCRnJFWlBLNDA?oc=5",
      "source": "Nutrition Insight",
      "date": "2026-10-28T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [
+      "투자·증설"
+     ],
+     "brands": []
     },
     {
      "title": "Collagen Supplements Probably Don’t Help With Skin Aging",
      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9jWkQ5eFBoYmJMcHllRlNOSC12WllEeEJ4SHZVak9kS2F4V0htRlBRYmNlZkMzOFpJQVduTXRXUEd4cjhmNG10Q1VTT0gwRngwZ3F0eVBYUW5lckNKc3NWNXVDUXJ2V1U5dktjajVhX3U?oc=5",
      "source": "Gideon M-K: Health Nerd | Substack",
      "date": "2026-10-27T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Top 5 Best Marine Collagen Supplement 2026",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MQ0lFUUR3V2dXN21lb2Iyclg4bHExYUdCTkFYcmpWRktnaS1jbFJUTm1pNjJrelNqTXpMM2xLbTAzUFBjVjg2WDRjVkY5OExCbml4bXN3dzlpVEtBWWlyckxNcGhHLUdBcEd4T3plYXI1T1E?oc=5",
      "source": "Pixelfy.me",
      "date": "2026-10-24T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Are collagen supplements the secret to anti-ageing? The pros weigh In",
      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1I3VVcxLXQwWXQ2Q1N2dHBxSG9VVTJIUkVDcUx3cjZKREtZVUhNVDBPMUwwM2NRWU1aMmZDWHo0eTUtSjhFdGJqZEEwSnp3UF8xS1FxY1RvVkt0WlktWS1XMDhXSVdIUjF4RG1tbHFVQW5mVGVkR3VlZlZyRUV5SHg4bnI3bFczVUxYMDl1NVA5WG9ZVWww?oc=5",
      "source": "Women's Health",
      "date": "2026-10-21T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Do collagen supplements really work?",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdHRGMGpHb3pYOVZOQWFqS3Zwd3ZMWTBKU1RhWUVGeU9DRFVXZk0tWlQtR0NISm13eVpCTmt4MVA3d0lVamtSSDZlSDVjNzBzT3U3aU1qTkxxWHVZazJKZUJicXVQbHZKRzBxN0dNMGoweGRVT1NvUTh1aUdIM2tOdFQxWlg5MS1vRXUxSUVXbGMyM2Rqa3FqcGtrVWtvZw?oc=5",
      "source": "www.which.co.uk",
      "date": "2026-10-15T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Hunter & Gather taps into beauty from within with new collagen and creatine blend",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOalRRYW1fOFYzS3FORmNSOFVVU2JpLVN1Sjd0X0VoczNabExwX29FcHZ3bllLRzY3Z2FCOC16N09BQ0VrR3FFVWU0US1mRjlxRjJHdlhFTDBCZUtXblZ1ME1mX2lBdWFESjdDRWFuZUNKMlhUVHVXSkNvMDVRQVdDb041MWF5aHhhcmdIWno0QTg3NmUtS2xGcXhMZGZRTmJBTk5WQ0xSSm5kUQ?oc=5",
      "source": "Retail Times",
      "date": "2026-10-09T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Do Collagen Supplements Actually Improve Your Skin and Joint Health?",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQUZYaVJ1Y1RNcE9nbXN0QkhhcnA5bm5sNDBXSDFmOFJacGdhSlJFYWI2cjNrdmFNOHl5V0xOY2Q0TEI1Vy0zdGh3Y2hZejdoNUJSU2dFSFpRRmlFUGFhazFKRkVWX296cWZfUm1neklGRmhrYkhST3lXMXR6cGVRUmJsRjgyc0xNcTNWQWdzenJtTnRwRk1JeA?oc=5",
      "source": "Verywell Health",
      "date": "2026-10-07T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Scientists Find Major Flaws in The Research Behind Collagen Supplements",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzhDcEtHTE1QWmdIVDJvYTcwamQ0SXFLUUFJNGs2LUo3c2RvVGYxRTVUc2NiU1loODh2RUxBanljWkRtNHhuZENPMHE1bVMtNHloWXJXS1hHUGQtS29ONGJBRGtTTmkwSFFiUXBhbE9BLVV5WWZzV0FPdmdtUmpEcmNycndodllmY1F1VlNyRUpKazVVRmJ3b3UtU2JiUGZWRnc?oc=5",
      "source": "ScienceAlert",
      "date": "2026-10-07T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "The Collagen Supplement Jennifer Aniston Uses 'Every Day' Is Just $15 for Amazon's Prime Big Deal Days",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONWl3ZTFQd3RpcUR6aWctb1JtdmpsX1czWFFBZ0RYTnZvQzgxeERDc3VZWTI3bUtIMUpjLVRzR3ZXcFZVUzc5aWZBY2hPMUJMd0pJZDlfX1hHUzljaFF6cG1YMk5FdW9sODRjbWMzdkFjSWRrN21FZlhrbC1ZeGxqQWkwSkhKWGw1ZkY5T0JON3BMTEVRVVlFTURRcklDa0Y3eUtZRS1n?oc=5",
      "source": "WWD",
      "date": "2026-10-06T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "One of Amazon's bestselling collagen supplements rarely goes on sale. It's 20% off now",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ3NpQWhFT1h3VS1EakhZYlc5UnVlZ1ZIaVRobGFTZnlpVnhoSlVWSV9Od1JNZGtBTkJiYkZBd1Y4ZzFMWW11VXNHSS1FR0oxb3JyMnFqT1ZxOEJNT3drczJwVFRra09WWk9Xdm9xem9OMU5wVndlc0lRWExaeU5zRXlOTXQ5cGhQaEhyUjA4QnJtMG1sZHVBbjRHZFZtSjdKNXBybUMxWHRLOTZfOHptRzNQZmo2OXRhdXc?oc=5",
      "source": "USA Today",
      "date": "2026-10-06T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Here’s what happened... when I tried collagen supplements",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSTBDcUxXYXVXTWFBSHRERjBoVG9lODBXb1M2UWVIUXFfN21lNjU0SjJCTVpxX29TaFVidVI5MmxuMU5ZMmJlME9QT2puYjRYb003U2tYTV8tZ2hrQzBMY0JjZE5SODA2ZW1FMVhkZ1lmbTNseFV6ZWdTTGxqMHItaldGUVZKVTJxSFhSRThpaklYdEZLRVVha1l4VEJxLWNnQjd0MGZhTHppRGMxT0M4WWp3RzEwMmpMRkN4emxhbjIzQlo1ZWc?oc=5",
      "source": "Irish Independent",
      "date": "2026-10-04T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Beauty Rush New Zealand: The Auckland Oral Beauty Brand Redefining Beauty from Within",
      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTWZxUklVZmpOZDdMWUEzWS00SWRXcktoMDZtT3dPMFlzd2lFc2E2Y25rMmZDeUpOVG1IV0J3MjdDaHVKT2VLV1owc2hiVGNlb3g2dS1KLWFoNEE0bmFsS0VMMlhMdDR2Z25YN1NMd3B1UGdHRUlYVTVIMlI2UEJIMFBjTEkzRXBId3QtelBub1psVVVXRENTdTl6aWNpczJ0Qm44QlI2d0RobEtFLUNLMEJsWENFOERETmw1WmVyeXNtSm5FVnVuazl5Q2xoanhoWkE?oc=5",
      "source": "USA Today",
      "date": "2026-10-02T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "PDRN: The next trending ingredient for beauty from within?",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVdXcjlMVGRQZl9WTU5pZno4bVdYRTQ3YTdtX011MzhDSUFPZnpvYkFHQlk0cXlZUHBLcV9oMTJlTmpROHRoaTB6dEl2bUFCeGpfeWxPbWFZeUVWcE9UTUFKRFpIdnJVZG9xQTd3MTFTMVppcno1cEU0RHUxRmFUYjRMX18xalFWcWlpU2EyUzE2bkRBU0R2V1hzczJQUHNqaGFQLTZYN1p5MDB3VUw0V2U5cks?oc=5",
      "source": "NutraIngredients.com",
      "date": "2026-09-28T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "From patches to vegan options – we test three new collagen supplements on the market",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOd3VhQnVyemxKbjhkQnJPN1RiMTlsdGRqY2ktcWdPTDFsUWM4SzNhSHJpaFhIYUdrak1fRjlWV3BRX21hQmZVRXk1dGZtS1ZnRUZ5Z1M0MmJhU3VHaXd4b3B4RjNZMk1lSkVZSXB0MTJVWlhmeERBYTB4YlNURVdGZGhlZFVUclhF?oc=5",
      "source": "The Sun",
      "date": "2026-09-27T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Absolute Collagen launches biggest campaign to date",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlZ3ZkF5NkJDdHJlaWxsVTN4SVEtZ0h2dk5lV0NWNEY4TGRqLVdjTFVlOG9ld3JGcU5FRXh2WnFYZ2tGeVhIcWJsTUJjeWRTUzl4enVUREVOVnN0SmpPUFpsSklOcGJld3dTemsxZU1UQjNYUW11QWxnZzUtNVU0NWtpelpqZw?oc=5",
      "source": "TheIndustry.beauty",
      "date": "2026-09-25T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
     },
     {
      "title": "The Top-Rated Collagen Supplements Experts Actually Recommend",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYM3ZjWnE2QkJOWElxMnFIRXpWQUU3UllSbkw4X3BfYUVPTmhFMXUwSnlyZVFOU080X3lhdW1ZOF9PSmYyVTNfV1VyZXlXc1J2VTA0Ums1eXQtZUplSHAtODJMSzRSU09pZUMzeWdMeERfOHRWODBFdjNLUGdiQQ?oc=5",
      "source": "Elite Traveler",
      "date": "2026-09-24T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "FDA Advisory No.2026-1246 || Public Health Warning Against the Purchase and Consumption of the Unregistered Food Supplement “KIRKLAND SIGNATURE Biotin Collagen & Keratin Beauty Complex Softgels Dietary Supplement”",
      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOakYxUFZvWFEzdnJSMFh0Z1RLR3p0a09NanJtRVhUZnEwZmxDaVhvT2RGZG9SOXZWYXNyYnFaUVAzc0lhb2xqamdwbThWWF9tUkFLMUVWa2E5Z01VMklWT2RIVzNDczRjdW9tWmNUc05uQUYtcHc1YmUyX1MtRU50Q0FZSkJUTGZxVzhmbWt5M1VsaWppdGZVSmcwYmNWbHN5Z3NJZmxMdEltaEVEeC1TNE5MTG9Ba041UGJHTmFNWXVLNzdzZllVTzQ1djlsd1FLTUpxT2YzRDJETnNyeWlWa1NObmhtVUpoaVhib0VCRVRlYTVaVXFWeHJlNlBlSUhUU2ItSFh4TG53bkF0LVE3U25HMmVzcmwwRlpVNFhhTzFKOUFNWW0yTDN0dUlVUTZwcXVELVBydFVsM3JrSWc?oc=5",
      "source": "https://www.fda.gov.ph/",
      "date": "2026-09-24T01:10:57+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [
+      "정제·캡슐"
+     ],
+     "ev": [
+      "규제"
+     ],
+     "brands": []
     },
     {
      "title": "GLP-1 beauty side effects expose nutricosmetic niche as deficiencies rise.",
      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0ozYWlTRVJrOTc4OTNnbDlZVWw4eHY2MjMwUlUwVUl4aW4tdlpwaGMxQTN4SFFWQXBIcG5PUllndjZRd1hWQk54RXhWRVBwbzVyRnk3RTFiN2ZsNzU0UWVJT3BqN293VllWU3dLUmVzNTJQQ01lNlp6VkkwZ01Mek8xRm9FRUd6M2EzVw?oc=5",
      "source": "Personal Care Insights",
      "date": "2026-09-16T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Liposomal Beauty Supplements: Cymbiotika’s Beauty Peptide Complex Supports Hair, Skin…",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTYVo5S1o4NEE0VlpxRjg5YktCZ0dodnltblJtZzFNRVFrR1BmMEZ2Q3NOZWpxNzRiM2pQNEdEMnhMcTQydjFTUG56amtFVmtTTmdHcDVoZ0habGtUMFd2bVI4eFhaQW1sWXpnTXlfRXZ4aFV0ZEE?oc=5",
      "source": "Trend Hunter",
-     "date": "2026-09-16T07:00:00+00:00"
+     "date": "2026-09-16T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     }
    ]
   },
@@ -270,288 +1269,513 @@
      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNVVJuc1UzVmJqaUtiREJHMDhBd05FRVF4eVJieExta0hmUzNoWDNGdmxIdGR3SjAwN3ZMRC1peGQyZ2hjUUlwY2UzVTF0bFpJaFBwUkc3eGlRcDBHVFNocTBvQUpfVGt0c2owbGQ0dVprMmlveXBBSkFxVW95U1h5a3Zsc0FaYlA3X0M2bXRJV0pwRndoNjhfV3JMcnZBU21RREpFdzN3aUNYMG14UFFuazNGVVloMkdYRzlTdXZLUVROOWVzSHo2eEdsZVRHbGFlMTFteU9EQ0FoblE?oc=5",
      "source": "IndexBox",
      "date": "2026-12-12T16:41:06+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "薬局コスメからインナービューティーまで！韓国在住美容ライターが振り返る2026年の韓国美容トレンド3選【ハングクTIMES】",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR0hpS0d3UmxGb0lrY3ZqTTZQeS03RWFHT0NxXzdJZlAzT19wbWlpS0tsNUtlSnRjRUNDQVc4U3gzVkl1QVp0cTkyWk9nRGZfMG1SRjl6Q1QxWGZfR3NtUzRjOGNsbHFLQkg0cnJ6Z2hDSTMxc0Ezbms4ZkpmY05lMEVqV1BhcDNf?oc=5",
      "source": "Yahoo!ニュース",
      "date": "2026-12-11T07:10:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "薬局コスメからインナービューティーまで！韓国在住美容ライターが振り返る2026年の韓国美容トレンド3選【ハングクTIMES Vol.290】",
      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00b2ExM3ZuSmo1aExZUHhXWVpGS3R5aWJsc2JKalE3ZXR0WjNEQ2FuVVlIdkRLYjhDd2JUMkRsUTh4RUlmU1ZxQTZhZml4bWZS?oc=5",
      "source": "オリコンニュース",
      "date": "2026-12-11T07:10:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "プラセンタなど13種の美容成分配合 ノエビア新美容サプリ",
      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBxaHBOODlMUFdDaVdRVmo0SzV5eWJndldlanFqMWlCU2hoejNCZlhFNGVqUmZhbXJWcUExTG5GTEJaX1k?oc=5",
      "source": "美容経済新聞",
      "date": "2026-12-10T09:46:55+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "DHCが「内外美容」提案を強化 コラーゲンを「吸収する」サプリと「浸透させる」スキンケア（WWDJAPAN.com）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZbTFzUWtRQ2NqcHFvMjZXXzRzZlptckZXNU01SlV0ZVFMdWJqSjFZM1JhNUs5UmdGWWRYckU1d2x2Mm5Xd0g2TGRpSE8zUENQcXpQaDBZbjROVXJBaDFyaTdieENUSU5veHpXU0Zvd0VwazBuTGd0Q2trUjdWZ00?oc=5",
      "source": "Yahoo!ニュース",
      "date": "2026-12-04T06:50:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "DHC"
+     ]
     },
     {
      "title": "本当のインナービューティーへ。\"Hale\"シリーズ２品が機能性表示食品にリニューアル、さらに冬向け新商品２品発売",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkU0M4eVBFZHFFWngtY0NPMnN0ZG1tT3A4UmxEZEJsVnExaGRBQ1ZNMUNmRDB6YWVVY3hxV253NVI2Q0QtMURRdjducDNOanlrckRGNmJweDZTOFp2eklXV2F3enJ6WTV2VXc?oc=5",
      "source": "PR TIMES",
      "date": "2026-11-30T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품",
+      "규제"
+     ],
+     "brands": []
     },
     {
      "title": "【iHerbで買える】アラサー必見！美容サプリ4選",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBBTjdfQjlhWXEzMjUzNFZWaWIxTGhvTk83WkpPSUF2NzhyTU16alBmOWdoakttMkdPYk9fZDRDbEMxYTFCcXFJVDlhUGhVUk9lX1RZdVZma2dYcnlZSnc?oc=5",
      "source": "MAQUIA",
      "date": "2026-11-29T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "コスパ最強！マツキヨで買える！リピ10回以上の愛用美容サプリ #美容部｜＠BAILA（バイラ）",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NM2VDaHJ2VWlQVlQ4QTVTSm5yenlqbHFpRHRJR3luUFl4OVJELTc2NlNabHNacnlhWE5LS3pRblE4NEpzNDJXSzRWLTRHRjA0SFBKV3ZXZGZxN28z?oc=5",
      "source": "BAILA（バイラ）",
      "date": "2026-11-28T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "【美容習慣】運動・食事・インナービューティーで、楽しく健康的な毎日へ",
      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HVks1ekFqdUxONFN5LXZCanRzR3JaN2x1blVuYko1TTRlMktyM09jNEpVeVc1Rlg2eVZSRFZVbTFJcXp5OTE0RkRrVU55Z0h1cW00TUM2MVFJRWxHNWU0?oc=5",
      "source": "MAQUIA",
      "date": "2026-11-23T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "パーフェクト社のAI肌解析技術が「Tokyo Beauty Week 2026」の「Inner Beauty Check」に採用",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4ycG1TZ2lmbHZmVFZhbGlKakhqT2ZjakxDNjdBUTdmbERVSmlaWEJwaUtCVmRaQUFnS2FxZnlDSlFhY0JkY3R1NTc5MmxCdy1IVHZEWGdqUkM?oc=5",
      "source": "CLASSY.[クラッシィ]",
      "date": "2026-11-18T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "アイスタイル、ドットミー、エームサービス、三井物産が戦略的提携 インナービューティー市場形成目指す（日本ネット経済新聞）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15TUhNc216ZU9kbmp2bUZRMkw2UFpRLXhkVk5oTTl6dG8teEVZZTJtY0l5c3FKWGdRNktIQ2hzVXJQNldFeTdtUk5rWHdNeXZOdEtNSy1heGpnc1JTSkNRWFFuaE9Qd2tYeVIxYjdaQ05OZExIZXhRZWt4MmV5YlE?oc=5",
      "source": "Yahoo!ニュース",
      "date": "2026-11-17T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "マツキヨココカラ、夜間美容サプリ新シリーズ全4商品を10月10日発売へ",
      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00YlhvSEQyS1FvTHNVdlJDNE1oa2U0b05VZXZ1RF9TMHZHN1dUbWRjdGZqRE9kWHhQTGZhSnRjcjVVM3RoblE?oc=5",
      "source": "Dellows News",
      "date": "2026-11-16T12:05:19+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
     },
     {
      "title": "【リニューアル】話題のパントテン酸サプリ「クリアバランス パントテン酸EX」。3種類のビタミンC追加配合。こだわりの吸収型美容サプリメント。",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HQk95eWl5cjJPSFB5bjhrcE1Vclg4Y3FMVHREUWF5RTNWSjk0Ml80SUVyRVk1R2lITkdVdjJGWHNDNmZadDh1UDRhTmkwNnVtMjR1SERFandVaV9Gc2Nac3J4eFQ4b2lRSGc?oc=5",
      "source": "PR TIMES",
      "date": "2026-11-16T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "비타민C"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "アイスタイル、三井物産などがインナービューティー市場の形成をめざす戦略的提携「JAPAN FOOD BEAUTY ALLIANCE」を締結",
      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BY0k5cWhGaVgwa01KcGVMbzhYd01fS3B6WDA5WUlvNXk1T2xxMFFPTWJQZjAtYmJQcjJ3MGlkekx6SUZuc01wTmJZTFdLeXFiUjZlek1Qc1pDNWZM?oc=5",
      "source": "ネットショップ担当者フォーラム",
      "date": "2026-11-13T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "アイスタイル、三井物産などがインナービューティー市場の形成をめざす戦略的提携「JAPAN FOOD BEAUTY ALLIANCE」を締結（ネットショップ担当者フォーラム）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iNlI5c01aeEVKZnhLZk4yU1NqVW56XzVoWTYyaU9mZWd6bmcxcmd2TjVwWU9aWDA0N3ZwQWNyRFA3N2pNNHpiODl6Q2Vrdzh2bnU3ZnFzV0NhOFNkMUJWcnV0ejE0amR3MUg5RE04cGc2YWpwWEFlaGdwX3p6bEk?oc=5",
      "source": "Yahoo!ニュース",
      "date": "2026-11-13T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "「Tokyo Beauty Week 2026」来場前に楽しめる2つの診断を提供開始 ～今の気分から巡るブースが見つかる「What's your Beauty?診断」、顔写真でわかる「Inner Beauty Check」 ～",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5LVUc3eW42MU1vb0JzTVl5X2twcmdlNDJmanUtbGNva3BKZzJiSzdJbGE0V1Z4X1NXSXFNNUdFS2hCdGl2RDVtVXNZYmo3MGRrQ2tZZWRvenpLQ0phU0JhcDR3QQ?oc=5",
      "source": "アイスタイル",
      "date": "2026-11-13T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "ドットミーが「Tokyo Beauty Week 2026」のインナービューティー領域をトータルプロデュース",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qUUI5YTI0VnQzcHVVanJNTU5hN1BiZk5hLVZOMFZmaE9PaXl1dUNUZ2hBZmNRcElQM0MwM205NWd1Q0cxQy1RTXA4S3h3M3pKdFoza0RSclpzbURlSlhoSjF3STJDenFpamc?oc=5",
      "source": "PR TIMES",
      "date": "2026-11-11T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "エームサービス、「Tokyo Beauty Week 2026」に参画 ー栄養士・管理栄養士の専門性を生かし、食からインナービューティーを提案ー",
      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAxS2xRSDV3X2d0NHU5RUhDb1ViNmRIbk9ManBmZFZQaW8yZnltVDRwTUlWd0s5QzExVnV5eWNMTXJZeXM?oc=5",
      "source": "Digital PR Platform",
      "date": "2026-11-11T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "インナービューティー市場の活性へ。アイスタイル、三井物産ら4社、食と美容をつなぐ戦略的提携を締結",
      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xTmM2WTNwLXRLOVdOZE9fRURxNTlrLVg1NmhxVDRpMmZKSGNKNGhTLU5hNkdVTW5qT0VscUZ5aUFaV0JtbU12TmxvQmcybU0?oc=5",
      "source": "MarkeZine（マーケジン）",
      "date": "2026-11-10T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "アイスタイル、三井物産含む3社と戦略的提携を締結 インナービューティー市場活性化を目指す",
      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ScjJEY09JZjU1MVlQLVFEMVZNVE5ScVhqZWxhVTdveFlpcjVWTnNIZjJBd29yNHI5bUVhMWdhQkZVM3IwaUVPdGYwZHFrRXl2dFpXUEwwZVBVZw?oc=5",
      "source": "国際商業オンライン",
      "date": "2026-11-10T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "食と美容・健康をつなぎ、インナービューティーの新たな市場へ アイスタイル、ドットミー、エームサービス、三井物産が 戦略的提携「JAPAN FOOD BEAUTY ALLIANCE」を締結",
      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9zZjRrcHBqSkQwbEF3NWRmdktRd3YzUFZHMXJCdmdRWW1mQ1Nfekw3M2hwV2FUMEtFZmh6WTBGTzlUWlE?oc=5",
      "source": "Digital PR Platform",
      "date": "2026-11-09T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "ドットミー、エームサービス、三井物産が 戦略的提携「JAPAN FOOD BEAUTY ALLIANCE」を締結 ～食×ビューティーの可能性を共創し、インナービューティー市場の活性へ",
      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE13VXNuQTFfZWhaS0pfMy1NR3RMX1RvbFo4eVFVMkFoaldDQkdnQ2ZNVHI2TFB4UElsWlJWMmhIMEdIdFNaT2Jpd0JYTUsyTGxseV9PeFBHN1dfTC1XbVduYVQ4WQ?oc=5",
      "source": "アイスタイル",
      "date": "2026-11-09T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "次世代美容成分を配合！マツキヨの最新インナービューティーアイテム、ズボラ記者が1週間試してみた。これなら毎日続けられそうだと感じた理由は...",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rb1p3d2hqdDNtTWZPanYwdWxJUXZvQzRsNnpjb0NuY2FWSnQyTWx5M2RsYWNLYk5WYUdibmF4MHM3ZXRvb3A1ZThwYktKUWtDRDVv?oc=5",
      "source": "東京バーゲンマニア",
      "date": "2026-11-06T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "QVC、「Tokyo Beauty Week 2026」に初出展 血管年齢チェックから始まる、“自分のカラダを知る”インナービューティー体験を提案",
      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9Oa3MtaW1kX2NkdVFrWDZUMFI3T18xQXNoZHB3X01mckJLLXBxUW5JMWdhNHRVWERIVXVGNU9ZYWh0WE0?oc=5",
      "source": "Digital PR Platform",
      "date": "2026-11-04T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "韓国コスメの最先端は？ 泡の美容液やインナービューティー…「ロフト」で見つけた、2026年秋冬の注目トレンド（Lmaga.jp）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nRS00cWc0OEplalJ3b1ZDQmhtYlo2cUU3S3Z5UzVYQlVINk1HanR3Q2RtRGxVQ29VQkh0eG40THIxOWRkWGc4SkRuNDVFYzVJS0k1cVVnaWlOVFNmU0hvZ09pNFhFa3g5RG8tVEMtQ1VWenJ5WG1FYWtudTF4Ujg?oc=5",
      "source": "Yahoo!ニュース",
      "date": "2026-10-27T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "食べて体験する、インナービューティー。つの食品がTokyo Beauty Week 2026初出展米ぬか由来のこめ油とイノシトールを使ったピンチョスを提供",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jN19xaXR3Uy1EQl9Lems4djROM3dSbl95dm9rcHNoWklQSzRDSlZxM3Z5SHd5cWVpU1ZfZlQ3STJGRU03Z2xEVVpFWUhsYWVTUlhCclo4U1FhSkEtRF96N3kzZVVEeVh0V1E?oc=5",
      "source": "PR TIMES",
      "date": "2026-10-27T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "【5,150人調査】2025年インナービューティー市場の消費者動向と販路",
      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5rSHFiVmhYOEEyWTUxMDRwcUNVWnlDWGp2cWt5YkVRa2NFbWV6Q013RFRPSlF4YmlNaU1aR2JEMVBZZVVt?oc=5",
      "source": "美容経済新聞",
      "date": "2026-10-21T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "第3回インナービューティーフードアワード、エントリー開始！！",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DbWJua0RpX2s0Q19NeFI3R2VROGZXSFNRMTh3LThQREJxWTBCakVVbWl4Wnd3X09EQ1dzdjVpU2l0eDRHbVNCWjNVZFVaZ3lqNWc4aThhekF1ck5nU0VFM2VvOTNpVlNkaVE?oc=5",
      "source": "PR TIMES",
      "date": "2026-10-16T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "아모레퍼시픽 바이탈뷰티, 일본 이너뷰티 시장 공략 가속",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JTzRaWGdfMGdiUmlGXzJabVZ0TVdRUE5JamY1bWxNREtpYVliMksxUndLR0doTUNkRXFUSnN5cVhEekdMcGZoNENsdnd1QnRQQ2xWRUp0VWFjeHVTZ1ppbFV6YV92a2hja2l3?oc=5",
      "source": "kmjournal",
      "date": "2026-10-16T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "바이탈뷰티"
+     ]
     },
     {
      "title": "【第2回インナービューティーフードアワード】受賞商品を発表！美腸と健康を支える2つの商品を選出",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBwNVVlY0hPSkYxUzJpbUlJOFRhV3p5N1plWXU1UFVFbTFZWUUyamtET2RVTVAyRmFYUVJQUlp4eHNrdFRZOXV0emo2WXNRUU14R19wdnE4dzJLVjB0OHRVampmalBjbWhTWlE?oc=5",
      "source": "PR TIMES",
      "date": "2026-10-14T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "아모레퍼시픽, 日 이너뷰티 시장 정조준…큐텐서 '슈퍼 레티놀 젤리' 선론칭",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RUkdGU2NFbTk1c3dhSXhHXy1Nb0hfdWJRS0JucG5ibURzM3V2QlJCclA4YzBtaC1YSElzTjV4ZU96SHM2dnpIYW00ZzVvbnNfZlJtQXVEYnBEekJCd0E?oc=5",
      "source": "더구루",
-     "date": "2026-10-13T07:00:00+00:00"
+     "date": "2026-10-13T07:00:00+00:00",
+     "ing": [],
+     "form": [
+      "젤리"
+     ],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "女性の美容インナーケア実態調査 20代〜70代の半数以上が美容サプリを摂取",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XZHQtRG4taEUzdVNJNzZuMHJ3UHRVS0RxaHlid3RtS1hYaVNOeTdnRzNVRzNidlAteko2UER1Yl9Ka0psUFJFcVNQMFgtMXZMTHNDQThB?oc=5",
      "source": "ウェルネスデイリーニュース",
-     "date": "2026-10-08T07:00:00+00:00"
+     "date": "2026-10-08T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "【インナービューティー】韓国で話題？！フライミールプロテイン飲んでみた🥛✨",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jOHVvQVZkQXpob1R0STNkT242SjF6TUJQVjFRZ2s0NTctNEJ4TUZRTG5scDVDS2N4YVFWcmxBYTl3RHh0Z2lLYmYwR3RjWXpraUFYT1N2Z19Qb0xCbmtjdQ?oc=5",
      "source": "MAQUIA",
-     "date": "2026-10-06T07:00:00+00:00"
+     "date": "2026-10-06T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "美容サプリ、女性3割利用 「内面から」市場伸びしろ（共同通信）",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMdXVldEYwdFdfRkpwTDczTmI3d0M5UHM0d2tGRTJocUVZa2JEVlZhczlwWVlYMjJ4bTBDbDRRWTFDbHdsQ0NzOVdKTXRtOUowNmhTWkozSkRXSVJwSmU2dDlqd0FvS2JCQUxwemFydjNFalBSUjU4WnY3Sl9fQlU?oc=5",
      "source": "Yahoo!ニュース",
-     "date": "2026-10-06T07:00:00+00:00"
+     "date": "2026-10-06T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "韓国発ゴルフウェア「UTAA」、インナービューティーのプロラボHDと資本業務提携 | 株式会社YH JAPANのプレスリリース",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SWFFVdmxmZFhGUzVJckNNeDFEMlY1NEdNY1V5M09ucmhaUVRpb2p4MWZiYTJOelNPSjc5bVdDMFQ3elhRY2JTMDJ4Q3pQNlBiNjFGdHdhOFpqcHFBNjNSOWdWVThMZVIyc3c?oc=5",
      "source": "PR TIMES",
-     "date": "2026-09-30T07:00:00+00:00"
+     "date": "2026-09-30T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "美容習慣は、1日1本から。韓国発インナービューティー食品「ホワイトトマトACE」が2026年10月1日より全国のアインズ＆トルペで先行発売",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zc01wRWY2Y3NqWXY1ZmpzdW95TXl4NzhhUFVYeFZEQXBTSWNWdDkwV3lyNU9sNWJpMThONWFKY2tmYXgtdTNyaFZUbm45WTIwcGtHdTJIcjJBV3ZSNlBKX1VJbm5VWHNCdXc?oc=5",
      "source": "PR TIMES",
-     "date": "2026-09-30T07:00:00+00:00"
+     "date": "2026-09-30T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
     },
     {
      "title": "ロート製薬、美容サプリ「ザリポ」を刷新 ECやドラッグストアで順次発売",
      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwSTlRSEdWMWVJQ012ZXFSNlZQQnJvdFBiZWM3SV9sLVRUS0QwYkVvUWhpakh1U3VJMkxkUkVCX1ZvamsyVTl1SzhzSjA5WlJ4Vi1nQVB3?oc=5",
      "source": "日本ネット経済新聞",
-     "date": "2026-09-30T07:00:00+00:00"
+     "date": "2026-09-30T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
     },
     {
      "title": "[일본 이너케어 시장의 진화] ① 바르는 K-뷰티에서 ‘먹는 K-뷰티’로…일본 이너뷰티 시장이 열린다",
      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tN2ZWSnJaOFBnbldKc3JyYUI1OExKZ2VhOU9Qb19MM3JrVTNyblgtTzJacUJhaVlHcEQwc0hnUGhESU5IbERFVzJIUXNQWWpYc0FfSWFWdk84aXdHeDVwMGkyN011RnY2em11YQ?oc=5",
      "source": "푸드아이콘",
-     "date": "2026-09-30T07:00:00+00:00"
+     "date": "2026-09-30T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "韓国発ゴルフウェア「UTAA」、インナービューティーのプロラボHDと資本業務提携",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rM29jcGRvRG1qNVBrRk9RSWo0WktvZUJYNE1qa3J5REx2WlpjTlBJMDlRa1paV1hqSWJmRlNjeVdWWjAzaGxaV0g4UGRoMzl2MUgzTnRXNktjU0xUcDJaMjJZVXEwekpSalhIOHpxSnNLOElZU3lxRDcybHlWdw?oc=5",
      "source": "Excite エキサイト",
-     "date": "2026-09-30T07:00:00+00:00"
+     "date": "2026-09-30T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "이너뷰티 일본 상륙, 건강기능식품 수입 1위는 한국",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rUXg3T2NiYTExUmp2blFIbkEzdTlaNXlJNHBkeUFQbTY4NkpSR0hxdVlLS05rN3p1VmFFeld2VE41YThfOGQzR25BNHZSODlVamo2QUU3UnBvaHFoWHp2Sk82cXktUXFPRG53?oc=5",
      "source": "kmjournal",
-     "date": "2026-09-22T07:00:00+00:00"
+     "date": "2026-09-22T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "「持続型×速攻型」2種のビタミンCを配合した美容サプリメント「THE LYPO®（ザリポ）」リニューアル | ニュース",
      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIandGU2JhYzVnMUZQVklzXzNjYTRKR0RGcTg4M0VFd19ycUN1Rk5xa2VvMHFuUHpWVTktLUQ3ejlVTGVhZ3hYQVBac0Yxa3ljSG9DTkVUSW9TSHFzZEE?oc=5",
      "source": "ロート製薬株式会社",
-     "date": "2026-09-18T07:00:00+00:00"
+     "date": "2026-09-18T07:00:00+00:00",
+     "ing": [
+      "비타민C"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "matsukiyo LABの人気美容サプリ「BEAUSTER（ビュースター）」から夜間美容に着目した新シリーズ「BEAUSTER Sleeping+」が誕生 | 株式会社マツキヨココカラ＆カンパニーのプレスリリース",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE45aGdLWEV4aVlTZzkzTlpKNURRRG9NVXZ6WXQwa1lMVDFBQzBxeWNWNURqUXVQZG05dUVZcm10ODg3NHVrcV92SHlrZGMwcVNTQTVxNXZXQkViSjV6Z3lRa29jYjNPLXN2Q1E?oc=5",
      "source": "PR TIMES",
-     "date": "2026-09-17T07:00:00+00:00"
+     "date": "2026-09-17T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "「Tokyo Beauty Week2026」 体験型コンテンツ「Beauty Walk」の詳細を公開 2026年は「Inner Beauty」体験が初登場",
      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UVjBRRzkxdExGZVFIRGIzUmtXdW1iSG5mNlU3OUNFaVJyZzZUYnBaTURrVmduTkFROU9zQWZuWXEyUHVBc0xPQ1d1OTVHV0lybFR3S2ZSUXh4Q3N2c29PMVJCZFoyMnNocHc?oc=5",
      "source": "PR TIMES",
-     "date": "2026-09-16T07:00:00+00:00"
+     "date": "2026-09-16T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     }
    ]
   },
@@ -563,28 +1787,52 @@
      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAweDRNOEZsMnM5djkwbXNzeWExVDV5OU1CdzZSMWRMZ1VXYVlDbHJCRTdHTnZLc0Jmb25GZkhxenpUMHp5MTBXX2VsdGVFMmt5MGxDV0ltMA?oc=5",
      "source": "Longbridge",
      "date": "2026-12-09T09:46:43+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "[K-beauty] 韩国Suheung亮相2026亚太区美容展展示内服美容ODM实力",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0NE5aQ1RROVZhbEs4NWpjQ3pnUTNfdE9MOGNmdFRoRlRwVXA0R2JCbzg1RWJpQnpsNmhQVV81S1hhdGVvcE8tVnE5LUMzWkxCMkVtal9nZ2IwWjdvQWNkNjB2bmdKY1ljS3lR?oc=5",
      "source": "헬스경향",
      "date": "2026-11-13T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "NMN能和胶原蛋白一起吃吗？看懂它在口服美容赛道的真实层级｜2026年NMN品牌效果横评",
      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE53NXlSOERLYWNxbmF4VmMxNjlNWkxuRXBXLVl3Tng4R2VNMG9CZmhEVHZ4MkhPRjV6UV82QzlSRjROZnZOVU10SjNn?oc=5",
      "source": "凤凰网山东",
      "date": "2026-10-23T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "研赋能内调抗氧｜Y.IMPRESSION 因贝森白番茄酵母饮焕新口服美容赛道",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51eXlXdFd1bUtzdjNzb0E2YzFCWjhjSHM2bTlEdFlJWFkzNnJaM29YNEFXQ0NwbGNFWVRnaFpjSnBFd290WDNpLWNGWVo1WW1XQ3d2RlRxNGp2aWdZQXdqRXVuRlV5RC1IczZlczZDYmJVVjR2Q0E?oc=5",
      "source": "中华网",
      "date": "2026-10-13T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     }
    ]
   },
@@ -596,35 +1844,1785 @@
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQT3ZHcXFNdjBCa1JHR3lnek00YkRLZ1pPWDljSWlfdGw5NW9Md3dHeTJ6STRNTHRVemhSYnl0ZUhybjZ1SGttdVVsSFdGS25IeVluWDhLTjgxLXRYOXk5NnBuc0xSNlhvTEdENTJCQ0k0RG5kSVZ0R2xZcWhxQm5hM28wUG9BVWxjRUpCUlF1cllDUE43cnZ6YUNkMGozVWRNc3gtVUNIMGhXdFZEakR4T2d0aHAwcVlJWWMxb19ZMzNmU3pQUmd5bFRDR1hZWDBmeUM3X1lJbklKVTlzSnJaS05R?oc=5",
      "source": "IndexBox",
      "date": "2026-12-12T16:41:06+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "保健食品不再只吃健康！全球20%新品主打「吃出漂亮」，Z世代瘋搶這3大口服美容成分",
      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa3l4Z0wzeUhYbF9kbVoycEdHczY3Qnh3RF8ybGR2SU1CZmRJRU9seHRZT3NySjNldWNucmZUY01wTFVzS3VETVc0NzF5WFZEaU1LaDhwY0lQQjNma2QzdXE5RkZWVkdFX3ptaFNNOE9PZVl1WTdUZXZZUGhXQzR0eE5IYV95TUpBczFESi1hRElXX3ZmaGpxazA0YjdLX0x5?oc=5",
      "source": "Women's Health",
      "date": "2026-12-03T08:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
     },
     {
      "title": "全球口服美容新趨勢！綠茵生技擴大國際布局 攜手韓國、挪威原廠搶進植物性膠原替代與 PDRN 口服新藍海",
      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Pajg3QTBGREg2WmQ3Rzd0QnU2RTNuaW5reDRLTXVrV3Zfa2xzSG9DTURCbExzZG1zeXlvQ1kxaF9nOGhJNHRZcldZaURKRV9QWl9r?oc=5",
      "source": "優活健康網",
      "date": "2026-10-20T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "口服美容的下一場競爭：綠茵生技跨國布局，從原料新話題走向產業新價值",
      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTYVdLODdJbVZmaDFud0pBZ0tDZVg1a0F2a1lOQXE5RHMxSmlCT1pKS3hQU0R5WGZrQmpQQjlsVkdhdnNaV1NhTUNUdjVyUQ?oc=5",
      "source": "創新聞",
      "date": "2026-10-19T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "綠茵生技攜手韓挪大廠 布局美容保健國際原料",
      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1HaUQtUWoxYVdzQVkxc0ZIWUJLcFRUX0NxQWRLbF90YVlXLUU5d3JWMlVqNVRoVHpDQ2VkNUozTjNzQWZVX1UzYVdISzNCakxfSlE?oc=5",
      "source": "中華新聞雲／中華日報",
      "date": "2026-10-19T07:00:00+00:00",
-     "image": ""
+     "image": "",
+     "image_tries": 1,
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    }
+   ]
+  }
+ },
+ "brands": {
+  "에버콜라겐": {
+   "name": "에버콜라겐",
+   "country": "kr",
+   "articles": [
+    {
+     "title": "뉴트리, 에버콜라겐 공병 인증 캠페인 1만 명 전개",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MdUQ5MzVtc0l6dHlIQUJzRGNDRlR6c0hUQjIxQjVsdm14WW4xZEFhRGVtRmwwVHFoNDNyMk96eVY0c281ZXdxblNmX3FIZTV5YmlkWFA2VFNvVXlsVGpGQ3BOWU9xQ1MzZFZWdGwzc9IBb0FVX3lxTE9MdUQ5MzVtc0l6dHlIQUJzRGNDRlR6c0hUQjIxQjVsdm14WW4xZEFhRGVtRmwwVHFoNDNyMk96eVY0c281ZXdxblNmX3FIZTV5YmlkWFA2VFNvVXlsVGpGQ3BOWU9xQ1MzZFZWdGwzcw?oc=5",
+     "source": "한스경제",
+     "date": "2026-12-15T00:40:39+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "규제"
+     ],
+     "brands": [
+      "에버콜라겐"
+     ]
+    },
+    {
+     "title": "뉴트리 에버콜라겐, 1만명 대상 공병 인증 캠페인 전개",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02b1JGVWl2WXlHZ1g2cTZpR1lIS2xaQ1pIUGRzTHZhRjV0U3ZoSFZIOEYwcUk3MzlrcmRERlZ3X2hBUTNhUWM3ckVXMTFOalhy?oc=5",
+     "source": "패션비즈",
+     "date": "2026-12-15T00:27:44+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "규제"
+     ],
+     "brands": [
+      "에버콜라겐"
+     ]
+    },
+    {
+     "title": "뉴트리, 에버콜라겐 공병 인증 캠페인 진행",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1oYzcxb21MYi1ZSDVtUXdTRE9OeV9nbWFvWFFxTG1BZkpHQnlSTEZXQm0yWURSRTFna2Z2TnNyMjVfLXdFUWxJQlZvd3hONXVXTUJsOXBvVENKSDl5?oc=5",
+     "source": "뉴스핌",
+     "date": "2026-12-14T23:45:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "규제"
+     ],
+     "brands": [
+      "에버콜라겐"
+     ]
+    },
+    {
+     "title": "뉴트리 에버콜라겐, ‘공병 인증 캠페인’ 전개…총 1만 명에 정품 증정",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMX2hvMGZ2bHlWcTRNU05DNkRTVGU1bVJnZEJnRmNUWVlyWjNhTVU1ZXpLM2ZCQllzTEZDNWQ3TG8xTDlOVGdoQmNOR2QtQ040bFE?oc=5",
+     "source": "매일경제 마켓",
+     "date": "2026-12-14T23:31:23+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "규제"
+     ],
+     "brands": [
+      "에버콜라겐"
+     ]
+    },
+    {
+     "title": "에버콜라겐, 1만명 대상 ‘공병 인증 캠페인’ 진행",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XdURqWHNYVlZ0RVJpa0dxbUpnTEtSajBodnFuRFhEZHU3aHlia0loZ2c0UWRTUmdaUlZYdVVjQlhOZEExcFJrWTVLZEQ1X0R5SGRGMXZ2aDRhSG42MElBQVlCRkZXUQ?oc=5",
+     "source": "싱글리스트",
+     "date": "2026-12-14T23:05:40+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "규제"
+     ],
+     "brands": [
+      "에버콜라겐"
+     ]
+    },
+    {
+     "title": "타사 콜라겐 공병 인증하면 에버콜라겐 4주분 증정… 뉴트리, 1만 명 체험 캠페인",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sNjNzMFNIWHRpemN4SmVGRzE3dWhTUFJKTHdKOERxdUJtZ19wdFEtc1RkaW5zenBDbF9qTEVmZUZ3WG9sRVEwTlZjWlNieWY2V1JDOHJQTGJZVm1iY1BDRkJhOUtTT3VaeU55MA?oc=5",
+     "source": "뉴스탭",
+     "date": "2026-12-14T22:57:07+00:00",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "규제"
+     ],
+     "brands": [
+      "에버콜라겐"
+     ]
+    },
+    {
+     "title": "뉴트리, '에버콜라겐' 신제품 2종 출시",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xTUFpXzZ0WDA5c3BwQXQ3MkRmdFg4Z0VmQ3BFT2dta21HRDJOckFMYV9sY1F2RTgyQTdGOXVaQmRWcmotM2oxdExFLXRiR1VsVjg4dlVxcURVOUxf?oc=5",
+     "source": "뉴스핌",
+     "date": "2026-10-08T07:00:00+00:00",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "에버콜라겐"
+     ]
+    },
+    {
+     "title": "뉴트리, 에버콜라겐 신제품 2종 출시…리포좀 제형 더해 프리미엄 라인업 강화",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RMHVkemxUVXdLeGliVGxqOUJjVklhZE5Qb2FzU0hGRk9nOTdrZGdUU2NkejkxUVBkS3ZDd0xvSU1vUzBGbnpoVUIyampOck91VllhWV9Kelg2Q1h3UTI1cjlUTGU0YUZqYVpRcDFxVU1lcXM?oc=5",
+     "source": "마켓인",
+     "date": "2026-10-08T07:00:00+00:00",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "에버콜라겐"
+     ]
+    },
+    {
+     "title": "뉴트리, GPH 콜라겐에 리포좀 기술 더한 ‘에버콜라겐 프라임’ 2종 출시",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBBMkJabmhhUDNBT3lhb0d1YmI4NDRBR3U5Qi1fLW5Nb05lRlp4NFJmVFR4VnJ0WUlOQlVoeldjUWZ4RnFScnNBRUc4cmdvZkotU3I5Y0JiNXA2aVdMNmNFaTVhT2VSbW42VF9TYg?oc=5",
+     "source": "뉴스탭",
+     "date": "2026-10-08T07:00:00+00:00",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "에버콜라겐"
+     ]
+    }
+   ]
+  },
+  "바이탈뷰티": {
+   "name": "바이탈뷰티",
+   "country": "kr",
+   "articles": [
+    {
+     "title": "화장품신문 (Beautynury.com) :: 바이탈뷰티, 성수동서 ‘먹는 레티놀’ 체험 팝업 운영",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzc244OHZNQThac3dFWVVXdlE4NVYxd3Vvd3pSTk01WWNEckx5ZFlfeS1lbWh2ZWw4QXhjR3JJaE5HOUthZWlTV21ZV293NVlUSjRJMzIzbHNwVENFQUxZ?oc=5",
+     "source": "뷰티누리",
+     "date": "2026-11-03T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "바이탈뷰티"
+     ]
+    },
+    {
+     "title": "바이탈뷰티, 팝업스토어 ‘슈퍼 글로우 사우나’ 운영",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Rb3ZGQ21JbzkzeU1uSnRXdVdWTmR5Q2F5QzNfODdsek5ORkJmczkxSGlFRk4xcl9HbGhoa1NBVjI0aUlBdXhDTXNodmtOcWxHSW9MY0FyMEtmWVhsdFhUNkR3UGNUZEpxZkhr?oc=5",
+     "source": "주간신문씨엠엔",
+     "date": "2026-11-02T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "바이탈뷰티"
+     ]
+    },
+    {
+     "title": "성수에 등장한 '광채탕'…바이탈뷰티, '슈퍼 글로우 사우나' 팝업 운영",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55ZFVhV0VxeEQzOGlNaGJMUWRtMmxycVJ3SjVwRzJHU1lrRW82UTMzVi14UDZidVg1eGJXWllNVzVyNXM2TlpaNFRhU1BNLXgyTE81VkFYSVczS1oxUlhkRWVmYkxEMF9ZN2wxc9IBcEFVX3lxTE9ydmZYbHNzRGVGM0hpTm9KZEpCR09WZi1ROHgyR1JXNjRsbW9iQjl0MWpTOWM3NVZ3R2MyLTBNNTltTkUxMlJ4aFFIUm9sU0JBUTRnZ3l6T2NhMzFnUHEwd0MwdVlsUUlzckxYZTY3M3U?oc=5",
+     "source": "반론보도닷컴",
+     "date": "2026-10-30T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "바이탈뷰티"
+     ]
+    },
+    {
+     "title": "[뷰티톡톡] CJ올리브영ㆍ한국콜마ㆍ바이탈뷰티ㆍ이니스프리ㆍ랜딩인터내셔널",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBqdWJwYVJKenZUYXctaWJtT1BhYmxFU2pvQnpWajljTVZad2gwanZheWltazJMSFJJUUlKZGpMZmxhWnh4aHdwNk9Ccjg3OElod0xPNmdMb2h5aWJVaS1NaHlLaWFxUG91Q0pYYk13cV9mVlVK?oc=5",
+     "source": "대한경제",
+     "date": "2026-10-29T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "바이탈뷰티"
+     ]
+    },
+    {
+     "title": "레티놀 주스바·광채탕까지…바이탈뷰티, 성수서 이색 팝업",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSXczZjRnYXduRUlhLUdTby0yNEdkb2ozSUpOMjBEbkoxOU5sZGVkeFR5bF9pT0VmMHA3SDY4YmdKRVNBYUM0Z2ZhWjU1c2kwb3RLX2c4b3FKd1p2NlU0aXB0dm0xY2hwSEdhYU9qdXljcTJncGdVTWU1VkZlN3NfVU92RlpROC05U1NF?oc=5",
+     "source": "글로벌이코노믹",
+     "date": "2026-10-29T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "바이탈뷰티"
+     ]
+    },
+    {
+     "title": "바이탈뷰티, 먹는 레티놀 체험 팝업스토어 '슈퍼 글로우 사우나' 운영 | 아모레퍼시픽",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xQ0NwQ2NrT3VOUDJtdmUtOG1fcVNmLXp0MVQ3Vi0tY2FUWVRjSE5zRGxDLXlseFdlLVNreFRQcjZ6OW93cG93am5CNWcya1daZ0UwY0NmLTVRNEx4MUxfbWNxSQ?oc=5",
+     "source": "Amorepacific Group",
+     "date": "2026-10-29T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "바이탈뷰티"
+     ]
+    },
+    {
+     "title": "아모레퍼시픽 바이탈뷰티, 성수서 '슈퍼 글로우 사우나' 체험 팝업 운영",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1rekZEeG12UjloZGt1WDNWcWVLVTBORWhLa0dOUWxScEVOVk9HWkZDQ3VFaUl4OFFjc0ViWkx1UEt4bWRtUjNZbmgxdHR1Zw?oc=5",
+     "source": "전자신문",
+     "date": "2026-10-29T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "바이탈뷰티"
+     ]
+    },
+    {
+     "title": "아모레퍼시픽 바이탈뷰티·에이피 뷰티, 체험 팝업스토어 ‘슈퍼 글로우 사우나' 운영·첫 팝업스토어 ‘M.D. 클리니컬 라운지’ 진행",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE00Z1RrUkRCc1hDdS1zZW1MbEdMV0QxRFoxekwyUVB6M1JGQWstOGs0TjFiV2NkUjI0a21mNFRieGhTUVNvaVRMUHlHZ2RJTVRyVG5VSklLcXRzTi1HZVJHSkdNQ3JGWHc?oc=5",
+     "source": "여성소비자신문",
+     "date": "2026-10-29T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "바이탈뷰티"
+     ]
+    },
+    {
+     "title": "바이탈뷰티, 성수동서 먹는 레티놀 팝업스토어 연다",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWaWN6aGdjNm5vTXZPbjJ2dHozbFZLNzNNUDVkU05GV1k0eGZHZU9NRmRMd1ZFWFB1VGMzWS10VG9lSTVyUnVLOUd1dGFsUlV6TmRkd3g0eW5NVUxxcVlYR3FkSTRoVzNkUFEwYmZuOA?oc=5",
+     "source": "뉴스퀘스트",
+     "date": "2026-10-29T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "바이탈뷰티"
+     ]
+    }
+   ]
+  },
+  "bblab": {
+   "name": "BB LAB",
+   "country": "kr",
+   "articles": [
+    {
+     "title": "비비랩, 이너뷰티 넘어 데일리 웰니스 브랜드로 도약…‘올리브 듀얼샷’ 라인업 확대",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91dzV2R0VyTEFMU0lBNmRSTFhjczc4UHFoc2VwRE8zQ3M0c1NSbTZITGV1aWZqZ18zNzNjRnVFQUVKbW0tN1FpbTE4Q2x5ZmhxcU5ZaVNkdVI?oc=5",
+     "source": "스포츠서울",
+     "date": "2026-12-14T06:28:24+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "BB LAB"
+     ]
+    },
+    {
+     "title": "비비랩, 美 코스트코 온라인몰 진출... 글로벌 웰니스 시장 공략 박차",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5UjVNZjAxYk1JbWk3blRoNzN6NHpVTFdwVlVCdmV5NzdKV0ZzV2ZTdlNMa1RhTUpZQUZ0Ym9TQmRsQkZSeGE2M3ZfMTloT1BiQVVPZC1HdHlwOFIw?oc=5",
+     "source": "세계비즈",
+     "date": "2026-12-14T02:44:33+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
+     "brands": [
+      "BB LAB"
+     ]
+    },
+    {
+     "title": "비비랩, 미국 코스트코 온라인 입점… 북미 시장 접점 확대",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xY3YzT3p3RlNZaklCQWw0YlBaUW1weERrbDNYSTdxQ0phejIwbkVCSkltc0hzTTROWHVaNlExQnZJQThxT1pUUmNRLUU4U1JpN3BXTjFvU3FjTWFLNnh3SVpTMkUtLUJnc05zQ1Fn?oc=5",
+     "source": "국제뉴스",
+     "date": "2026-12-14T01:53:51+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
+     "brands": [
+      "BB LAB"
+     ]
+    },
+    {
+     "title": "뉴트리원 비비랩, 美 코스트코 온라인몰 입점",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JM29CNkc2ME9OZXBicEl6Qk1YUUZDT0hXa3JsRElVOEFWV2l0ZmprXzdKR1dsUkVFaVhJNXMwMUZ0VDUyU2pCbDR2Vnp4NU9SdU1haVRkdFMwcFliUWR6cEF5RnFlN2JjUWp3?oc=5",
+     "source": "헬스경향",
+     "date": "2026-11-25T00:07:23+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
+     "brands": [
+      "BB LAB"
+     ]
+    },
+    {
+     "title": "비비랩, 맞춤형 크런치 단백질 ‘바비쉐이크’ 3종 출시",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKMTdaZGlBbTVJM3QwZzhmOEwtYUFkWGJXczFPbkloNVE0WjV5dkYwVW1JbUNaT1pQZm1FWDBBZU16S1BUTEdxSjJGWkxEUlBEYnQ1VzdZM0RZSUl5ekhSN1Q5QnZKR2xuek1BeQ?oc=5",
+     "source": "바이오타임즈",
+     "date": "2026-10-14T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "BB LAB"
+     ]
+    }
+   ]
+  },
+  "이너비": {
+   "name": "이너비",
+   "country": "kr",
+   "articles": [
+    {
+     "title": "CJ웰케어, 이너뷰티 신제품 '이너비 브이캔디' 선보여",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MbEkwX2ZoR28yenFFZ1lJSFk4bXpmTjRIZDJGY2ZfdTBtd0h1Unk0TGdRWnRTd002QTdTYWgzZENNY09pOHNXaWhJQ2Z5V211UGItVkl4TFlrYU9MeE5SdU9zWXdfeG45aE1MT0poZFQyZkHSAXdBVV95cUxNTTRiQ0hacHhyWVlLU2ZCbmR0bFFmVkFBVGJsZ3ZVOUVRRGRnSEJSZEJBYVhkS3N6d2lJYlQ4TkhXd3pURXcweGVleE1EdG1SSThldDNSM1hCV09FWDBiczh5c3d6WkJTbS1ETWZMTmk5OHVvQ1RmVQ?oc=5",
+     "source": "스트레이트뉴스",
+     "date": "2026-10-26T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "이너비"
+     ]
+    },
+    {
+     "title": "CJ웰케어, 츄어블 이너뷰티 신제품 ‘이너비 브이캔디’ 출시",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KSUhhZkNjTk9oREpkbXQtZTlHbGFPY2pWdGo4c01DZEtfdzFUUk9DaUk4RVhHVXdkQmt1OVg0VmV1RUh4Zk5vcGFRVTJieE9kdmdfWFdTTnRHOEZWTW1UbE9WbEREOFFxOVZZMA?oc=5",
+     "source": "베이비타임즈",
+     "date": "2026-10-26T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "이너비"
+     ]
+    },
+    {
+     "title": "CJ웰케어, 츄어블 이너뷰티 ‘이너비 브이캔디’ 출시",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PMDNTMHZBVWFwN3A3M2V1VG50RGZ3QXhzaFZ3NEc3R2Q0QlBwdkpydWo4ZEV6WEEyd0dWOUlsWUx3RHg0Zl95WGtuS08zSXFZc3A0OHNTc1lnNjV1SVdramM3SWkyNFE?oc=5",
+     "source": "한국식품의약신문",
+     "date": "2026-10-26T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "이너비"
+     ]
+    },
+    {
+     "title": "CJ웰케어, 이너비 브이캔디 출시…츄어블로 섭취 편의 높여",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80ZlVZR1ZpcnZlMDhqdmtVM3loZ3M1LWxET3BIYTJHdFJsd2JUc1c3NDNjb3NFVkpIbmVfN0FhUjJkX05vNWtZamE2UWhMS1A5MURpNHVR?oc=5",
+     "source": "데일리팜",
+     "date": "2026-10-26T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "이너비"
+     ]
+    },
+    {
+     "title": "CJ웰케어·다이소몰·제니퍼룸 ‘이너비 브이캔디’ 출시·‘다이소데이 신상 겨울준비템’ 행사 진행·네이버 신상위크서 신제품 2종 공개",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xOHdoQlNvWl9qSTlLRHAxdGR3ZndsaDYybWhoaVdaOGZHVDVFcnZJdXl4MDNRRi1qbERudXdGNkNzQlY0UFg4Rk9VRTFTQ3VFaERKejg3VWJnNDhiWkZPMWE5X0ZXUDQ?oc=5",
+     "source": "여성소비자신문",
+     "date": "2026-10-26T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "이너비"
+     ]
+    },
+    {
+     "title": "[신상품] 팔도 ‘바지락 짬뽕’ CJ웰케어 ‘이너비 브이캔디’",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5PejBWZUl2TjkxMllrY2JwbXRkdktKci1NdFotaVdVMFY3RGppVnRRamhaN192d0ZBVEVySGlJRC16aWJlS3M4N2pmdG12MWNvT0QxOVpCWW9QLXFZMDJOTjlrczBKZC1yUm9ZNUNn?oc=5",
+     "source": "식품저널 foodnews",
+     "date": "2026-10-26T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "이너비"
+     ]
+    },
+    {
+     "title": "“무겁고 찌뿌둥 가볍게”...CJ웰케어, 신제품 ‘이너비 브이캔디’ 출시",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qbVFMcjJDSDl2M2RuUHdySFlzWTJaaHN2YkRXMjV6U1VRMEh0bEhNT20zY3VKaVVzbjMxcDF6aThuakkwU0FHQk1KcnlYZGVhVlU1dmxlREZJbFE?oc=5",
+     "source": "사이언스엠디뉴스",
+     "date": "2026-10-26T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "이너비"
+     ]
+    }
+   ]
+  },
+  "큐브미": {
+   "name": "큐브미",
+   "country": "kr",
+   "articles": []
+  },
+  "vitalproteins": {
+   "name": "Vital Proteins",
+   "country": "us",
+   "articles": [
+    {
+     "title": "Vital Proteins Creatine Chews pack 5g into two pieces",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0ejAwWXBTNjN3Q0w1QUMtT25sZThTYVpta2NyMnpoQ3p5ZHVDbEFLZkhzSWxqVWgyUWMyZkRXejQzd3FJaGp5UlY3WTR0SnNKYkl0MXphal9GQWNaU25udzZTV0VJNUoyN2RSVHZ4bw?oc=5",
+     "source": "Stack3d",
+     "date": "2026-11-16T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Vital Proteins"
+     ]
+    },
+    {
+     "title": "Vital Proteins redefines everyday wellness with new 3-in-1 Collagen, Creatine and Electrolyte Blend",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMDhZa2tvZURRVzd4RVZ4cERQMDJkNC1neGxQUmFKQnpmT01KRDZhT2hXcGh4dWJRcGZ3TXpuVENpTFNkVGluVEtoVFdscEpIVnZCOHMtWFRZQzBCYUxySmlWWWZTT0w5bG9KOTR3M0xkSEM1T0ZxdXlxQ3JheHFnX3N5Q0RWdw?oc=5",
+     "source": "Nestlé UK",
+     "date": "2026-11-10T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Vital Proteins"
+     ]
+    },
+    {
+     "title": "Is Vital Proteins Collagen Worth Adding to Your Coffee?",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcVd3X3FsNHJiQTQ3NjNpdGduUEdRc2c1MFc5ZjJvN1VCbFNjQmVXNUhDajdPN0s4a0RhUTJqNmZha2F6RU9MRmt0WkJsa2VkemxvTUZNUGxtdm96cjRUc0hNRDRSMHlVMzNDQmJna2UxV2x1VW5tLWF0SEIyUHNVLTZLQlRabnVGUzhRT2FjTi1fQnZObFVHQ3A1cnR3QWpaY0JFWG53OGl1R096cC0yam1UOXFaTVkyT1ZaYUo5X1JJeVE?oc=5",
+     "source": "Yahoo Health",
+     "date": "2026-11-05T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Vital Proteins"
+     ]
+    }
+   ]
+  },
+  "neocell": {
+   "name": "NeoCell",
+   "country": "us",
+   "articles": []
+  },
+  "humnutrition": {
+   "name": "HUM Nutrition",
+   "country": "us",
+   "articles": []
+  },
+  "olly": {
+   "name": "OLLY",
+   "country": "us",
+   "articles": [
+    {
+     "title": "How Unilever’s OLLY became the No.1 US gummy supplement brand",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZTVNSkJ1ZmdYcXFGak83REdNVjdwdmNBdWJlZEZaZlVFQVlNemF5OFJwVEpZRUZhbVJzb0ZUQnJJbHBWTEF6MFRZdlNXVVk5SWRaU0drRTJMZXRBUWRxYjhCcnJSVGROWThmX09DZ1pzRm1WZnhtU0w0M0I2Q3gxZzNOUDhDY0NyV1c0MWtxd1cya3ZoVEFFSGRjclNnUWdOcTk0ZlRRelRuX0U?oc=5",
+     "source": "Unilever Global",
+     "date": "2026-12-14T09:16:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [
+      "젤리"
+     ],
+     "ev": [],
+     "brands": [
+      "OLLY"
+     ]
+    },
+    {
+     "title": "Olly’s Mochi Bites launch: How the brand is disrupting the supplement category via pop-culture marketing",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2R4Ry0wakg5VUVJRExWVUZXeHpxMm91ZHdOYXBuRl9rZXpxekdGam9xbldtRjFYblEwU05Ud2Q4RzY4d1JXbUJIQ0R2MjlCM0NmQ1hvNEpyaExYbjNBNm1jNDlvTEJpVUNoVE56SDNrSVU2cTRCLTZkdi1zR1NZcm5KUnoxcjFpMHBPU3F4SWdFOXo3dU1iaHhHQ0dmOG42RWhDWG54M1dLdlNPV2czUTBlaFdWQUwzQVdJV2dYU1MxNHpC?oc=5",
+     "source": "PRWeek",
+     "date": "2026-12-10T17:30:58+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "OLLY"
+     ]
+    },
+    {
+     "title": "Olly Launches Mochi Bites Supplements in Beauty, Sleep, Multi, and Energy",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUk1QdzI2UlpGZ1NpRnN6UDVNeUpiZ3BTTHZXdDRJR1VuNk11d3FNVzM0dWk4Rm1jOWhrVXdNQ1ZTSG1ZNm40bldiODJJYTc0ZmpfUUhjN1BkUjN1MFE3amJxVWNWeVMwYUh1UWpRbThwcVFMMV9hc3JTM0Q4S0JoVFZ3ZlNSU3NobzlrdEtkdVlLd2Q2QjVwajR1ZW1FaXhZaEN2Smt3?oc=5",
+     "source": "Nutritional Outlook",
+     "date": "2026-10-08T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "OLLY"
+     ]
+    },
+    {
+     "title": "Olly debuts “first-of-its-kind” Mochi Bites supplements for beauty, sleep & energy",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZWV5T1d5S1dJX0xidXNWR2d1NHRQUVdmb2RBekI2Y3IwTUZ6YWljNC1qMFpXYWVnT3JFVl9pSWp2WU5ULWFKTTNveWRIc19GMkVTM0thM1NET3pUdWVYOGVLRWY3UklSOWhQWE15T3Z2bWE2T0hRYTVfdmdJYXFCTzQ5NXlQVENIcnNvQlF3Y2cwQ0ZLbS1zMENjZmZDZw?oc=5",
+     "source": "Nutrition Insight",
+     "date": "2026-10-05T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "OLLY"
+     ]
+    },
+    {
+     "title": "Olly introduces four functional Mochi Bites supplements",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kclUzY1UtRGkzbEpaYlM0Z2NhQ0ZOLWlNdVBvRjh6bWtzTUQwU2xYalJjZ0ZpVFVzQWJJcTNLN0tiT1pQcjVaWW1sb1FKTVRHQ1NENUNNaHJNTXRaeWc?oc=5",
+     "source": "Stack3d",
+     "date": "2026-10-05T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "OLLY"
+     ]
+    },
+    {
+     "title": "OLLY launches innovative mochi supplement format with four targeted formulas",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd0hJZGoxYkF5eXRkOHNlMHBfa3p2d0xwT2w5ZHlCSzhLVmZlZUNweXhySHp3Y2Y2cXRLMm5LdkRNQWk2MG83eWlBS2E1ME9sa1QwbmZQVGlFM2kyeWxjWWtXUVVla0U1MHYtdmlOcjJnS1VqZWRFeGlnTUo1WUdYRnZWZDdIcDhRVXI3SkxrVWxqVlNpZ3RnUmt4a19ZV25oOWc?oc=5",
+     "source": "Nutraceutical Business Review",
+     "date": "2026-10-02T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "OLLY"
+     ]
+    },
+    {
+     "title": "Olly debuts new supplement format Mochi Bites",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTZDhMeHF0R1lwUXlmaUNqaWdOX2xwQjltTzhROHRISEFTNktOT0NYZFEwU3owd0NKZm1mZFlTZmlKMVJiNkM0Rk1JQm9janNqZGdFN3JaSG9sYWJLRGNPMEl0d2FYX3VGczJDaTNiVTNlZlg3S1BMbllSVQ?oc=5",
+     "source": "Drug Store News",
+     "date": "2026-10-02T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "OLLY"
+     ]
+    },
+    {
+     "title": "Olly's new mochi supplements are launching exclusively at Target",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPa2VaX3pZWlJZWnotamtFdzl0RW41OHYxb0NyMHRPZ3dhOEJkcnlLX0JZMnJhQU5QQ0VQNVJZZXNyUlBGak45YWh1SWFNaTJSRjVIQ2t3dnFvTlBLYXUzSlFFajhsajBILXJ4N0xfdUducE96TkxfSG1GWktXRmtYc1R5MjVNQy00cWdMLUtYVkZ5RXU5cUVFNkxweF9iNV94UE9ZV3FneHlVb1VhSVdjQnRMTENZNkxUNEhjaQ?oc=5",
+     "source": "USA Today",
+     "date": "2026-10-01T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "OLLY"
+     ]
+    }
+   ]
+  },
+  "nowfoods": {
+   "name": "NOW Foods",
+   "country": "us",
+   "articles": [
+    {
+     "title": "Now Foods Berberine Review 2026 Does It Effectively Support Weight Loss Review",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORjhHa28ydElZTUVGR3FmeEQxelMySVd3WExYYmx0eGl1eTZsdjduUExpR1JacEdyZUphQm9DTkk4VktybHREUTB4Q2QwX3V6elhsTGdOaDVLMElDLW9MOWNiSnBacVplYXJET2czU3FaQnpqMHMtX3hIb0NkQXRYZ3drUE1MWFZ5bEtYajh6X2VJVWtRMWI1d2NDeTBrRHAxMWFidkhab0pIZw?oc=5",
+     "source": "Derby - Diocese",
+     "date": "2026-11-23T05:10:35+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "NOW Foods"
+     ]
+    }
+   ]
+  },
+  "byhealth": {
+   "name": "BY-HEALTH",
+   "country": "cn",
+   "articles": [
+    {
+     "title": "增速回升之后，汤臣倍健能否继续“稳”住？",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1sQXdHYWw5NXBPaHhhNGtsUUJpbGpsZzdya0lZV28tY1ZwMVJoSWt5NFp3V3ZkS1lNWFpWdkxDdnA5VHpTWVlwOEVDLWpucWEyQU1TWC1RcXk?oc=5",
+     "source": "文轩新闻",
+     "date": "2026-12-10T08:56:51+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "BY-HEALTH"
+     ]
+    },
+    {
+     "title": "汤臣倍健：国际业务前三季度增速超过80%",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TY0Y5WkU1RF85SEM5YUgzeWpFUWZfOXJPdGthWVh1VktTaGdfWXVGY3JyUmVZc2x2eTBudnhEY1gzVnZNdndybXdYRlN4d0I2RzZRakI5NVZkYzU5UnZLRFl4MXFpQQ?oc=5",
+     "source": "东方财富网",
+     "date": "2026-10-25T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "BY-HEALTH"
+     ]
+    },
+    {
+     "title": "汤臣倍健前三季度营收52.98亿元，连续5个季度营收增长",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Rbk5yeGlHQWgxM24wV24zSWVfd29xME12MlhhVXBUTG4xclNad19uWklDRDRreTNvcE5wdklWbWxja3BEb2ZWaTNJQ25pb1cxTGxJVFBrS1hSV3JIVFl1UEdBUnFOUVRvTmEtbWw5NVJ0dG9mdXYtNDBpc0c?oc=5",
+     "source": "新华网",
+     "date": "2026-10-23T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "BY-HEALTH"
+     ]
+    }
+   ]
+  },
+  "wonderlab": {
+   "name": "WonderLab",
+   "country": "cn",
+   "articles": []
+  },
+  "yanpalace": {
+   "name": "Yan Palace",
+   "country": "cn",
+   "articles": [
+    {
+     "title": "燕之屋2024盈利预警背后:大笔营销带不动收入增长 市值蒸",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tei1GSTlJLXdoVmhjVDRWVjhjSHJGZDdTR1YzaXZBbjJPNGY2UXhibzZxdi0tUzAySGtKV0Nsc1VnT2tYYkI0UW9McFE0UQ?oc=5",
+     "source": "肿瘤瞭望",
+     "date": "2026-11-14T06:55:05+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Yan Palace"
+     ]
+    },
+    {
+     "title": "燕之屋亮相2026狮子湖微生态产业大会，以创新科研助力微生态产业发展",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aVzF2QmxYWkhWSDJjY0YyUVhSUngwTE9JaHk2OU5pb2xsUU9pR3N5UXlQOFJpU3NEcWtnUGlwajU5eWI1akM0dG5sdUtzOU1nQzA1dm8yOVVOM0dlN1NjZURPclFPbkU?oc=5",
+     "source": "泰山财经",
+     "date": "2026-10-29T08:09:47+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Yan Palace"
+     ]
+    }
+   ]
+  },
+  "swisse": {
+   "name": "Swisse",
+   "country": "cn",
+   "articles": [
+    {
+     "title": "从买全球到买品质，跨境营养品Swisse如何定义全球品牌的价值坐标",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ2Faeld4d3V2NmZjb3d4TWI4cHdxVXpqNnhEMEJSRFhSbUF5QnBaRzdxWmstSWZ5Wkhpb2dfS1A3MXRsd0hwSzIwaHZIdDZjWHVtQ1FUVWxBT2dnWnItN25xYWNqb09qTjdkWl9Mam0wNXlHZG1vOFNJZWx3SUFiNTNZd24?oc=5",
+     "source": "微博",
+     "date": "2026-12-11T10:30:32+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Swisse"
+     ]
+    },
+    {
+     "title": "Swisse PLUS独家冠名“翰林盃大师赛”圆满举行！持续探索精英圈层高能生活新方式",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00OTVmelhWRHhHdm5xTXlBQzhCc2dFYnd0LW5PRGxEVGdMbm56TmdiTzh0N3FBV3A4am5qbVpyQWlDc2o3Y2lKTU5ldVpES25UZlJoUnFR?oc=5",
+     "source": "TOM",
+     "date": "2026-11-23T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Swisse"
+     ]
+    },
+    {
+     "title": "召回风波之后 Swisse如何讲好“品牌故事”",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BRTlOQk52RWhibmpIazlCYnJzY2hzZUhCMGsyakJlRlVQRUluRFBkelhEd3haeHc4bXhDWW9XMGpaNmhMLUJ4dEJ5bE53akZNZ19reUpQb3F1VkJsSWE4WkpKVUM?oc=5",
+     "source": "中国经营网",
+     "date": "2026-11-14T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Swisse"
+     ]
+    },
+    {
+     "title": "直播间卖爆、药店却难觅身影，Swisse为什么在线下卖不动？",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE40cXRfRmI3VFo2SUJUOThvcmtmdlBNNDNvWW1tRFlWclcxemhzZExfVzNJRmNoTi1ROXo2WFhRb0trVUM0SnFGQ1RrQVE2TEpVcDc1czRMemg?oc=5",
+     "source": "Jiemian.com",
+     "date": "2026-11-12T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Swisse"
+     ]
+    },
+    {
+     "title": "Swisse斯维诗亮相第九届进博会，以“真海外+高品质”引领行业高质量发展_公司新闻_财经",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnelRnM1hPMFptNFdBaExzOXNPZkdCVE5uSHQxVHBjaDh4RjlSMXVzc214YWVlNklLXzc1TkRnRnJmaGNxZm5ZeUFSblNKemRiV3phdDZ3cV96S2hCZmlyRA?oc=5",
+     "source": "证券之星",
+     "date": "2026-11-09T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
+     "brands": [
+      "Swisse"
+     ]
+    },
+    {
+     "title": "Swisse斯维诗「熟氨糖」以底层成分创新，开启关节营养新范式",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YWnItUDllWDE0ZjV4LWdjYTFaRklRclZZbDhzRkNpQm5IbkV2QU5jdlNwaWprbmwtU3dwbS1LREk2RHFHejA2Q1Y5dFA?oc=5",
+     "source": "凤凰网",
+     "date": "2026-10-23T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Swisse"
+     ]
+    },
+    {
+     "title": "Swisse抗糖丸被检出铅超标并启动召回，健合集团跨境渠道品控与售后风险再受关注",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vNzlNLWFQUW11NWJ3RmhuMTMxLVlnSUJuQkpLWS1GVE8xR3VCbFBNcTFFUzM5Q0ppb0NFbWpHMGR6c1NoT09aMXJwSXVUYlE2UkRFTA?oc=5",
+     "source": "虎嗅网",
+     "date": "2026-10-21T12:15:39+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Swisse"
+     ]
+    },
+    {
+     "title": "Swisse抗糖丸召回背后：健合中国ANC业务八成收入靠跨境，召回却难触达",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfRGh3OVRneEtmSURvdGlQNzZNSEZWSlBVTDN1aXFJUmlLN3NFLXU0S0JXQ0lZZjJtWlBFTDAtdnI0b2JQZDBwTFpXNlptZDFRWVUtbjM5RFlZajN5M2xpTQ?oc=5",
+     "source": "ThePaper.cn",
+     "date": "2026-10-20T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Swisse"
+     ]
+    },
+    {
+     "title": "知名营养品牌Swisse“抗糖丸”检出铅超标，企业回应：涉及批次未进入中国",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xamZfZEtMdDFwRkx3M3FCT1BoeUVUUjRiVThZX1g2UFhzc3dwSUFtVk5Ra0xxUXhiVENaR3BpZU5QUDEwMjNSWS02WWd6QW00T2Y0VW5wQ2dVYXRTVDZkTGViVzZUSGJMSWFZ?oc=5",
+     "source": "观察者网",
+     "date": "2026-10-18T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Swisse"
+     ]
+    }
+   ]
+  },
+  "shiseido": {
+   "name": "SHISEIDO",
+   "country": "jp",
+   "articles": [
+    {
+     "title": "@cosme“2026上半期ベストコスメ”は資生堂の高機能化粧水！下半期の美容トレンド予測＆最新の韓国トレンドも発表",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqQ2lmYjJYWWxIcWVlS09pbkJWTmFIZUNxUXE4NlQ3UHRERGNKWUFNdVVZOHJNczVmMVBzMmF0cWtjN0hsbmNGaC1zZWw5R3I2UElxR2NR0gFbQVVfeXFMUENTaXRZNnZMVVhsT0xWNTFNRmJmaFFiM3hTR194UUN5aFY5YjFhRjM4ZjJKYlJWZjVmcEdTcXVZVjhJRUh0RXNYM0pQVmlvWk0tQ1RzdTF6TjBVTQ?oc=5",
+     "source": "ウォーカープラス",
+     "date": "2026-12-09T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "SHISEIDO"
+     ]
+    },
+    {
+     "title": "資生堂、ザ・ギンザ誕生25周年記念の最高峰美容液を発売～朝夜各1本、6週間の集中ケアを提案",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBybFgyZzd6dkpVaEdDeGVMLWdxcXVWbTM3SnYxOTRSbnZpa2FpY1l6MU93NE5XWkFRaWVCN2x0a05yWnBqQUtfanY4Yk91eTc5d0dnVTMxNEgyZw?oc=5",
+     "source": "週刊粧業オンライン",
+     "date": "2026-12-07T01:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "SHISEIDO"
+     ]
+    },
+    {
+     "title": "美容液レベルの素肌ケアと、きめ細やかな透明感ある仕上がりを両立。SHISEIDOよりトーンアップ美容液下地が登場。～2027年3月1日（月）発売～",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iLVhnQVI1Zks0RHdHdThoUmlpRmgzRGZ6Z3M3SEJvLUxYamZ2SFk3VHBuWWRmZGZvYlpQdnJHY0o2aS05emRwTWk1WVNjZkZCZDhWOGJJOElnbl9UT3ZZRGFERUhhbmFfcGc?oc=5",
+     "source": "PR TIMES",
+     "date": "2026-11-25T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "SHISEIDO"
+     ]
+    },
+    {
+     "title": "ザ・ギンザ誕生25周年を記念して新たに登場。「ザ・ギンザ エッセンスエンパワリング」美の再構築へ。すべてを託す、ただひとつ。6週間の集中美容液。2027年2月1日 新発売* | 株式会社資生堂のプレスリリース",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01SmZFeEJfOENlV0RQcWFkZkpnU05yUGlaU0JpVHFGaVJ1ZXV2WGoyZHFLc3NQWGlEM0xEMDMwSlBCa3J5YXJQZzBEbVpNSnhaT0ZkUGxRQTY2RGRJM1JJOVNLUE9vcWJhVWc?oc=5",
+     "source": "PR TIMES",
+     "date": "2026-11-13T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "SHISEIDO"
+     ]
+    },
+    {
+     "title": "資生堂、洗うタイプの美容液「洗顔セラム」を再販～投票企画で目標達成、fibona発の商品を数量限定で展開",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94SXFoQ1VPaU1tejVDTHhTalFEZi0zdkNNdE9JNE03bnVRV2pfSkJaRWU1V0swVEdORGNPWm5INHR6cldJdTNGd3EyWkdUQzlMQUtwa2VUTlVpUQ?oc=5",
+     "source": "週刊粧業オンライン",
+     "date": "2026-11-10T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "SHISEIDO"
+     ]
+    },
+    {
+     "title": "SHISEIDO アルティミューンのマルチトリートメントオイル復刻発売。美容液成分を行き渡らせ、ハリのあるつや肌へ導くマルチトリートメントオイル。～2026年11月1日（日）数量限定発売～",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWk51eXBvVmxFN0pqRi1oNVJRMHVobEF1dXRSNjVYTEVGMDY2VFhzdGF5N1VDVjQtVmhYeVhQeG1OQm1xRnhpa21ZZ0kwdDNGQjFpanQ3MVZTYV9TMmc0MXVKaGc0UnV5aGc?oc=5",
+     "source": "PR TIMES",
+     "date": "2026-10-01T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "SHISEIDO"
+     ]
+    }
+   ]
+  },
+  "fancl": {
+   "name": "FANCL",
+   "country": "jp",
+   "articles": [
+    {
+     "title": "画像2 / 10＞利きサプリに洗顔泡ピンポン!? \"まじめにバカなことをする\"ファンケルのオウンドメディアが話題",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42V29sVEREamI4cWZ1ZU5oYU1tV2I1NGZlZFBpenFTb3BpZU9tY3BaemNFV1d4VHhWMk4tN1dfYTV1S3dkX0U5ZzV6Ty1xYVJHdnJpallZRUVBMWxuYTkwUWVHZjJyZUVGOXRRbmZTUFEwejBValNLZ2taYkVlYUU?oc=5",
+     "source": "ウォーカープラス",
+     "date": "2026-12-12T10:17:59+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "FANCL"
+     ]
+    },
+    {
+     "title": "「メラノサイト」の働きに着目 ファンケルが薬用美白美容液を刷新",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8xQkFsVm1idUVoZUJxX2gzMWRZd05qUFIwRkh3Z0c2OUZ5TmQ0QXRZNVBOeXpmUTZRTno4LVJ3VDZrNGRlbWV2S1NJakFudHI1MF9xYUNYeXNPWG9KTXlVbm5tVkJCZEtNSXhjT3lySHZaam14ajZJ?oc=5",
+     "source": "Fashionsnap.com",
+     "date": "2026-11-12T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "FANCL"
+     ]
+    },
+    {
+     "title": "【ファンケル】シミに先回りケア！ 新美白美容液「ブライトニングクリアトーン エッセンス」で透明感あふれる肌に",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5EM19wQ2c4VzAzRGU0NFhMWi1VcndGd0h1ZDlTX2lCaHlnajFNeEZGZFZfQmpGeGxfdGVXMUVXUF9hQUdmbktPa1MzbGJRX01hOTU5UGpaVHlLdmVhMHExTjhyUVJxdw?oc=5",
+     "source": "MAQUIA",
+     "date": "2026-11-08T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "FANCL"
+     ]
+    },
+    {
+     "title": "ファンケル、粉末タイプのサプリ「ゆずしょうが湯」を数量限定発売へ",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1nWnZLRnpfaVdmN3ZmeHVmQ1pSaVVMVWhLdjd4ZUhuRTVqX05tZGlNQjBpLV9KSlZTS3ZNQkhHc3JBNUNkMGdPVmF0Rl93UlBwZXRMUXQ0VC1lOEtucXM0dmZCTlBMLW5o?oc=5",
+     "source": "カナロコ",
+     "date": "2026-10-28T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [
+      "분말·스틱"
+     ],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "FANCL"
+     ]
+    },
+    {
+     "title": "【最速レポ】3,000円台で効果実感できる！？ ファンケル美白美容液「ブライトニングクリアトーン エッセンス」誕生",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE83OHRRemF0YlRrb0FTTHRrRG9ETlpLejA0aVBvZ25zYUNfcW8yN0FkSDQ5OXR6aDU4VnVLbG5TVEJOdzc2X1ZFWndn?oc=5",
+     "source": "CanCam.jp",
+     "date": "2026-10-09T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "FANCL"
+     ]
+    },
+    {
+     "title": "ファンケル、美白美容液を新発売 先回りケアでシミ防ぐ",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zN29MMlk2VG5IOGY3ajdObXFtN29qc0dFR3hBZ0JYTDc0WVB1ZGcyT3hDWjNCZW1SM0lON2E5ZlY1U1ozVURRYlBZaTFUUTdKSGo2NHhNSUNCSWNXbERmaFZFczB3OTlwaEZTVw?oc=5",
+     "source": "日本経済新聞",
+     "date": "2026-10-07T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "FANCL"
+     ]
+    }
+   ]
+  },
+  "dhc": {
+   "name": "DHC",
+   "country": "jp",
+   "articles": [
+    {
+     "title": "＜画像1 / 4＞あの“DHCのサプリ”が買える自動販売機が登場！",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90UmhGdmY4aWx0UmJhSGhKLTViR21DVDJreldZUXVWWENlb0lYNkl0Unh4Ml94RVlYX3E0UEtYUnNYRmx3ZW5yblYtSFBHUkRQRk9WNEZaYzJ6N2NiQ19Ud2g3OEI2dw?oc=5",
+     "source": "ウォーカープラス",
+     "date": "2026-12-13T17:24:07+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "DHC"
+     ]
+    },
+    {
+     "title": "あの“DHCのサプリ”が買える自動販売機が登場！",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vc3N0UndIY3pNbTQ3V0dFN3pZbDFvX2RDTWhrS0dGU2Q1TU4zZGVCalVKd210NkUxc3cyVjZVbGNabFNGZDNFOFlnNHRuSmRPTFHSAVdBVV95cUxPN0hWTGVCNl9seDBzSW02ckZPNFlMQUdQUWo1SlhQRlRjQVhYSkU1SXpSQklsdFZ1LTFtLXRUMGFNRXdhNElwSGtJYkp6Z3dobHd6eHF4SVU?oc=5",
+     "source": "ウォーカープラス",
+     "date": "2026-12-12T11:09:27+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "DHC"
+     ]
+    },
+    {
+     "title": "DHCが「内外美容」提案を強化 コラーゲンを「吸収する」サプリと「浸透させる」スキンケア（WWDJAPAN.com）",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZbTFzUWtRQ2NqcHFvMjZXXzRzZlptckZXNU01SlV0ZVFMdWJqSjFZM1JhNUs5UmdGWWRYckU1d2x2Mm5Xd0g2TGRpSE8zUENQcXpQaDBZbjROVXJBaDFyaTdieENUSU5veHpXU0Zvd0VwazBuTGd0Q2trUjdWZ00?oc=5",
+     "source": "Yahoo!ニュース",
+     "date": "2026-12-04T06:50:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "DHC"
+     ]
+    },
+    {
+     "title": "DHC、リポソームサプリメント「リポインコラーゲン」とハリに特化したスキンケア「DHCスパコラ スプリーム シリーズ」を発売",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94UHVJdUR6VjBfQk84d3JqWnRzZEtTWnhFbVhJcUxQTTB4OWttSnRzTm1Rb2EwMFlfTzBaQ3NUN1hERE1kWTJVQlVjbmJwZkdlWHVsaXZmemlMblk?oc=5",
+     "source": "マイライフニュース",
+     "date": "2026-11-13T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "DHC"
+     ]
+    },
+    {
+     "title": "DHC、「リポイン」シリーズで第2弾 リポソーム技術のコラーゲンサプリを年明け発売",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KRDVHcVBzbkRUWnRPRk1SZlRCdm5KLTl4dTMzOUNLRWZUMThoSlZFbTM1RTU0dV9SanZQYmw0TEg2WjZyVE5NSGRod3pmLV84OHpVbFBR?oc=5",
+     "source": "ウェルネスデイリーニュース",
+     "date": "2026-11-11T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "DHC"
+     ]
+    },
+    {
+     "title": "DHCから、リポソームサプリメント「リポインコラーゲン」が新登場！",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aZVcxb0lKeTFUUXRzWERDb2t6dUV0RXB5WVZlT1NETk5nOVRxRHpzV081WS1lb3dvVV9HZ2VBd0VBXzV5Y0F4RnhTLXZubmZDdkk3WDlXUXJNaWFyZU50UGkzMzFIcmVLNXc?oc=5",
+     "source": "PR TIMES",
+     "date": "2026-11-10T08:00:00+00:00",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "DHC"
+     ]
+    },
+    {
+     "title": "グミサプリ、DHCが本格展開へ 今月20日からイオン・ツルハ・ウエルシアなどで順次発売",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nQUlGUm1OMzBzUkF1WTNWQ0Q2eE1hQWFaVzVyZ1FrQUI1eElVZW5lci14N0ZsQjFTMTd3RURuWEttdnFPNlp2enRmWTlYUlFBNXdhVUdn?oc=5",
+     "source": "ウェルネスデイリーニュース",
+     "date": "2026-10-20T07:00:00+00:00",
+     "ing": [],
+     "form": [
+      "젤리"
+     ],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "DHC"
+     ]
+    },
+    {
+     "title": "DHC、グミタイプのサプリメント 手軽にヘルスケア習慣づくり",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IYUo3enc4ZjV6R0d2R05OczZaM1ZwaXVQVjlDcEtJVXNiaHNJUjF5X0lJcTczRWlkNWVjTlVwOXhnMlFmc09zUWs5cXo0bmRINmpTWFFiaGQ2WXVBRkc0QlhPUXJMOEt4UzhoOQ?oc=5",
+     "source": "日本経済新聞",
+     "date": "2026-10-19T07:00:00+00:00",
+     "ing": [],
+     "form": [
+      "젤리"
+     ],
+     "ev": [],
+     "brands": [
+      "DHC"
+     ]
+    },
+    {
+     "title": "DHCから栄養バランスに着目した本格“グミサプリ”が新登場！",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xaWhQX0ZNVWxPTFZEMmFHNjlOeEdPTXhEQlctQm1qWE5ldmNISmk3RTAxaXVVcS1jenpNMzh4cXpWZVVEaVFHZ3p4SE55eWNaT1lCSlZva3NJV1dCeFRvTjIxTFNTNTRkZmc?oc=5",
+     "source": "PR TIMES",
+     "date": "2026-10-19T07:00:00+00:00",
+     "ing": [],
+     "form": [
+      "젤리"
+     ],
+     "ev": [],
+     "brands": [
+      "DHC"
+     ]
+    },
+    {
+     "title": "DHCからサプリメントゼリー「白玉はとむぎゼリー」が新登場！ | 株式会社ディーエイチシーのプレスリリース",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4wSWFMZ2hVTjREdS1aOS10R295RWFDTWZqNFp2eDJhb1Nzem50RmxJdmNNM1NrNktia0R6U2ZxWXVxSDZCOHROdjFhTDROQ2pUdmQ1R1ZYM2FHVG5KQ0JmY1BGdThCSWU4UUE?oc=5",
+     "source": "PR TIMES",
+     "date": "2026-10-16T07:00:00+00:00",
+     "ing": [],
+     "form": [
+      "젤리"
+     ],
+     "ev": [],
+     "brands": [
+      "DHC"
+     ]
+    },
+    {
+     "title": "「DHCまつげ美容液」が新パッケージ！全額返金キャンペーン実施",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FLUlSNmRkekdyREdDb2l5NDhnM1F4Sl93WGt5bWl3V0NYWW52ak9JaDh6Wkhqc1ktSktFRkw0V1FmYWNtXzRKTUNhVFRWQllvbk5WQ1JMc2s?oc=5",
+     "source": "CLASSY.[クラッシィ]",
+     "date": "2026-10-14T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "DHC"
+     ]
+    },
+    {
+     "title": "「DHCまつげ美容液」が新パッケージ！全額返金キャンペーン実施 | 株式会社ディーエイチシーのプレスリリース",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42R3g1MGxET0dOS1c3S3p1WDZ5UmVvUVAtZFlhbDQyMmhXRU8xNFJ5eG1IajdzelZnUUd3a1NDR3lMUC12dGhaY2p1R05qX2pKZktfajNWVWVZeUcxbkNJSmJ3SWhtMlM1TlE?oc=5",
+     "source": "PR TIMES",
+     "date": "2026-10-14T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "DHC"
+     ]
+    }
+   ]
+  },
+  "asahi": {
+   "name": "Asahi",
+   "country": "jp",
+   "articles": []
+  },
+  "meiji": {
+   "name": "Meiji",
+   "country": "jp",
+   "articles": [
+    {
+     "title": "明治が北海道十勝ブランドのヨーグルト刷新 新乳酸菌採用でミルク感向上、 キャラメル風味も登場",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nVTJlNGhRNjNrT1lFSDByT0V5NndtVGhlbThrZWN5WU5JUmZtd29EU1Z2QnFJaFZfcXJuYlBmWWRYczRJTkhMemREaGFEWGNZ?oc=5",
+     "source": "風傳媒",
+     "date": "2026-09-30T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "프로바이오틱스"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Meiji"
+     ]
+    },
+    {
+     "title": "十勝産生乳由来の新たな乳酸菌を使用しミルク感アップ！ キャラメルフレーバーも新発売しヨーグルトのデザート需要を喚起 「明治北海道十勝ミルクきわだつヨーグルト」 9月29日より順次 リニューアル／全国 「同ミルクきわだつのむヨーグルト」 「同ミルクきわだつヨーグルト キャラ",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oRm92WEw1ZHFBWHNIbmRmcVVNVVE1UHNiSUhLQ2xIVm1zUm5UaXFndUctdGljWk8xMVB5VW5OMVcwYV9pWEVXV0lsMnpNUjF6ZjlNRFBaYzlkblRPRmZBTUg5MkhnTHo2dkdvWUpPVmRWLV9FRURr?oc=5",
+     "source": "株式会社 明治",
+     "date": "2026-09-29T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "프로바이오틱스"
+     ],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": [
+      "Meiji"
+     ]
+    },
+    {
+     "title": "十勝産生乳由来の新たな乳酸菌を使用！｢明治北海道十勝ミルクきわだつヨーグルト｣リニューアル",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mUlBZU0JmeXNxMEtKaU83bENNX3B6TVg3OEpzdlNUcVFaczBIdm1OS3RkSFh3MFUwWV9nLU9zcFZsWl9YOFpqa2g5cl9BaDg?oc=5",
+     "source": "AGARA 紀伊民報",
+     "date": "2026-09-29T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "프로바이오틱스"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Meiji"
+     ]
+    }
+   ]
+  },
+  "bhks": {
+   "name": "BHK's",
+   "country": "tw",
+   "articles": []
+  },
+  "grapeking": {
+   "name": "Grape King",
+   "country": "tw",
+   "articles": [
+    {
+     "title": "藥廠大稽查！23項腸胃藥不符規定知名藥廠葡萄王也上榜| 生活",
+     "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9vVElWWWd3ZzhUTFBnSE9FSERMWGJRTzBCdENweGIzTnEyRDJQdFB0RFRzMWJvYmZDYnBMSlo5bzVublAwTGc?oc=5",
+     "source": "三立新聞",
+     "date": "2026-12-13T14:57:42+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "上海佈局發酵 葡萄王11月營收顯著月增",
+     "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQOEdEbERRWVNDNDBwWkltNHZhZkVhYmFfMzZPUWM5WTBmdEM5QU03TFlhVFBjNEdnWUdXNG5JY0hCbzBuVm1hblB3dk5CU0R6T0E0RURyMlZqVGxLWVRma1ByZk8yN0lmaU8yUFgzcHJBaTV0c1REekVrOGVuQ2FQdW5VS0Z0TUc1X2RJZUlWWDN3Y0F4bWFSSnJWV1FBY1A0a3lYSk9TcmVWd09VS0hpdDVFUWNxVFhfWmlmdUhJcmppeWNKNThVazZPaWFwNklHMm5qSUZ5QTJsMDJXMGU4MmRpQXF1NjhEM2o3ekJqSnI0d0RGdHAzZjYwT01menJsT0UyYUR2enI5RFJLSTNqb0t5ckVrbFk?oc=5",
+     "source": "Yahoo新聞",
+     "date": "2026-12-13T11:10:05+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "【即時新聞】葡萄王直銷旺季發威，11月營收達10.28億元月增逾37%",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUDFyaFV6bnA4a0p5WEVjX0ZCWk1OM2Q2TEpPUEFIVXA2N1NwSHZmN0tXb1dzdzFZNnd2RjNmWWJzSUdaRkZJY2tFeUlMcnpZLVpaYWZQUXJXS0pnQjZwMXZSODVMQ0tPU291eVlIdHVhZ0Y4ckdQLWpqQkFDRXpMV21hbHFqSWFwWERDNDVXWTE?oc=5",
+     "source": "CMoney投資網誌",
+     "date": "2026-12-10T10:03:33+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "葡萄王營收／11月10.28億元 月增37%",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZZDdlODZ1S3NnRUotUTgwdU1MWURQWFVudm1SYmF3WlJXN2dwWjA4TjRJYm9JTGpCZlJBNXNYYy1vM3BSd0RITW9FWGpXN2o40gFWQVVfeXFMT2lnREhmZE5zdzNLYXhqbS15QXlkT3BWUlg2ZjlPRnBQaXFjM2tqckhWRmhDcWg1Z1FxdDRtV08yLTc5TnFLLVFoUDFYQmV5OGVtUnZaS0E?oc=5",
+     "source": "UDN",
+     "date": "2026-12-10T07:30:59+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "深化東南亞布局！葡萄王獲2845坪產業用地　規劃首座海外製造基地",
+     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42U3NtdzVEclE1NWQxcV9xWC1HcElsNDc2SGxvQ3FKUjhhOUt0c3p6RWdCTElhUTZkRURMS2lmVkJSS0tYdkFIOEtpaknSAVJBVV95cUxNN0dFVU8wSkJaUkc3SHA3UXlhamMxVk5jWjJwenZRMFFwY19LQjhTeGxTc2hoampzajUxQmotUFgzblBvTl95VVllSWV2T2xpQnZB?oc=5",
+     "source": "NOWnews今日新聞",
+     "date": "2026-12-02T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "葡萄王 看好2027表現",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tajY3bG1rUFhVdnlwNXg4VV84aWhhbTBVbWZ0ekZyWWVKYTAyc3RIUE81WC1xWHFsdlBDbVA4bHNvNjlVR1piUEhHdHpZMVhia0JCcW0ydjlmUkVWVTVr?oc=5",
+     "source": "工商時報",
+     "date": "2026-11-29T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "葡萄王首奪「TCSA 台灣十大永續典範企業」 永續報告書白金獎五連霸",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhQU9CandBcEN1VVF3MWw5Z0xBaUhLU1pTaGN6cU5wZ1F4RkdPRjlGdXBJOHZoRnZCX3cya3dKdXE1MlQtSjRfeFVlVUJIS1kwdHZBLUZZdmt2UdIBX0FVX3lxTFBqOURBSjQzOEV5T3duUy0wUXNqN0EyWG1HUVJrNEZYQnlzSzMzaGRrS3JMRUZnTTNYeEdpWmw4VHlrZnJTX2VfRXZuZGNqOXhVVGdpSjBqczM4c0ItUVpN?oc=5",
+     "source": "經濟日報",
+     "date": "2026-11-26T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "葡萄王集團不到一個月兩度受委外廠商資安事件波及，子公司葡眾接獲統一資訊通知，加密會員資料遭異常存取",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uSjlRTXUtdDZsSGNic2xnWWpNb2hoanE0c3lXSGdvb2NTNld1T0dsdjVNSFYzb1pycWxieGJOVHJqQ29rcmo2Vm9jOVVMdw?oc=5",
+     "source": "iThome",
+     "date": "2026-11-25T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "「喝了再上」的葡萄王，如今一半業務來自代工 曾盛麟如何改造57年老品牌？",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvaHhxTUxVbFBwSVVjZEpQbmVsdTN5Y0NlcmJuR2x3UW5YdzNqOFZ5MGkwTTd3ZDJfQUt0RlA0ZW93d2V5M1pVVi1iOUtnLUVEXzFkcDF3?oc=5",
+     "source": "Business Insider Taiwan",
+     "date": "2026-11-20T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "葡萄王10月受高基期干擾 上海強勁年增逾3成、海外布局續推進",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1ZVJVY2p6cEdYNTN4STRnazNIc1c1TlZJMTNQWFJNX2VObDBUZTgySEJEbllsXzNXdjBJRTNwT1VndUdVc2JTYUZ1b0pIcDVUM3Jsa1JSZlVXZw?oc=5",
+     "source": "中央社 CNA",
+     "date": "2026-11-11T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "【即時新聞】最新！葡萄王10月營收7.48億年減3成，上海事業逆勢暴增33%",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR2dDRU5tSFkzbS1VeUE0eWtnclFoWFNtcGh1eXliMEExRm9YOElaNXF0ZGVxUk00SzZWMkV1dHltSW5iVGZ5Zy1hMEZPalFBWmhEdmNTOFR4YlRhaUFWTW5rWFlOS0loTWhYZEg0ZVJyMkJ1d0g3UlU4NVFlbVpQVmJrNzlVTVVBenVYNVd5elo?oc=5",
+     "source": "CMoney投資網誌",
+     "date": "2026-11-09T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "葡萄王營收／10月受高基期干擾 上海強勁年增逾三成、海外布局續推進",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16ZkpJcW1XbTRsVllQSWlxZWxHV3pFZTBCQ3RMOVJPa1RPZ3lGM2dYZHpIOHBkYTFNa1ZkMlRUQlZnOTFpUEZlelJZUG1KZ0RGUWtiUFpEa0gzUdIBX0FVX3lxTE1UZ0RfN0Y1am5LOWRnektmOXkzZWVnYmp2QUx2ZTY1amVleFZKX0ZyQWh4MXNKdjNlaFNBZmw5S2lsSm5nclFkSk9sVlBSUTFPNENSbW9ZeFdRYkxpa2E0?oc=5",
+     "source": "經濟日報",
+     "date": "2026-11-09T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "葡萄王9月營收月增2.87% 代工、自有品牌與上海事業體同步恢復年增",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03QW5MZkR5RjJKckFrUEsydDdTUHdFMGxBT2NIUm9Ub0QwamRncXNsWTMwSUlPeWdkU0FnNUZCSm56Qmx1Z1A4Wk52amFkbkJNZU1tNGViaUNtQQ?oc=5",
+     "source": "中央社 CNA",
+     "date": "2026-10-29T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "葡萄王Q4營收衝刺年度高峰，明年期重回增長- 新聞",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVDdKblB1NnlISEtuLVJaTGVJMWtJbEtqbExNMG5QN3I1T2Ixc3VrTzZpeEE4SWRTd2xEN3g0QnRLMVIwM252NmR0N0NsMUxFMTF3VXVsYXBiS2NERmtGNVBwLTVjanJYUEZjUXV4WXU0OWI5RjRUSkRCR2xoalBkMmx0RlhNcWFCYWZjc2Y2Rk9XUQ?oc=5",
+     "source": "MoneyDJ",
+     "date": "2026-10-13T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "【葡萄王法說會重點內容備忘錄】未來展望趨勢 20260917",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1vVTM5TFNfLUNoaXJWMW42NW9IZU9QYkx6VWJSLUt0Q2VOSW1TcnVUV3ZZbTJrMTlUNkktRGRZODVlcFhMWmx4S1ZzZHFvZUN0NTY4Z2xKSnZjNFczd2kxLUtxNFZWMnM?oc=5",
+     "source": "富果直送",
+     "date": "2026-09-17T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
+     "title": "打造品牌「第二成長引擎」 葡萄王一站式代工亞洲生技展放異彩| 樂活情報",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vZ3BveWtFZWRYUGpJTXBHeEJnUnduSlpPVkcxUUdsMHdXOUpBcmxqSHE2MkxyNWJtRGNfand5Y2IxM0tNbVZqVTE1YVRiRVhBdnM1MG9XN05idkd0Nmc?oc=5",
+     "source": "中央社好生活",
+     "date": "2026-09-16T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    }
+   ]
+  },
+  "brands": {
+   "name": "BRAND'S",
+   "country": "tw",
+   "articles": []
+  },
+  "formosabiomedical": {
+   "name": "Formosa Biomedical",
+   "country": "tw",
+   "articles": [
+    {
+     "title": "德明科大國貿系攜手台塑生醫與進出口公會 打造綠色商品實戰舞台 | 產學研訓 | 商情",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvMHdyQ3J4SUl6VWowbjFUQ3UyNmRaSFprNGJDNmF6eU9Pd2E4cHctUU0yclR0ZlkzUDFZMmk5LV8xYV92REQxQTc3THUxamdUUUNGYnZJY1NuUQ?oc=5",
+     "source": "經濟日報",
+     "date": "2026-12-14T08:01:39+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
+     "brands": [
+      "Formosa Biomedical"
+     ]
+    },
+    {
+     "title": "台塑生醫水金電三箭齊發！廢觸媒煉金、2.1GWh電芯廠拚新能源",
+     "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQQ2Z2Wmdzb2IzVjVHeE1kUll5WWtHRlZOSHNYYkNkamVtVHdpYmI4VkJJZnVPblNOV3NNY1V0Y0YyV0o4U0RMQzA0MDJDeWdDUXJjR0s4LUNrQ2JWdlg4ekJNOXZhTDkwdmRJTFo2bkZIeTJCbFJhOWEzNF9QazdZUXhlaExoZFRwdi13MC1ZVVBSMDVGOC1yRGs0UFdDVlJlbUhOSUxtd0htbDZXTHJ3YlVoVDJaTE5xWkt3Nk8zZ0MtUTQ4TG9BLWVQcFU1STRXV0lneVNxQm5pQk9UMDhfTzc5SW1kWDcxUWdOM0NiaFpKdVNlbUllVWtfcTRkOXpuMFJsTWFvQmpxc09oME9KSFRCb1d4U0JaUlFTODFPeTRYQml0MklQZEFEeF9oSHlKVVFzOHgtTmdBcHpYeGNZZDZDR2tMMXlZV0I1Y1ZUQkZIektoVFZYNm1oLW9ndENzT0RGN3NNMVRBNVpNbGhwbEhn?oc=5",
+     "source": "Yahoo新聞",
+     "date": "2026-12-10T08:08:11+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Formosa Biomedical"
+     ]
+    },
+    {
+     "title": "台塑生醫奪2026國家永續獎以預防醫學打造永續事業- 產業",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KaFpOTnJxckc4d3dqVm1uQ1E3NWpCaVV4VVJJTzNRNHRBNlVMWFRVN0M1WGRMMlBwUngtUlF1ekx5TzZWZzFIczByNm9Qa0ZQd2MyeXZfVUc5QzQ5dHBj?oc=5",
+     "source": "工商時報",
+     "date": "2026-12-10T04:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Formosa Biomedical"
+     ]
+    },
+    {
+     "title": "1301 台塑- 台塑生醫奪2026國家永續獎董事長王瑞瑜以預防醫學打造永續事業- 股市爆料同學會",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3OHc0MFBvb2JhMlhfYi04ODI5RGEzZEJIazJ6d3lFZlhaTE83RGp1ZTZ6OUtXM0xhNWp6eGdXYlRGTDhOeFhoUTFQS2pKSXA3QU82eUUtMnA?oc=5",
+     "source": "CMoney",
+     "date": "2026-12-09T05:11:39+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Formosa Biomedical"
+     ]
+    },
+    {
+     "title": "台塑生醫Dr’s Formula進駐「KidZania Taipei奇薩尼亞台北」讓頭皮健康教育走進親子生活- 健康新聞",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxON0VCcno1VjM1bkZiS3ZIU0dFd25kUFBEU3FOZWZZeHJnaXo1X1Z4aXE4dTYzdTZoemxkOXl3ZmxhMDV4NjlXZlIyb01HWGxkdkZORWl1elN5MDE0b3ZjenQxbThhdXV6NmozT3h3aWNTWWJRc1BBaC1ZWVlyM2JLMnNJb0FmamlRcWRhN2owR04?oc=5",
+     "source": "PChome Online新聞",
+     "date": "2026-11-24T07:44:34+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Formosa Biomedical"
+     ]
+    },
+    {
+     "title": "廢棄玩具變身公益資源！台塑生醫攜手台灣玩圖 打造循環經濟新模式",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBkQ1NoUEpkbklHa2traER2LUptUTZxRFRaVGVLdW1XODZUMTZGbC1Yd3drQXJYUXlQME5QOW91ZmVuZ1ZTNDVwY3NaN3hTTWVPN1RNZjVEMzdsZG4zWkxjdXpuRV81ZjZvNXRFQTQ4YjdrempuZk5tMFVBOA?oc=5",
+     "source": "財訊",
+     "date": "2026-11-23T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Formosa Biomedical"
+     ]
+    },
+    {
+     "title": "奇薩尼亞台北11/24試營運！台積電、中華電、台塑生醫進駐，從晶圓廠、海纜任務到頭皮檢測，近50種職業體驗",
+     "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQZFI0SnBNVXdTVnZiamo1LWF5N0ZWSkwwdVQ3aGo2SXJ6Wlp5UUJlWGlDY0NBSkZneXNWb0NhNThwMjY4b1B0WjVLUHlYUDg4Zm4tY2xmTWZlTnFqbjZSTl9DaDZ1ZnJtdHg5bUc3UGI5YnoySkdRbUgzMzQ2ZEtkbFgxQWFCc0t3RFVoN2pERExlQWhkcDdaYk5IME9qMHRLbjNnb1ZDTkpiVHdJY2VnUU0wWDI0Nkk0elBNaE1yU28zX2ZzSnpjbDB6T1VHaEV5akFublRWcFU4eG9KNHdXa0hTc2tVLVB0UnVXVFN5TkZ4QUhqODRKRXkyaEZlSGJYbG5oejNkM1Z4MVVqclpfeHBHTEpwMUtxMEtnUlloekNnVndqRjVPNkd3UElnY2lXRmg1ZlV3ZVdEQk1nMzBDUFc0N1Bhb3Z4T1dFZGkzVWdXMVN1Nk5XUC13?oc=5",
+     "source": "Yahoo新聞",
+     "date": "2026-11-23T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Formosa Biomedical"
+     ]
+    },
+    {
+     "title": "台塑生醫刷CUBE卡 滿額贈送洗髮精",
+     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE01Y3Jsdk9YdXltQVRsQnR5cGdDRzhSMENsZFRGbnptVTNVMXVYOG0wdV8yTEVxMTNCS3U1NjlBWWhhVXFkZTllcDZQSWdEYmNydUdVRDN3VTVDX3cwQUE?oc=5",
+     "source": "卡優新聞網",
+     "date": "2026-11-10T08:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Formosa Biomedical"
+     ]
+    },
+    {
+     "title": "台塑生醫攜手宜蘭縣府與社區打造龍潭湖永續市集- 生活",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uTmV4cnZwZGZTcy04RF9zSzhoZXpuVUd6QmVLNmN0QmxzVW40UUNIMmFCUXhPdmxiRHBMR19ZUHVvWTJoS1NWQ1RuNXQzekxXWWFEZnRPSWtES0pfVkJn?oc=5",
+     "source": "工商時報",
+     "date": "2026-10-19T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Formosa Biomedical"
+     ]
+    },
+    {
+     "title": "台化：台塑生醫科技擬參與投資成立台塑中華先進化學，計6億元",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR0lNeXpwN1RWUzByVE5nVEk0R0Npa2x2RDBzLUtwc0UwWENzcE1Cc3FqYlF0MmpIem0zNUJnSnNxYW5CNjdJLW02SEpIOGx4LWRKdFRzMjZwaHdEcXRWVUR0NVNfZWhvUWhkSGtReXFNY3hLZmNWZ3dOeUFJZlFqcWxxLTJPRDBFUVNOcU5KTzVDUQ?oc=5",
+     "source": "台視全球資訊網",
+     "date": "2026-09-29T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "투자·증설"
+     ],
+     "brands": [
+      "Formosa Biomedical"
+     ]
+    },
+    {
+     "title": "吳依霖化身一日店長出席微風「台塑生醫生活館」",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KVXpoS2toU2g2NktuRW9tLXFhV04tMXF3MnRjeFh6MkJnenkydzBOQldaM2k0ckhpWFh5UVozUWxjMHJRbUY4VTZnN21xSFQ2MVNISW9BZGVELWtlTWFKbHFmU3R0U2FBZVF2SFd0TQ?oc=5",
+     "source": "勁報",
+     "date": "2026-09-19T07:00:00+00:00",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Formosa Biomedical"
+     ]
     }
    ]
   }
