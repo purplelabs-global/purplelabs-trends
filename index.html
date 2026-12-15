@@ -42,6 +42,30 @@ h1{font-size:30px;margin:0 0 4px;letter-spacing:-.03em}
 .t{font-size:17px;font-weight:700;line-height:1.45;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .o{font-size:13px;color:var(--sub);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .go{margin-top:auto;padding-top:6px;font-size:13px;color:var(--acc);font-weight:600}
+.cw{position:relative;display:flex}
+.cw .card{flex:1;min-width:0}
+.cw .card.read{opacity:.68}
+.star{position:absolute;top:10px;right:10px;z-index:2;width:36px;height:36px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#c98a00;font-size:19px;line-height:1;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.new{display:inline-block;background:#e5484d;color:#fff;font-size:10.5px;font-weight:700;padding:0 6px;border-radius:6px;margin-left:6px;vertical-align:1px}
+.full{grid-column:1/-1}
+.full h2{font-size:18px;margin:22px 0 6px}
+.kw{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.kw button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 13px;border-radius:999px;cursor:pointer}
+.kw button small{color:var(--sub);margin-left:5px}
+.kw button.up{border-color:#e5484d}
+.kw button.up small{color:#e5484d;font-weight:700}
+.trow{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+.trow input{font:inherit;flex:1;min-width:220px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:10px 14px}
+.trow button{font:inherit;font-weight:600;border:0;background:var(--acc);color:#fff;border-radius:12px;padding:10px 18px;cursor:pointer}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;color:var(--sub)}
+.chart svg{width:100%;height:auto;display:block}
+.lg{display:flex;gap:16px;flex-wrap:wrap;margin:8px 4px 2px;font-size:13.5px;color:var(--ink)}
+.lg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.lk{grid-template-columns:repeat(auto-fill,minmax(240px,1fr));display:grid;gap:12px}
+.lk a{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;color:inherit;text-decoration:none}
+.lk a:hover{border-color:var(--acc)}
+.lk b{display:block}
+.lk span{font-size:12.5px;color:var(--sub)}
 .empty{color:var(--sub);padding:40px 0;text-align:center}
 .foot{margin-top:36px;font-size:12.5px;color:var(--sub)}
 @media (max-width:560px){h1{font-size:25px}.grid{grid-template-columns:1fr}}
@@ -60,11 +84,17 @@ h1{font-size:30px;margin:0 0 4px;letter-spacing:-.03em}
 </div>
 <div class="count" id="count"></div>
 <div class="grid" id="grid"></div>
-<p class="foot" id="foot">기사 제목·대표 이미지·링크만 자동 수집해 보여주며, 저작권은 각 언론사에 있습니다. 카드를 누르면 원문으로 이동합니다. 한국어 제목은 자동 번역이라 부정확할 수 있습니다.</p>
+<p class="foot" id="foot">기사 제목·대표 이미지·링크만 자동 수집해 보여주며, 저작권은 각 언론사에 있습니다. 카드를 누르면 원문으로 이동합니다. 한국어 제목은 자동 번역이라 부정확할 수 있습니다. 저장함과 읽은 기사 표시는 이 브라우저에만 저장됩니다.</p>
 </div>
 <script>
 var TABS=[["all","전체"],["global","글로벌·종합"],["kr","한국"],["us","미국"],["jp","일본"],["cn","중국"],["tw","대만"]];
-var DATA=null,IG=null,POOL=null,TAB="all",DAYS=0,Q="",SRC="",PIC=false;
+var EXTRA=[["saved","저장함"],["trend","트렌드"],["links","바로가기"]];
+var DATA=null,IG=null,LINKS=null,POOL=null,TAB="all",DAYS=0,Q="",SRC="",PIC=false,NEWONLY=false,UNREAD=false,BASE=0;
+function ls(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
+function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+var SAVED=ls("ib_saved",{}),READ=ls("ib_read",{});
+(function(){var now=Date.now(),at=+ls("ib_at",0)||0,prev=+ls("ib_prev",0)||0;if(at&&now-at>6*36e5){prev=at;lsSet("ib_prev",prev)}lsSet("ib_at",now);BASE=prev})();
+function isNew(a){return BASE>0&&new Date(a.date).getTime()>BASE}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function ago(iso){var d=Math.floor((Date.now()-new Date(iso))/864e5);return d<=0?"오늘":d===1?"어제":d<30?d+"일 전":new Date(iso).toISOString().slice(0,10)}
 function hue(s){var h=0;for(var i=0;i<s.length;i++)h=(h*31+s.charCodeAt(i))%360;return h}
@@ -88,13 +118,18 @@ function filtered(){
     if(cut&&new Date(a.date)<cut)return false;
     if(SRC&&srcOf(a)!==SRC)return false;
     if(PIC&&!a.image)return false;
+    if(NEWONLY&&!isNew(a))return false;
+    if(UNREAD&&READ[a.link])return false;
     var h=((a.title_ko||"")+" "+a.title+" "+srcOf(a)).toLowerCase();
     for(var i=0;i<tk[0].length;i++)if(h.indexOf(tk[0][i])<0)return false;
     for(var j=0;j<tk[1].length;j++)if(h.indexOf(tk[1][j])>=0)return false;
     return true});
 }
+function snap(a){return {link:a.link,title:a.title,title_ko:a.title_ko||"",source:a.source||"",domain:a.domain||"",date:a.date,image:a.image||"",at:Date.now()}}
 function card(a){
-  var c=el("a","card");c.href=a.link;c.target="_blank";c.rel="noopener noreferrer";
+  var w=el("div","cw"),c=el("a","card"+(READ[a.link]?" read":""));c.href=a.link;c.target="_blank";c.rel="noopener noreferrer";
+  function mark(){if(!READ[a.link]){READ[a.link]=1;var ks=Object.keys(READ);if(ks.length>3000)delete READ[ks[0]];lsSet("ib_read",READ)}c.className="card read"}
+  c.addEventListener("click",mark);c.addEventListener("auxclick",mark);
   var th=el("div","thumb"),src=srcOf(a)||"기사";
   function letter(){th.innerHTML="";th.style.background="hsl("+hue(src)+",38%,46%)";th.appendChild(el("span",null,src.trim().charAt(0).toUpperCase()))}
   function fav(){
@@ -102,24 +137,32 @@ function card(a){
       var f=new Image();f.className="fav";f.alt="";f.referrerPolicy="no-referrer";f.onerror=letter;f.src="https://www.google.com/s2/favicons?domain="+a.domain+"&sz=128";th.appendChild(f)}else letter()}
   if(a.image&&/^https?:/.test(a.image)){var im=new Image();im.loading="lazy";im.referrerPolicy="no-referrer";im.alt="";im.onerror=fav;im.src=a.image;th.appendChild(im)}else fav();
   var b=el("div","body"),m=el("div","meta");m.appendChild(el("b",null,srcOf(a)));m.appendChild(document.createTextNode(" · "+ago(a.date)));
+  if(isNew(a))m.appendChild(el("span","new","NEW"));
   b.appendChild(m);b.appendChild(el("div","t",a.title_ko||a.title));
   if(a.title_ko&&a.title_ko!==a.title)b.appendChild(el("div","o",a.title));
-  b.appendChild(el("div","go","원문 보기 →"));c.appendChild(th);c.appendChild(b);return c;
+  b.appendChild(el("div","go","원문 보기 →"));c.appendChild(th);c.appendChild(b);w.appendChild(c);
+  var st=el("button","star",SAVED[a.link]?"★":"☆");st.setAttribute("aria-label","기사 저장");st.title="이 브라우저에 저장";
+  st.onclick=function(e){e.preventDefault();e.stopPropagation();if(SAVED[a.link])delete SAVED[a.link];else SAVED[a.link]=snap(a);lsSet("ib_saved",SAVED);st.textContent=SAVED[a.link]?"★":"☆";nav();if(TAB==="saved")render()};
+  w.appendChild(st);return w;
 }
 function sync(){var p=new URLSearchParams();if(Q)p.set("q",Q);if(TAB!=="all")p.set("t",TAB);if(DAYS)p.set("d",DAYS);if(SRC)p.set("s",SRC);if(PIC)p.set("p","1");
   try{history.replaceState(null,"",p.toString()?"?"+p.toString():location.pathname)}catch(e){}}
 function nav(){
-  var box=document.getElementById("nav");box.innerHTML="";var T=TABS.slice();
+  var box=document.getElementById("nav");box.innerHTML="";var T=TABS.slice().concat(EXTRA);
   if(IG&&((IG.accounts||[]).length||(IG.posts||[]).length))T.push(["ig","인스타그램"]);
   T.forEach(function(x){if(x[0]==="global"&&!DATA.countries.global)return;
-    var b=el("button",null,x[1]);if(x[0]!=="ig"){b.appendChild(el("small",null,String(base(x[0]).length)))}
+    var b=el("button",null,x[1]),art=TABS.some(function(y){return y[0]===x[0]});
+    if(art)b.appendChild(el("small",null,String(base(x[0]).length)));
+    if(x[0]==="saved")b.appendChild(el("small",null,String(Object.keys(SAVED).length)));
     b.setAttribute("aria-selected",x[0]===TAB?"true":"false");b.onclick=function(){TAB=x[0];sync();nav();render()};box.appendChild(b)});
 }
 function opts(){
   var box=document.getElementById("opt");box.innerHTML="";
   [[0,"전체 기간"],[7,"최근 7일"],[30,"최근 30일"],[90,"최근 90일"]].forEach(function(p){var b=el("button",null,p[1]);b.setAttribute("aria-pressed",p[0]===DAYS?"true":"false");b.onclick=function(){DAYS=p[0];sync();opts();render()};box.appendChild(b)});
   var pb=el("button",null,"사진 있는 기사만");pb.setAttribute("aria-pressed",PIC?"true":"false");pb.onclick=function(){PIC=!PIC;sync();opts();render()};box.appendChild(pb);
-  var rb=el("button",null,"조건 초기화");rb.onclick=function(){Q="";SRC="";DAYS=0;PIC=false;document.getElementById("q").value="";sync();opts();render()};box.appendChild(rb);
+  if(BASE>0){var nb=el("button",null,"NEW만");nb.setAttribute("aria-pressed",NEWONLY?"true":"false");nb.onclick=function(){NEWONLY=!NEWONLY;opts();render()};box.appendChild(nb)}
+  var ub=el("button",null,"안 읽은 기사만");ub.setAttribute("aria-pressed",UNREAD?"true":"false");ub.onclick=function(){UNREAD=!UNREAD;opts();render()};box.appendChild(ub);
+  var rb=el("button",null,"조건 초기화");rb.onclick=function(){Q="";SRC="";DAYS=0;PIC=false;NEWONLY=false;UNREAD=false;document.getElementById("q").value="";sync();opts();render()};box.appendChild(rb);
 }
 function srcList(){
   var sel=document.getElementById("src"),cnt={};base(TAB).forEach(function(a){var s=srcOf(a);if(s)cnt[s]=(cnt[s]||0)+1});
@@ -130,12 +173,82 @@ function srcList(){
 }
 function render(){
   var g=document.getElementById("grid");g.innerHTML="";
-  var ig=TAB==="ig";document.getElementById("panel").style.display=ig?"none":"";
-  if(ig){renderIG(g);return}
+  var art=TABS.some(function(y){return y[0]===TAB});document.getElementById("panel").style.display=art?"":"none";
+  document.getElementById("count").textContent="";
+  if(TAB==="ig"){renderIG(g);return}
+  if(TAB==="saved"){viewSaved(g);return}
+  if(TAB==="trend"){viewTrend(g);return}
+  if(TAB==="links"){viewLinks(g);return}
   srcList();var list=filtered();
   document.getElementById("count").textContent="검색 결과 "+list.length+"건";
   if(!list.length){g.appendChild(el("div","empty","조건에 맞는 기사가 없습니다. 검색어를 줄이거나 조건 초기화를 눌러 보세요."));return}
   list.forEach(function(a){g.appendChild(card(a))});
+}
+function viewSaved(g){
+  var l=Object.keys(SAVED).map(function(k){return SAVED[k]}).sort(function(a,b){return (b.at||0)-(a.at||0)});
+  document.getElementById("count").textContent="저장한 기사 "+l.length+"건 (이 브라우저에만 저장됩니다)";
+  if(!l.length){g.appendChild(el("div","empty","기사 카드 오른쪽 위의 별(☆)을 누르면 여기에 모입니다."));return}
+  l.forEach(function(a){g.appendChild(card(a))});
+}
+var STOP={},ALIAS_TOK={collagen:"콜라겐",probiotic:"프로바이오틱스",probiotics:"프로바이오틱스",유산균:"프로바이오틱스",hyaluronic:"히알루론산",히알루론:"히알루론산",ceramide:"세라마이드",ceramides:"세라마이드",gummy:"젤리",gummies:"젤리",jelly:"젤리",glutathione:"글루타치온",elastin:"엘라스틴"};
+"이너뷰티 뷰티 시장 출시 신제품 브랜드 제품 기업 관련 통해 위한 대한 있는 이번 올해 최근 대상 부문 선정 개최 진행 공개 확대 강화 이어 함께 대비 기반 the and for with from that this its how new market beauty supplement supplements inner products product launches launch launched report global size share trends trend analysis industry says will more your you are can what why top best".split(" ").forEach(function(w){STOP[w]=1});
+var JOSA=/(으로|에서|에게|까지|부터|은|는|이|가|을|를|의|에|와|과|도|로|만)$/;
+function toks(t){var out={};t.toLowerCase().split(/[^0-9a-z가-힣]+/).forEach(function(x){
+  if(!x||/^\d+$/.test(x))return;
+  if(/[가-힣]/.test(x)){if(x.length>=3)x=x.replace(JOSA,"");if(x.length<2)return}else if(x.length<4)return;
+  x=ALIAS_TOK[x]||x;if(STOP[x])return;out[x]=1});return Object.keys(out)}
+function kw(){
+  var now=Date.now(),W=7*864e5,cur={},prv={};
+  pool().forEach(function(a){var t=new Date(a.date).getTime(),age=now-t,m=age<W?cur:(age<2*W?prv:null);if(!m)return;toks(a.title_ko||a.title).forEach(function(w){m[w]=(m[w]||0)+1})});
+  return Object.keys(cur).filter(function(w){return cur[w]>=2}).map(function(w){var p=prv[w]||0;return {w:w,c:cur[w],p:p,up:cur[w]>=3&&cur[w]>=Math.max(p*1.5,p+2)}}).sort(function(a,b){return b.c-a.c}).slice(0,24);
+}
+var GROUPS=[["콜라겐","collagen","コラーゲン","胶原","膠原"],["프로바이오틱스","probiotic","유산균","乳酸菌","益生菌"],["히알루론산","hyaluron","ヒアルロン","玻尿酸","透明质酸"],["세라마이드","ceramide","セラミド","神经酰胺"],["젤리","jelly","gummy","gummies","ゼリー","グミ"],["글루타치온","glutathione","グルタチオン","谷胱甘肽"],["엘라스틴","elastin","エラスチン"]];
+function variants(t){t=t.toLowerCase();for(var i=0;i<GROUPS.length;i++){if(GROUPS[i].some(function(m){return m.toLowerCase()===t||(t.length>=2&&m.toLowerCase().indexOf(t)>=0)}))return GROUPS[i].map(function(m){return m.toLowerCase()})}return [t]}
+var COLORS=["#2f7d6d","#d9822b","#5b6fd6"],WK=7*864e5;
+function weekly(term){
+  var vs=variants(term),now=Date.now(),c=[];for(var i=0;i<12;i++)c.push(0);
+  pool().forEach(function(a){var b=Math.floor((now-new Date(a.date).getTime())/WK);if(b<0)b=0;if(b>=12)return;
+    var h=((a.title_ko||"")+" "+a.title).toLowerCase();if(vs.some(function(v){return h.indexOf(v)>=0}))c[11-b]++});
+  return c;
+}
+function svg(tag,at){var e=document.createElementNS("http://www.w3.org/2000/svg",tag);for(var k in at)e.setAttribute(k,at[k]);return e}
+function chart(box,terms){
+  box.innerHTML="";var data=terms.map(weekly),mx=0;data.forEach(function(d){d.forEach(function(v){if(v>mx)mx=v})});
+  var top=mx<=4?4:Math.ceil(mx/4)*4,W=640,H=250,L=36,R=14,T=14,B=30,s=svg("svg",{viewBox:"0 0 "+W+" "+H,role:"img"});
+  function X(i){return L+i*(W-L-R)/11}function Y(v){return T+(H-T-B)*(1-v/top)}
+  [0,top/2,top].forEach(function(v){s.appendChild(svg("line",{x1:L,x2:W-R,y1:Y(v),y2:Y(v),stroke:"currentColor","stroke-opacity":".2"}));var t=svg("text",{x:L-6,y:Y(v)+4,"text-anchor":"end","font-size":"11",fill:"currentColor"});t.textContent=String(v);s.appendChild(t)});
+  for(var i=0;i<12;i+=2){var d=new Date(Date.now()-(11-i)*WK),t=svg("text",{x:X(i),y:H-8,"text-anchor":"middle","font-size":"11",fill:"currentColor"});t.textContent=(d.getMonth()+1)+"/"+d.getDate();s.appendChild(t)}
+  data.forEach(function(d,k){var col=COLORS[k%3];s.appendChild(svg("polyline",{points:d.map(function(v,i){return X(i)+","+Y(v)}).join(" "),fill:"none",stroke:col,"stroke-width":"2.5","stroke-linejoin":"round"}));
+    d.forEach(function(v,i){s.appendChild(svg("circle",{cx:X(i),cy:Y(v),r:3,fill:col}))})});
+  box.appendChild(s);var lg=el("div","lg");
+  terms.forEach(function(t,k){var sp=el("span");var dot=el("i");dot.style.background=COLORS[k%3];sp.appendChild(dot);sp.appendChild(document.createTextNode(t+" (합계 "+data[k].reduce(function(a,b){return a+b},0)+"건)"));lg.appendChild(sp)});
+  box.appendChild(lg);
+}
+function viewTrend(g){
+  var w=el("div","full");
+  w.appendChild(el("h2",null,"뜨는 키워드 (최근 7일)"));
+  var ks=kw(),box=el("div","kw");
+  if(!ks.length)box.appendChild(el("span","note","키워드를 계산할 기사가 아직 부족합니다."));
+  ks.forEach(function(k){var b=el("button",k.up?"up":"",k.w);b.appendChild(el("small",null,k.c+(k.up?" ▲급상승":"")));
+    b.onclick=function(){Q=k.w;TAB="all";DAYS=0;SRC="";document.getElementById("q").value=k.w;sync();nav();opts();render()};box.appendChild(b)});
+  w.appendChild(box);w.appendChild(el("div","note","최근 7일 기사 제목에서 자주 나온 단어이고, 숫자는 그 단어가 들어간 기사 수입니다. 직전 7일보다 크게 늘면 ▲급상승으로 표시합니다. 누르면 해당 기사를 검색합니다."));
+  w.appendChild(el("h2",null,"키워드 추이 (주별 기사 수)"));
+  var row=el("div","trow"),inp=el("input");inp.value="콜라겐, 프로바이오틱스";inp.placeholder="쉼표로 구분해 최대 3개 (예: 콜라겐, 젤리)";
+  var bt=el("button",null,"그래프 보기"),cb=el("div","chart");
+  function go(){var t=inp.value.split(",").map(function(x){return x.trim()}).filter(Boolean).slice(0,3);if(t.length)chart(cb,t)}
+  bt.onclick=go;inp.onkeydown=function(e){if(e.key==="Enter")go()};
+  row.appendChild(inp);row.appendChild(bt);w.appendChild(row);w.appendChild(cb);
+  w.appendChild(el("div","note","최근 12주 동안 해당 단어(콜라겐은 collagen·コラーゲン 등 같은 뜻의 단어 포함)가 제목에 들어간 기사 수입니다. 시장 규모나 판매량이 아니며, 사이트가 수집을 시작한 시점부터 쌓인 기사만 집계되어 초기에는 그래프가 비어 보일 수 있습니다."));
+  g.appendChild(w);go();
+}
+function viewLinks(g){
+  var w=el("div","full");
+  if(!LINKS||!LINKS.sections){w.appendChild(el("div","empty","바로가기 목록(links.json)을 불러오지 못했습니다."));g.appendChild(w);return}
+  w.appendChild(el("div","note","나라별로 판매 순위, 검색 관심도, 규제 기관을 확인할 수 있는 대표 사이트입니다. 주소가 바뀌었다면 links.json에서 고칠 수 있습니다."));
+  LINKS.sections.forEach(function(s){w.appendChild(el("h2",null,s.name));var gr=el("div","lk");
+    (s.items||[]).forEach(function(it){if(!/^https?:\/\//.test(it.url||""))return;var a=el("a");a.href=it.url;a.target="_blank";a.rel="noopener noreferrer";a.appendChild(el("b",null,it.name));a.appendChild(el("span",null,it.note||""));gr.appendChild(a)});
+    w.appendChild(gr)});
+  g.appendChild(w);
 }
 function renderIG(g){
   document.getElementById("count").textContent="인스타그램은 직접 고른 계정과 게시물만 보여줍니다 (자동 수집 아님)";
@@ -165,11 +278,12 @@ fetch("site.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null
   if(s.accent&&/^#[0-9a-fA-F]{6}$/.test(s.accent)){var r=document.documentElement.style;r.setProperty("--acc",s.accent);r.setProperty("--accbg","color-mix(in srgb,"+s.accent+" 15%,var(--card))")}
   if(s.footer){var f=document.getElementById("foot");f.appendChild(document.createElement("br"));f.appendChild(document.createTextNode(s.footer))}
 }).catch(function(){});
+fetch("links.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){LINKS=d;if(TAB==="links")render()}).catch(function(){});
 fetch("instagram.json",{cache:"no-store"}).then(function(r){return r.ok?r.json():null}).then(function(d){IG=d;if(DATA)nav()}).catch(function(){});
 fetch("data/articles.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
   DATA=d;var p=new URLSearchParams(location.search);
   Q=(p.get("q")||"").toLowerCase();DAYS=parseInt(p.get("d")||"0",10)||0;SRC=p.get("s")||"";PIC=p.get("p")==="1";
-  var t=p.get("t");if(t&&TABS.some(function(x){return x[0]===t}))TAB=t;
+  var t=p.get("t");if(t&&TABS.concat(EXTRA).some(function(x){return x[0]===t}))TAB=t;
   document.getElementById("q").value=p.get("q")||"";
   var u=new Date(d.updated);document.getElementById("updated").textContent="마지막 업데이트 "+u.getFullYear()+"."+(u.getMonth()+1)+"."+u.getDate()+" · 매일 자동 갱신";
   nav();opts();render();
