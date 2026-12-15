@@ -1,0 +1,284 @@
+{
+ "_설명": "추적할 브랜드 목록입니다. country는 kr/us/jp/cn/tw, terms는 기사 제목에서 찾을 이름(소문자), q는 구글 뉴스 검색어, strict가 true면 이너뷰티·건강기능식품 관련 단어가 같이 있는 기사만 담습니다. 이 형식대로 한 줄을 추가하면 브랜드가 늘어납니다.",
+ "brands": [
+  {
+   "name": "에버콜라겐",
+   "country": "kr",
+   "terms": [
+    "에버콜라겐",
+    "evercollagen"
+   ],
+   "q": [
+    "에버콜라겐"
+   ],
+   "strict": false
+  },
+  {
+   "name": "바이탈뷰티",
+   "country": "kr",
+   "terms": [
+    "바이탈뷰티",
+    "vital beautie",
+    "vitalbeautie"
+   ],
+   "q": [
+    "바이탈뷰티"
+   ],
+   "strict": false
+  },
+  {
+   "name": "BB LAB",
+   "country": "kr",
+   "terms": [
+    "bb lab",
+    "bblab",
+    "비비랩"
+   ],
+   "q": [
+    "비비랩"
+   ],
+   "strict": false
+  },
+  {
+   "name": "이너비",
+   "country": "kr",
+   "terms": [
+    "이너비"
+   ],
+   "q": [
+    "이너비"
+   ],
+   "strict": false
+  },
+  {
+   "name": "큐브미",
+   "country": "kr",
+   "terms": [
+    "큐브미",
+    "cubeme"
+   ],
+   "q": [
+    "큐브미"
+   ],
+   "strict": false
+  },
+  {
+   "name": "Vital Proteins",
+   "country": "us",
+   "terms": [
+    "vital proteins"
+   ],
+   "q": [
+    "Vital Proteins"
+   ],
+   "strict": false
+  },
+  {
+   "name": "NeoCell",
+   "country": "us",
+   "terms": [
+    "neocell"
+   ],
+   "q": [
+    "NeoCell"
+   ],
+   "strict": false
+  },
+  {
+   "name": "HUM Nutrition",
+   "country": "us",
+   "terms": [
+    "hum nutrition"
+   ],
+   "q": [
+    "HUM Nutrition"
+   ],
+   "strict": false
+  },
+  {
+   "name": "OLLY",
+   "country": "us",
+   "terms": [
+    "olly"
+   ],
+   "q": [
+    "OLLY"
+   ],
+   "strict": true
+  },
+  {
+   "name": "NOW Foods",
+   "country": "us",
+   "terms": [
+    "now foods"
+   ],
+   "q": [
+    "NOW Foods"
+   ],
+   "strict": false
+  },
+  {
+   "name": "BY-HEALTH",
+   "country": "cn",
+   "terms": [
+    "by-health",
+    "by health",
+    "汤臣倍健",
+    "湯臣倍健"
+   ],
+   "q": [
+    "汤臣倍健"
+   ],
+   "strict": false
+  },
+  {
+   "name": "WonderLab",
+   "country": "cn",
+   "terms": [
+    "wonderlab",
+    "万益蓝"
+   ],
+   "q": [
+    "万益蓝"
+   ],
+   "strict": false
+  },
+  {
+   "name": "Yan Palace",
+   "country": "cn",
+   "terms": [
+    "yan palace",
+    "燕之屋"
+   ],
+   "q": [
+    "燕之屋"
+   ],
+   "strict": false
+  },
+  {
+   "name": "Swisse",
+   "country": "cn",
+   "terms": [
+    "swisse",
+    "斯维诗",
+    "斯維詩"
+   ],
+   "q": [
+    "Swisse"
+   ],
+   "strict": false
+  },
+  {
+   "name": "SHISEIDO",
+   "country": "jp",
+   "terms": [
+    "shiseido",
+    "資生堂",
+    "시세이도"
+   ],
+   "q": [
+    "資生堂"
+   ],
+   "strict": true
+  },
+  {
+   "name": "FANCL",
+   "country": "jp",
+   "terms": [
+    "fancl",
+    "ファンケル",
+    "판클"
+   ],
+   "q": [
+    "ファンケル"
+   ],
+   "strict": true
+  },
+  {
+   "name": "DHC",
+   "country": "jp",
+   "terms": [
+    "dhc"
+   ],
+   "q": [
+    "DHC"
+   ],
+   "strict": true
+  },
+  {
+   "name": "Asahi",
+   "country": "jp",
+   "terms": [
+    "asahi",
+    "アサヒ",
+    "아사히"
+   ],
+   "q": [
+    "アサヒ"
+   ],
+   "strict": true
+  },
+  {
+   "name": "Meiji",
+   "country": "jp",
+   "terms": [
+    "meiji",
+    "明治",
+    "메이지"
+   ],
+   "q": [
+    "明治"
+   ],
+   "strict": true
+  },
+  {
+   "name": "BHK's",
+   "country": "tw",
+   "terms": [
+    "bhk"
+   ],
+   "q": [
+    "BHK's"
+   ],
+   "strict": false
+  },
+  {
+   "name": "Grape King",
+   "country": "tw",
+   "terms": [
+    "grape king",
+    "葡萄王"
+   ],
+   "q": [
+    "葡萄王"
+   ],
+   "strict": false
+  },
+  {
+   "name": "BRAND'S",
+   "country": "tw",
+   "terms": [
+    "brand's",
+    "白蘭氏",
+    "白兰氏"
+   ],
+   "q": [
+    "白蘭氏"
+   ],
+   "strict": false
+  },
+  {
+   "name": "Formosa Biomedical",
+   "country": "tw",
+   "terms": [
+    "formosa biomedical",
+    "台塑生醫",
+    "台塑生医"
+   ],
+   "q": [
+    "台塑生醫"
+   ],
+   "strict": false
+  }
+ ]
+}
