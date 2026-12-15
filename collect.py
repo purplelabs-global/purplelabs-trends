@@ -138,7 +138,7 @@ def parse(xml_bytes):
 MAX_ENRICH = 30   # 한 번 실행할 때 이미지를 찾아볼 기사 수 (새 기사부터)
 DEEPL_KEY = os.environ.get("DEEPL_API_KEY", "").strip()
 
-STATS = {"tried": 0, "decoded": 0, "found": 0, "err": ""}
+STATS = {"tried": 0, "decoded": 0, "found": 0, "decode_fail": 0, "page_fail": 0, "no_tag": 0, "err": "", "samples": []}
 
 def local_decode(link):
     """예전 형식의 구글 뉴스 링크는 네트워크 없이도 실제 주소를 꺼낼 수 있습니다."""
@@ -159,16 +159,18 @@ def real_url(link):
         return u
     try:
         from googlenewsdecoder import gnewsdecoder
-        r = gnewsdecoder(link, interval=1)
+        r = gnewsdecoder(link, interval=2)
         if r.get("status"):
             return r["decoded_url"]
         STATS["err"] = "decoder: " + str(r.get("message"))[:120]
+        if len(STATS["samples"]) < 3: STATS["samples"].append(STATS["err"])
     except Exception as e:
         STATS["err"] = "decoder: " + repr(e)[:120]
+        if len(STATS["samples"]) < 3: STATS["samples"].append(STATS["err"])
     return None
 
 def og_image(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36", "Accept": "text/html,application/xhtml+xml", "Accept-Language": "ko,en;q=0.8"})
     with urllib.request.urlopen(req, timeout=15) as r:
         html = r.read(300000).decode("utf-8", "ignore")
     for pat in (r'<meta[^>]+property=["\']og:image["\'][^>]*content=["\']([^"\']+)',
@@ -190,15 +192,20 @@ def enrich_images(arts, limit=None):
         STATS["tried"] += 1
         a["image_tries"] = a.get("image_tries", 0) + 1
         a["image"] = ""
+        u = real_url(a["link"])
+        if not u:
+            STATS["decode_fail"] += 1
+            continue
+        STATS["decoded"] += 1
         try:
-            u = real_url(a["link"])
-            if u:
-                STATS["decoded"] += 1
-                a["image"] = og_image(u)
-                if a["image"]:
-                    STATS["found"] += 1
+            a["image"] = og_image(u)
+            if a["image"]:
+                STATS["found"] += 1
+            else:
+                STATS["no_tag"] += 1
         except Exception as e:
-            STATS["err"] = "image: " + repr(e)[:120]
+            STATS["page_fail"] += 1
+            STATS["err"] = "page: " + repr(e)[:120]
 
 def _deepl(todo):
     hosts = ["api-free.deepl.com", "api.deepl.com"] if DEEPL_KEY.endswith(":fx") else ["api.deepl.com", "api-free.deepl.com"]
@@ -343,7 +350,9 @@ def collect_pool(pool, queries, ok):
         try:
             for a in parse(fetch(q, hl, gl, ceid)):
                 if ok(a):
-                    pool.setdefault(a["link"], a)
+                    ex = pool.setdefault(a["link"], a)
+                    if not ex.get("domain") and a.get("domain"):
+                        ex["domain"] = a["domain"]
         except Exception as e:
             print(f"[경고] '{q}' 수집 실패: {e}")
 
@@ -393,7 +402,9 @@ def collect_gdelt(pool, queries, ok):
         try:
             for a in gdelt(q):
                 if a["title"] and ok(a):
-                    pool.setdefault(a["link"], a)
+                    ex = pool.setdefault(a["link"], a)
+                    if not ex.get("domain") and a.get("domain"):
+                        ex["domain"] = a["domain"]
         except Exception as e:
             print(f"[경고] GDELT 수집 실패: {e!r}")
         time.sleep(6)   # GDELT는 5초에 한 번만 요청하길 권장합니다
@@ -438,7 +449,9 @@ def main():
     translate_titles(all_arts)
     for a in all_arts:
         tag(a, brands)
-    print(f"[이미지] 시도 {STATS['tried']} / 주소 변환 성공 {STATS['decoded']} / 이미지 발견 {STATS['found']} / 마지막 오류: {STATS['err'] or '없음'}")
+    print(f"[이미지] 시도 {STATS['tried']} / 주소 변환 성공 {STATS['decoded']} (실패 {STATS['decode_fail']}) / 이미지 발견 {STATS['found']} / 페이지 접속 실패 {STATS['page_fail']} / 이미지 태그 없음 {STATS['no_tag']}")
+    print(f"[이미지] 마지막 오류: {STATS['err'] or '없음'} / 실패 사유 표본: {STATS['samples'] or '없음'}")
+    print(f"[이미지] 이미지가 있는 기사: {sum(1 for v in result.values() for x in v['articles'] if x.get('image'))}건 / 도메인이 있는 기사: {sum(1 for v in result.values() for x in v['articles'] if x.get('domain'))}건")
     os.makedirs("data", exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump({"updated": now.isoformat(), "countries": result, "brands": brand_out}, f, ensure_ascii=False, indent=1)
