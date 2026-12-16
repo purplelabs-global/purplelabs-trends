@@ -1,5 +1,5 @@
 {
- "_설명": "랭킹·검색 관심도·규제 기관 링크 모음입니다. sections 안의 items에 name, url, note를 적고, verified가 false면 화면에 '주소 확인 필요'가 표시됩니다.",
+ "_설명": "이너뷰티 카테고리(검색 결과)로 바로 연결되는 링크 모음입니다. sections 안의 items에 name, url, note를 적고, badge에 적은 문구는 카드에 주황색 표시로 나옵니다.",
  "sections": [
   {
    "name": "한국",
@@ -7,32 +7,23 @@
     {
      "name": "화해 이너뷰티 어워드",
      "url": "https://www.hwahae.co.kr/awards/75",
-     "note": "피부·모발·장 건강 등 이너뷰티 부문별 1위 제품과 평점을 볼 수 있어요.",
+     "note": "이너뷰티 부문(피부·모발·장 건강 등)별 1위 제품과 평점이에요.",
      "verified": true
     },
     {
-     "name": "올리브영 어워즈 2026",
-     "url": "https://www.oliveyoung.co.kr/store/amusement/award.do?awardedYear=2026",
-     "note": "한 해 동안 인기 있었던 수상 상품 페이지예요. 건강식품 부문은 페이지에서 찾아 보세요.",
-     "verified": true
+     "name": "올리브영 '이너뷰티' 검색",
+     "url": "https://www.oliveyoung.co.kr/store/search/getSearchMain.do?query=%EC%9D%B4%EB%84%88%EB%B7%B0%ED%8B%B0",
+     "note": "올리브영에서 이너뷰티 제품을 바로 찾아봐요."
     },
     {
-     "name": "올리브영 랭킹",
-     "url": "https://www.oliveyoung.co.kr/store/main/getBestList.do",
-     "note": "실시간 랭킹이에요. 카테고리에서 '건강식품'을 선택하면 이너뷰티 제품 순위가 나와요.",
-     "verified": false
+     "name": "네이버쇼핑 '이너뷰티' 검색",
+     "url": "https://search.shopping.naver.com/search/all?query=%EC%9D%B4%EB%84%88%EB%B7%B0%ED%8B%B0",
+     "note": "네이버쇼핑의 이너뷰티 검색 결과예요."
     },
     {
-     "name": "네이버 데이터랩 쇼핑인사이트",
-     "url": "https://datalab.naver.com/shoppingInsight/sCategory.naver",
-     "note": "분야와 키워드(콜라겐, 이너뷰티 등)별 쇼핑 클릭 추이를 비교해요.",
-     "verified": false
-    },
-    {
-     "name": "식품의약품안전처",
-     "url": "https://www.mfds.go.kr/",
-     "note": "건강기능식품 규제 기관 메인 페이지예요.",
-     "verified": false
+     "name": "쿠팡 '이너뷰티' 검색",
+     "url": "https://www.coupang.com/np/search?q=%EC%9D%B4%EB%84%88%EB%B7%B0%ED%8B%B0",
+     "note": "쿠팡의 이너뷰티 검색 결과예요."
     }
    ]
   },
@@ -46,22 +37,14 @@
      "verified": true
     },
     {
-     "name": "Amazon 비타민·건강보조제 베스트셀러",
-     "url": "https://www.amazon.com/Best-Sellers-Health-Household-Vitamins-Dietary-Supplements/zgbs/hpc/3764441",
-     "note": "아마존 건강보조제 실시간 순위예요. 하위 카테고리에서 뷰티 관련 제품을 찾아 보세요.",
-     "verified": false
-    },
-    {
-     "name": "Amazon 뷰티 서플리먼트 인기순 검색",
+     "name": "Amazon 'beauty supplements' 인기순",
      "url": "https://www.amazon.com/s?k=beauty+supplements&s=exact-aware-popularity-rank",
-     "note": "'beauty supplements'를 인기순으로 정렬한 검색 결과예요. 검색어를 바꿔 쓸 수 있어요.",
-     "verified": false
+     "note": "아마존에서 뷰티 서플리먼트를 인기순으로 정렬한 결과예요."
     },
     {
-     "name": "FDA 식이보충제",
-     "url": "https://www.fda.gov/food/dietary-supplements",
-     "note": "미국 식이보충제 규제 기관 안내 페이지예요.",
-     "verified": false
+     "name": "Amazon 'collagen supplements' 인기순",
+     "url": "https://www.amazon.com/s?k=collagen+supplements&s=exact-aware-popularity-rank",
+     "note": "아마존에서 콜라겐 서플리먼트를 인기순으로 정렬한 결과예요."
     }
    ]
   },
@@ -69,28 +52,19 @@
    "name": "일본",
    "items": [
     {
-     "name": "楽天 ランキング",
-     "url": "https://ranking.rakuten.co.jp/",
-     "note": "라쿠텐 종합 랭킹이에요. 카테고리에서 ダイエット・健康 → サプリメント를 선택해 보세요.",
-     "verified": false
+     "name": "楽天 'インナービューティー' 검색",
+     "url": "https://search.rakuten.co.jp/search/mall/%E3%82%A4%E3%83%B3%E3%83%8A%E3%83%BC%E3%83%93%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC/",
+     "note": "라쿠텐에서 이너뷰티(インナービューティー) 상품을 찾아봐요."
     },
     {
-     "name": "Amazon.co.jp ベストセラー",
-     "url": "https://www.amazon.co.jp/gp/bestsellers/",
-     "note": "일본 아마존 베스트셀러예요. 카테고리에서 ドラッグストア 또는 ヘルス＆ビューティー를 선택해 보세요.",
-     "verified": false
+     "name": "楽天 '美容サプリ' 검색",
+     "url": "https://search.rakuten.co.jp/search/mall/%E7%BE%8E%E5%AE%B9%E3%82%B5%E3%83%97%E3%83%AA/",
+     "note": "라쿠텐의 미용 서플리먼트(美容サプリ) 검색 결과예요."
     },
     {
-     "name": "Qoo10 Japan",
-     "url": "https://www.qoo10.jp/",
-     "note": "K-이너뷰티 판매가 강한 채널이에요. 메뉴의 ランキング에서 건강 관련 카테고리를 확인해 보세요.",
-     "verified": false
-    },
-    {
-     "name": "消費者庁 機能性表示食品",
-     "url": "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_function_claims/",
-     "note": "기능성표시식품 제도와 신고 정보 안내 페이지예요.",
-     "verified": false
+     "name": "Amazon.co.jp 'インナービューティー' 인기순",
+     "url": "https://www.amazon.co.jp/s?k=%E3%82%A4%E3%83%B3%E3%83%8A%E3%83%BC%E3%83%93%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%BC&s=exact-aware-popularity-rank",
+     "note": "일본 아마존에서 이너뷰티를 인기순으로 정렬한 결과예요."
     }
    ]
   },
@@ -100,26 +74,20 @@
     {
      "name": "京东 口服美容 판매순 검색",
      "url": "https://search.jd.com/Search?keyword=%E5%8F%A3%E6%9C%8D%E7%BE%8E%E5%AE%B9&enc=utf-8&psort=3",
-     "note": "'口服美容'을 판매량순으로 정렬한 결과예요. 로그인이나 보안 확인 창이 뜰 수 있어요.",
-     "verified": false
+     "note": "징둥에서 '口服美容'을 판매량순으로 정렬한 결과예요.",
+     "badge": "로그인·보안 확인이 뜰 수 있어요"
     },
     {
      "name": "天猫 口服美容 판매순 검색",
      "url": "https://list.tmall.com/search_product.htm?q=%E5%8F%A3%E6%9C%8D%E7%BE%8E%E5%AE%B9&sort=d",
-     "note": "티몰 판매량순 검색 결과예요. 로그인이나 보안 확인 창이 뜰 수 있어요.",
-     "verified": false
+     "note": "티몰에서 '口服美容'을 판매량순으로 정렬한 결과예요.",
+     "badge": "로그인·보안 확인이 뜰 수 있어요"
     },
     {
-     "name": "百度指数",
-     "url": "https://index.baidu.com/",
-     "note": "중국 검색 관심도를 키워드별로 비교해요. 로그인이 필요할 수 있어요.",
-     "verified": false
-    },
-    {
-     "name": "国家市场监督管理总局",
-     "url": "https://www.samr.gov.cn/",
-     "note": "보건식품 등록·비안 규제 기관 메인 페이지예요.",
-     "verified": false
+     "name": "小红书(샤오홍슈) 口服美容 검색",
+     "url": "https://www.xiaohongshu.com/search_result?keyword=%E5%8F%A3%E6%9C%8D%E7%BE%8E%E5%AE%B9",
+     "note": "샤오홍슈의 '口服美容' 게시물 검색 결과예요. 정렬을 '最热(인기순)'으로 바꿔 보세요.",
+     "badge": "로그인·보안 확인이 뜰 수 있어요"
     }
    ]
   },
@@ -127,22 +95,20 @@
    "name": "대만",
    "items": [
     {
-     "name": "momo 購物網",
-     "url": "https://www.momoshop.com.tw/",
-     "note": "대만 주요 쇼핑몰이에요. 메뉴의 排行榜에서 保健食品 카테고리를 확인해 보세요.",
-     "verified": false
+     "name": "momo 口服美容 검색",
+     "url": "https://www.momoshop.com.tw/search/searchShop.jsp?keyword=%E5%8F%A3%E6%9C%8D%E7%BE%8E%E5%AE%B9",
+     "note": "momo에서 '口服美容'(이너뷰티) 상품을 찾아봐요."
     },
     {
      "name": "蝦皮 Shopee 口服美容 판매순 검색",
      "url": "https://shopee.tw/search?keyword=%E5%8F%A3%E6%9C%8D%E7%BE%8E%E5%AE%B9&sortBy=sales",
      "note": "쇼피 대만의 '口服美容' 판매순 검색 결과예요.",
-     "verified": false
+     "badge": "로그인·보안 확인이 뜰 수 있어요"
     },
     {
-     "name": "衛生福利部食品藥物管理署",
-     "url": "https://www.fda.gov.tw/",
-     "note": "대만 식품약물관리서(TFDA) 메인 페이지예요.",
-     "verified": false
+     "name": "PChome 24h 口服美容 검색",
+     "url": "https://24h.pchome.com.tw/search/?q=%E5%8F%A3%E6%9C%8D%E7%BE%8E%E5%AE%B9",
+     "note": "PChome 24h의 '口服美容' 검색 결과예요."
     }
    ]
   },
@@ -150,10 +116,9 @@
    "name": "공통",
    "items": [
     {
-     "name": "Google 트렌드",
-     "url": "https://trends.google.com/trends/",
-     "note": "키워드(예: collagen, 콜라겐)의 국가별 검색 관심도를 기간별로 비교해요.",
-     "verified": false
+     "name": "Google 트렌드 'inner beauty'",
+     "url": "https://trends.google.com/trends/explore?q=inner%20beauty",
+     "note": "'inner beauty' 검색 관심도를 국가·기간별로 볼 수 있어요. 검색어를 바꿔 비교할 수 있어요."
     }
    ]
   }
