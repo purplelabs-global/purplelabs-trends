@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:26:56.028464+00:00",
+ "updated": "2026-12-24T22:26:41.289351+00:00",
  "countries": {
   "global": {
    "name": "글로벌·종합",
@@ -10,7 +10,7 @@
      "source": "MarketsandMarkets",
      "domain": "marketsandmarkets.com",
      "date": "2026-12-18T08:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -152,12 +152,40 @@
    "name": "한국",
    "articles": [
     {
+     "title": "차바이오건강, '유미의 세포들'과 만난 PDRN…이너뷰티에 웹툰 감성 더해",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YSW9iTXlnNHRDRGxwTVVjcnAzdXpnZkpOVDhOLXQ0SnBkVmZOVW1lWHFTZWJqdzh0dTlPQVBrV29KeTd4VFYtX3N4WDNSc2pxeTloV0FpcGZsRkllVVRTV3BmMlFGakxuejRoemtmNA?oc=5",
+     "source": "이코노미사이언스",
+     "domain": "e-science.co.kr",
+     "date": "2026-12-24T06:26:02+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "차바이오건강, ‘유미의 세포들’ 협업 이너뷰티 기획세트 선보여",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAzdmNkR2xlMVZxV3lpMGhObVV1Rm9nZG91N3Bra1JTdnFIMmMzdWxnbGFGbGNkVVBUajdHZmlxeVk0YTVJZGtKR0NfaDN2akU0bU5SRW1jUDRDRmZuTXJxbU9KSF9zY1EwS2gwbGRvRmtkd2htZFlfczF3?oc=5",
+     "source": "로이슈",
+     "domain": "lawissue.co.kr",
+     "date": "2026-12-24T05:18:12+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
      "title": "동아제약 ‘아일로’, 이너뷰티 소재 다변화…해외 판로 확대",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZlNUeXhLbGo4d1RCLUNydHFfSmd4UVRiVVN4T28teW5qODNqeTJxS09JcU4tOTEwVzhWWjIyc1lweVRQdEdLZ0ZsZXUzNkJlNmJpUnQzSVlXVUhCZEhmd3U4T1llUGN5RlNCQ3k1b1QxZkVieGk2WTY1WWc0cE5aTFhzZHFzRUXSAZsBQVVfeXFMTUF0ZlRCLXd3bi1xc1VjVW5mV3A0UUE3WFJFT0M5Tks5VUhSaUo5WWd6eXBjbTh3UUpHc1NGcDRuQlJBVUdfdER0NHMzRng1TXl2WjZtSWFJVENsVjVmVzFERFBnV1FLUnl3X1NrYkhQMjVEci1QbFo0d20wMkVUQW1WRkV5bWZwa052Uk5kazFLaEFoNEhQVHlrNjA?oc=5",
      "source": "Chosunbiz",
      "domain": "biz.chosun.com",
      "date": "2026-12-23T09:03:28+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -170,7 +198,7 @@
      "source": "뉴스투데이",
      "domain": "news2day.co.kr",
      "date": "2026-12-23T02:28:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -183,7 +211,7 @@
      "source": "의학신문",
      "domain": "bosa.co.kr",
      "date": "2026-12-22T07:59:41+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -196,7 +224,7 @@
      "source": "비욘드포스트",
      "domain": "beyondpost.co.kr",
      "date": "2026-12-22T06:05:22+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -209,7 +237,7 @@
      "source": "베이비뉴스",
      "domain": "ibabynews.com",
      "date": "2026-12-22T04:07:10+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "히알루론산"
@@ -226,7 +254,7 @@
      "source": "세계일보",
      "domain": "m.segye.com",
      "date": "2026-12-22T03:38:03+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -241,7 +269,7 @@
      "source": "kmjournal",
      "domain": "kmjournal.net",
      "date": "2026-12-22T01:45:51+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -254,7 +282,7 @@
      "source": "세계일보",
      "domain": "m.segye.com",
      "date": "2026-12-22T00:11:21+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -267,7 +295,7 @@
      "source": "미래경제",
      "domain": "mirae-biz.com",
      "date": "2026-12-21T23:30:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -340,7 +368,7 @@
      "source": "포인트경제",
      "domain": "pointe.co.kr",
      "date": "2026-12-21T07:37:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -548,7 +576,7 @@
      "source": "스마트경제",
      "domain": "dailysmart.co.kr",
      "date": "2026-12-21T01:43:50+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -593,7 +621,7 @@
      "source": "파이낸셜투데이",
      "domain": "ftoday.co.kr",
      "date": "2026-12-21T00:49:43+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -610,7 +638,7 @@
      "source": "식품음료신문",
      "domain": "thinkfood.co.kr",
      "date": "2026-12-21T00:45:19+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -625,7 +653,7 @@
      "source": "뉴스로드",
      "domain": "newsroad.co.kr",
      "date": "2026-12-21T00:30:58+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -640,7 +668,7 @@
      "source": "Chosunbiz",
      "domain": "biz.chosun.com",
      "date": "2026-12-21T00:22:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [
       "콜라겐"
@@ -655,7 +683,7 @@
      "source": "더페어",
      "domain": "thefairnews.co.kr",
      "date": "2026-12-21T00:15:27+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -670,7 +698,7 @@
      "source": "Dosya Haber",
      "domain": "dosyahaber.com",
      "date": "2026-12-20T08:48:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -895,6 +923,36 @@
      "domain": "s-journal.co.kr"
     },
     {
+     "title": "동원F&B, 김무비와 이너뷰티 제품 공동개발…'페이스 브이 이지 샷' 출시",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBHZnQ0WmxRX1d1SDNOVG1wVG5FZGR1TEIwQWtGOXJfR2hMdnNlZWQxYXk3UlBjcDMxc1FfOVRRQUJTUk44RXVjQU5jMnp3OHlhWVBTY0FXQ1hOc3RQQ09MV2lWUzUwNnU4Mk5QOFdaVm1PWWdvWTRZZzhVR3ZXQQ?oc=5",
+     "source": "더파워",
+     "domain": "thepowernews.co.kr",
+     "date": "2026-12-14T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "동원F&B 뷰틱, 인플루언서 김무비와 공동개발한 이너뷰티 신제품 출시",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pRWctaEE2SkJYOE5WN2lBZWw5dE1SR2pVMm1WaUJnamgzTTdraVdRYkVkVWVuMlBWS0d1RktIRVJNaVNRUmIwLVEtTjYzSUxMYXI2ZkdtLXZxbUF3bG5FdmVQNEZGT2xXUGQxd2FB0gFyQVVfeXFMUHdrNlE5TEpEa0JSd0xKOG1sUzlnT3paSTBPZVJuVkg2dVdkOGJSNDdKMDB4aGd0dno2UDJqR0hMUFhFZnFzUjFJcWRUR2lfT0RwYUtXS0s1ckFMU2p3YWxwRWNZdXNpWVpONDJ1c0p2eEF3?oc=5",
+     "source": "팝콘뉴스",
+     "domain": "popcornnews.net",
+     "date": "2026-12-14T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
      "title": "이너뷰티 '루틴전쟁' 점화...성분 대신 섭취 타이밍",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zX1QwYmV4SE5pODI5TVhzVi15c3ItcTQyUGZNTkE5X1dsQW80WHhIc0lsSkxmTUxGWEhfNlZuZEx5Z3c0eTFrNlkzXzZVVzBKb3A5UGpZRU81b3Fsc0JEUFhvR0RjOTA4NlZB?oc=5",
      "source": "kmjournal",
@@ -966,62 +1024,6 @@
      ],
      "brands": [],
      "domain": "newslock.co.kr"
-    },
-    {
-     "title": "동원F&B 뷰틱, 인플루언서 김무비와 협업한 이너뷰티 출시",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB6NGp2Y1N5U25KV29PWHZ5NEVfcWtkZF92OEt5MjdkVS1rQy1Wd3dIRWhzQ2dFa1diX3dQa2prd2puM1dQWEZfcVhmV1NkSnl5QzZhNmFha1ltb1g3MVlsZVRzZktxOU8yYU1LWmJJRzDSAXRBVV95cUxPWkp2MVViNjZFTTh2dGRoQ1hicWgwVWZnSjA1anFBTlFwNXpJVkNOOHBnU3gtTE53aElPUWZtRlJaNDZ1M1JMSkQ0MlRyaTRSRHZUR1p5QTRxNFdTNU05MGZkRU9TZWctV0dReWxlSC16aE00Sw?oc=5",
-     "source": "주간한국",
-     "date": "2026-12-14T05:07:55+00:00",
-     "image_tries": 3,
-     "image": "",
-     "ing": [],
-     "form": [],
-     "ev": [
-      "신제품"
-     ],
-     "brands": [],
-     "domain": "weekly.hankooki.com"
-    },
-    {
-     "title": "동원F&B, 인플루언서 김무비와 협업… 이너뷰티 신제품 ‘페이스 브이 이지 샷’ 출시",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uSk8zWVAxdVlZcE5IS0FEVkdpRjhqb3dMZ3VSVHNfRjhheWc3eFFRTmZvVTJoUkdLVzRUd2tQLV8wU2VodUt4ZHpvOWlLbE1zVGROUHhpS2oyNl9jQjdmSTgwSkdrbXhXZG5oZFlJd3c?oc=5",
-     "source": "Korea IT Times",
-     "date": "2026-12-14T04:29:58+00:00",
-     "image_tries": 3,
-     "image": "",
-     "ing": [],
-     "form": [],
-     "ev": [
-      "신제품"
-     ],
-     "brands": [],
-     "domain": "koreaittimes.com"
-    },
-    {
-     "title": "[뉴스워커_동원F&B] 구독자 30만 김무비와 손잡았다…2030 여성 이너뷰티 시장 공략",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5bUJ1NmdsdTJFYnA5LWFsRjhCeEhpVWhXdXozZlFaUzVkTy1wQzR0R1RGQTRka3A4bzQ1MGtBNjRpb1U0cFVDbmd0bDNJazNuOHFDQm9vODRGRVRaTldxRGVvMUh2R01RbmNyejlMMmvSAXRBVV95cUxQNXFoWkh5VTJlVnN1RklRQWprSHdkZEEwcHRkUHpOQnNZNGFlenZLZjg4RnplV2lWQk9jMUJSOGxxbXBUbE5ISW5EbGhZRkpydXh1cHdZdXRoOXI5LUhMS2ltcmJaMjBvb1RvclFnc3d3N1RtaA?oc=5",
-     "source": "뉴스워커",
-     "date": "2026-12-14T02:28:13+00:00",
-     "image_tries": 3,
-     "image": "",
-     "ing": [],
-     "form": [],
-     "ev": [],
-     "brands": [],
-     "domain": "newsworker.co.kr"
-    },
-    {
-     "title": "동원F&B, '페이스 브이 이지 샷' 선봬…이너뷰티 라인업 확대",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rM3BldFh4d2ZEczZiQ3JyYUlBM2JrcE81OGhlTEFVcHNBWExuelVsS29keUhObEhjWHI4ZUFvdEVRYzJod2J3WF9udEliVjlDVE1TakpNS1dTVGlRaWhDWndSaTk3Slh0ODc2Mg?oc=5",
-     "source": "미래경제",
-     "date": "2026-12-14T02:09:35+00:00",
-     "image_tries": 3,
-     "image": "",
-     "ing": [],
-     "form": [],
-     "ev": [],
-     "brands": [],
-     "domain": "mirae-biz.com"
     }
    ]
   },
@@ -1050,7 +1052,7 @@
      "source": "뉴스톱",
      "domain": "newstopkorea.com",
      "date": "2026-12-21T08:35:36+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "라면을 넘어 콜라겐으로: 농심, 6조 원 규모의 중국 시장에 도전하다",
      "ing": [
@@ -1084,7 +1086,7 @@
      "source": "MarketsandMarkets",
      "domain": "marketsandmarkets.com",
      "date": "2026-12-18T08:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -1233,6 +1235,19 @@
      "domain": "nutraceuticalbusinessreview.com"
     },
     {
+     "title": "오니스트, 올영픽 매출 708% 성장 이어 어워즈 수상…미국 이너뷰티 시장 공략",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UMjNfRTh0T0ozdFhlc0kwd2ZHZjJsbW0ta1dLbHF1Z21xNGFPVFBLMjdkT2dwN3FBWEpINDY5VDNCWlgxUW43NzV3UE5WNVk?oc=5",
+     "source": "벤처스퀘어",
+     "domain": "venturesquare.net",
+     "date": "2026-11-27T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
      "title": "I Tried The Collagen Supplements Skin Experts Swear By – My Face Is Glowing",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZHNlNUFia2l2Tm10bUE5UDUzVlJmOUszVFhseVo1cmF5c2ltc2pyTjdUMGNCbk9vN01aWnpYWC1KR2xKNDk1a3ZiOC1sVXpvZS03ZncwanNBSlJsY1dyT2FNVVIxRWxEMGpmRHdWQkpISmxnYUFYSV85cTZhRlptVUJUVzdRa3k0Y2FVUHZNTFAxdi1RNTAzTU9EcVJTZlk3YXJtOEJBckk?oc=5",
      "source": "HuffPost UK",
@@ -1284,7 +1299,7 @@
      "source": "CNA",
      "domain": "channelnewsasia.com",
      "date": "2026-11-18T08:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "콜라겐 보충제: 선택 시 중요한 사항",
      "ing": [
@@ -1571,7 +1586,7 @@
      "source": "Cosmetics & Toiletries",
      "domain": "cosmeticsandtoiletries.com",
      "date": "2026-10-06T07:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -1640,24 +1655,6 @@
      "brands": [],
      "domain": "thesun.co.uk",
      "title_ko": "패치부터 비건 옵션까지 – 시장에 출시된 3가지 새로운 콜라겐 보충제를 테스트해 보았습니다."
-    },
-    {
-     "title": "Absolute Collagen launches biggest campaign to date",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVlZ3ZkF5NkJDdHJlaWxsVTN4SVEtZ0h2dk5lV0NWNEY4TGRqLVdjTFVlOG9ld3JGcU5FRXh2WnFYZ2tGeVhIcWJsTUJjeWRTUzl4enVUREVOVnN0SmpPUFpsSklOcGJld3dTemsxZU1UQjNYUW11QWxnZzUtNVU0NWtpelpqZw?oc=5",
-     "source": "TheIndustry.beauty",
-     "date": "2026-09-25T07:00:00+00:00",
-     "image": "",
-     "image_tries": 3,
-     "ing": [
-      "콜라겐"
-     ],
-     "form": [],
-     "ev": [
-      "신제품"
-     ],
-     "brands": [],
-     "domain": "theindustry.beauty",
-     "title_ko": "Absolute Collagen, 사상 최대 규모의 캠페인 개시"
     }
    ]
   },
@@ -1670,7 +1667,7 @@
      "source": "千葉テレビ放送株式会社",
      "domain": "chiba-tv.com",
      "date": "2026-12-22T02:14:25+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -1688,7 +1685,7 @@
      "source": "AGARA 紀伊民報",
      "domain": "agara.co.jp",
      "date": "2026-12-22T00:36:18+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -1902,7 +1899,7 @@
      "source": "ライブドアニュース",
      "domain": "news.livedoor.com",
      "date": "2026-11-30T08:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "【이미지】 진정한 이너 뷰티를 향해. 'Hale' 시리즈 2개 제품이 기능성 표시 식품으로 리뉴얼, 또한 겨울용 신제품 2개 출시 10/11",
      "ing": [],
@@ -2159,7 +2156,7 @@
      "source": "千葉テレビ放送株式会社",
      "domain": "chiba-tv.com",
      "date": "2026-11-10T08:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -2311,6 +2308,22 @@
      "brands": [],
      "domain": "bhn.jp",
      "title_ko": "[5,150명 조사] 2025년 이너 뷰티 시장의 소비자 동향 및 유통 경로"
+    },
+    {
+     "title": "人気のコラーゲンサプリおすすめ11選！ 選び方のポイントも解説",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VUnRrYzdVY0lUMWtVdEU2THF5VE14cWV0Ykw3U3JscGZ1bklTbTNLNmpJTGJLYkU1c2Z1enZzZzlTMkRFSl9xRTRVMXFLTEtDT2x0R3dwUzBzT1NKZlNDMmNBUThuMko5YTQ1TGh3?oc=5",
+     "source": "オズモール",
+     "domain": "ozmall.co.jp",
+     "date": "2026-10-19T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "인기 콜라겐 서플리먼트 추천 11선! 선택 요령도 설명",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "第3回インナービューティーフードアワード、エントリー開始！！",
@@ -2494,7 +2507,7 @@
      "source": "세계일보",
      "domain": "m.segye.com",
      "date": "2026-12-22T03:38:03+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -2509,7 +2522,7 @@
      "source": "미래경제",
      "domain": "mirae-biz.com",
      "date": "2026-12-21T23:30:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -2524,7 +2537,7 @@
      "source": "뉴스톱",
      "domain": "newstopkorea.com",
      "date": "2026-12-21T08:35:36+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "라면에서 콜라겐까지... 농심, 6조 위안 규모의 중국 시장 진출",
      "ing": [
@@ -2542,7 +2555,7 @@
      "source": "포인트경제",
      "domain": "pointe.co.kr",
      "date": "2026-12-21T07:37:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -2647,7 +2660,7 @@
      "source": "The PR 더피알",
      "domain": "the-pr.co.kr",
      "date": "2026-12-21T02:55:15+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -2675,7 +2688,7 @@
      "source": "디스커버리뉴스(DISCOVERYNEWS)",
      "domain": "discoverynews.kr",
      "date": "2026-12-21T02:04:59+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -3095,6 +3108,25 @@
      ]
     },
     {
+     "title": "뉴트리 에버콜라겐, ‘공병 인증 캠페인’ 전개…총 1만 명에 정품 증정",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBPN1pXeDV6ck9YM200cDFzLWUtUkwzWnJSSmhWM1VrdURRTUo3aWxaem56eVdmYnZkV3AyblBXZzNxMTJTTUxkSVBEeF9YZXVEdHc?oc=5",
+     "source": "매일경제",
+     "domain": "mk.co.kr",
+     "date": "2026-12-15T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "규제"
+     ],
+     "brands": [
+      "에버콜라겐"
+     ]
+    },
+    {
      "title": "뉴트리, 에버콜라겐 공병 인증 캠페인 1만 명 전개",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MdUQ5MzVtc0l6dHlIQUJzRGNDRlR6c0hUQjIxQjVsdm14WW4xZEFhRGVtRmwwVHFoNDNyMk96eVY0c281ZXdxblNmX3FIZTV5YmlkWFA2VFNvVXlsVGpGQ3BOWU9xQ1MzZFZWdGwzc9IBb0FVX3lxTE9MdUQ5MzVtc0l6dHlIQUJzRGNDRlR6c0hUQjIxQjVsdm14WW4xZEFhRGVtRmwwVHFoNDNyMk96eVY0c281ZXdxblNmX3FIZTV5YmlkWFA2VFNvVXlsVGpGQ3BOWU9xQ1MzZFZWdGwzcw?oc=5",
      "source": "한스경제",
@@ -3150,25 +3182,6 @@
       "에버콜라겐"
      ],
      "domain": "newspim.com"
-    },
-    {
-     "title": "뉴트리 에버콜라겐, ‘공병 인증 캠페인’ 전개…총 1만 명에 정품 증정",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMX2hvMGZ2bHlWcTRNU05DNkRTVGU1bVJnZEJnRmNUWVlyWjNhTVU1ZXpLM2ZCQllzTEZDNWQ3TG8xTDlOVGdoQmNOR2QtQ040bFE?oc=5",
-     "source": "매일경제 마켓",
-     "date": "2026-12-14T23:31:23+00:00",
-     "image_tries": 3,
-     "image": "",
-     "ing": [
-      "콜라겐"
-     ],
-     "form": [],
-     "ev": [
-      "규제"
-     ],
-     "brands": [
-      "에버콜라겐"
-     ],
-     "domain": "stock.mk.co.kr"
     },
     {
      "title": "에버콜라겐, 1만명 대상 ‘공병 인증 캠페인’ 진행",
@@ -3946,12 +3959,46 @@
    "country": "cn",
    "articles": [
     {
+     "title": "汤臣倍健7000万元完成Kimi母公司F轮增资，年内三度追投AI布局超7亿元",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WeUl6STV3RFF1ZEc2cnR5WWdtMkh2U1pqTy1Xd2k4Tms4bG02eXhlb21lbFRiR1V6ZldBLWxaemZXT19rbi1CZEdGTXp6d2VtNzk4MF9mRXRmaFpYM1RoSW51QWd6MklJbGI2ZkFLX1A2b1RBaEo4?oc=5",
+     "source": "珠海网",
+     "domain": "pub-zhtb.hizh.cn",
+     "date": "2026-12-23T12:22:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "汤臣倍健(By-Health), 7,000만 위안을 투자하여 Kimi의 모회사 F라운드 증자를 완료. 올해 들어 AI 분야에 세 차례에 걸쳐 7억 위안 이상을 추가 투자",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "투자·증설"
+     ],
+     "brands": [
+      "BY-HEALTH"
+     ]
+    },
+    {
+     "title": "5亿“AI船票”，汤臣倍健买到了什么？",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5veDl0YkVCNTdjbEx5YVczaXFiTEJKaUl1NGpUUnNUbFQzdVp0T1RvMW1Tc2dISzM5YjVOUHVJVjRGdzlOME9oT2tpcDNOUXc?oc=5",
+     "source": "文轩新闻",
+     "domain": "wenxuan.news",
+     "date": "2026-12-23T05:48:57+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "5억 위안의 'AI 티켓', 톰슨(汤臣倍健)은 무엇을 샀을까?",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "BY-HEALTH"
+     ]
+    },
+    {
      "title": "保健品一哥汤臣倍健疯狂出手！斥资7000万 年内3次认购Kimi",
      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jcGdHOHF5UDloRWZOSHc3eG9XdEpjcTlpa0xyS2VmMWt6OTZUREVnemlsNGpGSHJEd1l3QWJfbEZDdWhka2VzanJWNFZfZnZrdEFHTlB5bG0?oc=5",
      "source": "驱动之家",
      "domain": "news.mydrivers.com",
      "date": "2026-12-22T07:52:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -3969,7 +4016,7 @@
      "source": "36Kr",
      "domain": "eu.36kr.com",
      "date": "2026-12-21T17:26:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -3980,6 +4027,24 @@
       "BY-HEALTH"
      ],
      "title_ko": "톰슨(汤臣倍健)이 7천만 위안을 투자하여 키미(Kimi)에 대한 투자를 확대하고, 월지암면(月之暗面)의 F라운드 지분을 전략적으로 인수"
+    },
+    {
+     "title": "再投7000万元！汤臣倍健增资月之暗面",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aWFBzdFFKZ0pYWEpWUGpSa2tzNDdnMXpVTTBqT3FsSFFJcXV6REdvWmozdGc1N1dMcmNkc1FSRU9OTndzb1RKTXNPTnowWV9GRndtMWdBUE9DQllMeUxuWjJwNHo2dlFKdm5XOWNqREx6UQ?oc=5",
+     "source": "京报网",
+     "domain": "xinwen.bjd.com.cn",
+     "date": "2026-12-21T13:38:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "7천만 위안 추가 투자! 바이오트러스, 월지암몐에 자금 추가 투자",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "투자·증설"
+     ],
+     "brands": [
+      "BY-HEALTH"
+     ]
     },
     {
      "title": "保健品龙头押注大模型：汤臣倍健7000万元认购月之暗面F轮",
@@ -4167,7 +4232,7 @@
      "source": "手机新浪网",
      "domain": "sina.cn",
      "date": "2026-12-23T08:38:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "담송운|옌즈우|2026 성광대상|스타 브랜드 영향력_시나 뉴스",
      "ing": [],
@@ -4183,7 +4248,7 @@
      "source": "手机新浪网",
      "domain": "sina.cn",
      "date": "2026-12-20T15:35:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "붉은 치마가 별빛을 비추고, 담송윤은 시간 속의 끈기를 향기로 숙성시켰다|옌즈우|담송윤|텐센트 비디오 스타라이트 어워드|란샹루구_시나 뉴스",
      "ing": [],
@@ -4288,7 +4353,7 @@
      "source": "搜狐网",
      "domain": "sohu.com",
      "date": "2026-11-26T08:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -4434,7 +4499,7 @@
      "source": "BT财经",
      "domain": "businesstimescn.com",
      "date": "2026-10-19T07:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -4800,7 +4865,7 @@
      "source": "千葉テレビ放送株式会社",
      "domain": "chiba-tv.com",
      "date": "2026-12-22T02:14:25+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -4818,7 +4883,7 @@
      "source": "Infoseek",
      "domain": "news.infoseek.co.jp",
      "date": "2026-12-22T01:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -5066,7 +5131,7 @@
      "brands": [
       "DHC"
      ],
-     "image_tries": 1,
+     "image_tries": 2,
      "image": ""
     },
     {
@@ -5085,7 +5150,7 @@
      "brands": [
       "DHC"
      ],
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "DHC의 신제품 리포좀 서플리먼트 '리포인 콜라겐' 출시!2가지 흡수 경로에 초점을 맞춘 뷰티 습관"
     },
@@ -5139,7 +5204,9 @@
      "ev": [],
      "brands": [
       "DHC"
-     ]
+     ],
+     "image_tries": 1,
+     "image": ""
     },
     {
      "title": "DHC、グミタイプのサプリメント 手軽にヘルスケア習慣づくり",
@@ -5347,7 +5414,7 @@
      "source": "vocus.cc",
      "domain": "vocus.cc",
      "date": "2026-12-23T00:02:29+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "[2026 강황 효능] BHK's, 다옌, 런커허 6종 비교 | 연구 결과, 부작용 및 금기 사항",
      "ing": [],
@@ -5644,8 +5711,26 @@
      ],
      "title_ko": "葡萄王(푸타오왕) 매출/10월 높은 기저효과로 인해 영향을 받음. 상하이는 전년 동기 대비 30% 이상 증가하며 호조를 보였고, 해외 진출은 계속 추진됨.",
      "domain": "money.udn.com",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": ""
+    },
+    {
+     "title": "葡萄王營收／10月受高基期干擾上海強勁年增逾三成、海外布局續推進| 個股情報| 股市",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIdUVlM2J1NmJ3R3ZLRllORnpZTlUxZkV5UFJsYmFITmM5MGtnMUtJNE5fUHd3ZEhuc2stMWN5ZTVwekd2WWVHQVhHNktjdUZ0?oc=5",
+     "source": "UDN",
+     "domain": "udn.com",
+     "date": "2026-11-09T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "葡萄王(푸타오왕) 매출/10월 높은 기저효과로 인해 상하이의 전년 동기 대비 증가율이 30%를 넘는 강세를 보였으며, 해외 진출도 계속 추진 중이다. | 개별 종목 정보 | 주식 시장",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
+     "brands": [
+      "Grape King"
+     ]
     },
     {
      "title": "資安事件連環爆！葡萄王、棉花田平台傳異常 | NOWNEWS今日新聞",
@@ -5660,7 +5745,7 @@
       "Grape King"
      ],
      "title_ko": "정보 보안 사고가 연이어 발생! 그라비올라, 면화전 플랫폼에서 이상 징후 발생 | NOWNEWS 오늘 뉴스",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": ""
     },
     {
@@ -5676,7 +5761,7 @@
      ],
      "domain": "cna.com.tw",
      "title_ko": "구왕(葡萄王) 9월 매출액 전월 대비 2.87% 증가 OEM, 자체 브랜드, 상하이 사업부 모두 전년 대비 회복세",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": ""
     },
     {
@@ -5691,7 +5776,9 @@
       "Grape King"
      ],
      "domain": "moneydj.com",
-     "title_ko": "葡萄王 4분기 매출이 연간 최고치를 기록하며 내년에는 다시 성장할 것으로 전망 - 뉴스"
+     "title_ko": "葡萄王 4분기 매출이 연간 최고치를 기록하며 내년에는 다시 성장할 것으로 전망 - 뉴스",
+     "image_tries": 1,
+     "image": ""
     },
     {
      "title": "個股：葡萄王(1707)9月營收年增率拼轉正，Q4迎旺季看升，全年仍估減5%至7%",
@@ -5909,7 +5996,7 @@
      "source": "經濟日報",
      "domain": "money.udn.com",
      "date": "2026-12-10T08:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "대만 포모사 생의학, 2026년 국가 지속 가능성 상 수상. 왕루이위 회장은 예방 의학으로 지속 가능한 사업을 구축한다.",
      "ing": [],
@@ -5966,6 +6053,24 @@
      ],
      "title_ko": "1301 Formosa Plastics - Formosa Biomedical Technology가 2026년 국가 지속 가능성 상을 수상. 이사회 의장 왕루이위는 예방 의학으로 지속 가능한 비즈니스를 구축 - 주식 시장 정보 동창회",
      "domain": "cmoney.tw"
+    },
+    {
+     "title": "台塑生醫Dr’s Formula進駐「KidZania Taipei奇薩尼亞台北」讓頭皮健康教育走進親子生活",
+     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zZVg2Q2xVb3VXQkNjOHliSnhOckl6VjhuYUFteTYtOVlXVDkycFMzLUNLYUJVdkl3X0JJM2xnUTFLRGRwdFNDN3loY1ZzQzVqWFpmYg?oc=5",
+     "source": "互傳媒",
+     "domain": "hoomedia.com.tw",
+     "date": "2026-11-24T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "대만 포모사 생의학 Dr's Formula가 'KidZania Taipei 키자니아 타이베이'에 입점하여 두피 건강 교육을 부모와 자녀의 생활 속으로 끌어들입니다.",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
+     "brands": [
+      "Formosa Biomedical"
+     ]
     },
     {
      "title": "台塑生醫Dr’s Formula進駐「KidZania Taipei奇薩尼亞台北」讓頭皮健康教育走進親子生活- 健康新聞",
@@ -6045,7 +6150,7 @@
       "Formosa Biomedical"
      ],
      "domain": "ctee.com.tw",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "대만 포모사 생의학이 이란현 정부 및 지역사회와 손잡고 룽탄호 지속 가능한 마켓을 조성합니다 - 생활"
     },
@@ -6061,7 +6166,7 @@
      "brands": [
       "Formosa Biomedical"
      ],
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "대만 포모사 생의학은 이란현 정부 및 지역사회와 협력하여 어도와 하천 등반로를 보존하고 생태 교육을 뿌리내리게 합니다."
     },
@@ -6079,7 +6184,9 @@
       "Formosa Biomedical"
      ],
      "domain": "ttv.com.tw",
-     "title_ko": "대화: 대만 포모사 생의학 기술이 대만 포모사 중화 선진 화학 설립에 참여하여 투자할 예정이며, 총액은 6억 위안이다."
+     "title_ko": "대화: 대만 포모사 생의학 기술이 대만 포모사 중화 선진 화학 설립에 참여하여 투자할 예정이며, 총액은 6억 위안이다.",
+     "image_tries": 1,
+     "image": ""
     },
     {
      "title": "從護魚到光儲充，台塑生醫的龍潭湖畔轉型",
