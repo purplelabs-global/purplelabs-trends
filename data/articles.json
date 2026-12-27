@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:19:44.325288+00:00",
+ "updated": "2026-12-27T22:21:37.139431+00:00",
  "countries": {
   "global": {
    "name": "글로벌·종합",
@@ -10,7 +10,7 @@
      "source": "IndexBox",
      "domain": "indexbox.io",
      "date": "2026-12-25T18:46:19+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "더욱 확대되는 웰니스 수요에 힘입어 2035년까지 성장세가 더욱 가팔라질 것으로 예상되는 저탄수화물 콜라겐 파우더 시장 - 뉴스 및 통계",
      "ing": [
@@ -386,7 +386,7 @@
      "source": "프레스맨",
      "domain": "pressman.kr",
      "date": "2026-12-21T07:40:15+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -729,7 +729,7 @@
      "source": "푸드아이콘",
      "domain": "foodicon.co.kr",
      "date": "2026-12-21T00:15:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -1002,7 +1002,7 @@
      "source": "디지털데일리",
      "domain": "ddaily.co.kr",
      "date": "2026-12-14T08:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -1017,7 +1017,7 @@
      "source": "더페어",
      "domain": "thefairnews.co.kr",
      "date": "2026-12-14T08:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -1043,12 +1043,28 @@
    "name": "미국",
    "articles": [
     {
+     "title": "Research Shows Collagen Supplements May Help Support These Overlooked Aging Pathways",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOTc5czFWVjZMYUFOZ2tlNXhMdTNXXzYyUlhXeENfZHJwS19Ibk9mNGhmaUd0N1JscWhoTUF5aVREYzVhWC1mcEZsUk5tRDBpem5hRTZ5U1FOMHNsZm9EanliNk5CanpHaUh0QnpHWjh6ZEMxenF3ZHhMM0h5dks1dnFpVk1SV19qUjhZaEpWeUVQUmZMQW1DMTFJdTZDeHBzbS1QMkxtVlN3Ync?oc=5",
+     "source": "Yahoo",
+     "domain": "shopping.yahoo.com",
+     "date": "2026-12-27T11:09:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "연구에 따르면 콜라겐 보충제가 이러한 간과된 노화 경로를 지원하는 데 도움이 될 수 있습니다.",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
      "title": "Low Carb Collagen Powder Market Forecast Points Higher by 2035 on Broader Wellness Demand - News and Statistics",
      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYm40WF80amNZUnotWmxrbUdaSHg1Z2cweWVqQUhkT0pBa2pQSi1ZNE5CYnVRVXlmX1FyYXM2YXZ2bDVOb3lMSElyNzdfellPYTA1eG1meDFoUkZncHA0UF9XVkoxOWpibm9kMThkMnNtUDNTQllRME5YWldjZEdfeU54R1pud2EwSlpKcUxfLWxqZkYzSXIzUUR3N1hacUIyLUhnRFM4REw5TkM1NDR0R1VBc0lqTk9jVHc?oc=5",
      "source": "IndexBox",
      "domain": "indexbox.io",
      "date": "2026-12-25T18:46:19+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "더욱 확대되는 웰니스 수요에 힘입어 2035년까지 성장세가 더욱 가팔라질 것으로 예상되는 저탄수화물 콜라겐 파우더 시장 - 뉴스 및 통계",
      "ing": [
@@ -1066,7 +1082,7 @@
      "source": "Bol News",
      "domain": "bolnews.com",
      "date": "2026-12-25T14:18:10+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "노화 방지 스킨 서플리먼트, 과학적 검증에 직면하다",
      "ing": [],
@@ -1203,6 +1219,22 @@
      "ev": [],
      "brands": [],
      "title_ko": "아름다움이 꽃피는 곳: V-Shapes의 모노도즈 포장이 뷰티, 스킨케어, 퍼스널 케어 및 콜라겐 보충제를 어떻게 보호하는지"
+    },
+    {
+     "title": "Bovine Collagen Market Size, Share & Forecast Report [2034]",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94U29mN3dlZS0xWXYxREJZcDdCRWExbDEwRWlvaTlYWmc2ZDRkcktKZWhiZUFfRzJNeUJzVkRfUE5seGNpTUV5bDd2V1o2SUxkeWJWcXdKT2dSWnlhS0JHVUY4bm04WFV1LXhpMm5qY1lobFp5cWFqSg?oc=5",
+     "source": "Fortune Business Insights",
+     "domain": "fortunebusinessinsights.com",
+     "date": "2026-12-07T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "소 콜라겐 시장 규모, 점유율 및 전망 보고서 [2034년]",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
     },
     {
      "title": "Mediterranean Citrus Nutricosmetic Complex Market to Reach USD 433.80 Million by 2036 at 8.6% CAGR, Reports FMI",
@@ -1667,20 +1699,6 @@
      "brands": [],
      "domain": "usatoday.com",
      "title_ko": "Beauty Rush New Zealand: 아름다움을 내면에서부터 재정의하는 오클랜드의 오럴 뷰티 브랜드"
-    },
-    {
-     "title": "PDRN: The next trending ingredient for beauty from within?",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVdXcjlMVGRQZl9WTU5pZno4bVdYRTQ3YTdtX011MzhDSUFPZnpvYkFHQlk0cXlZUHBLcV9oMTJlTmpROHRoaTB6dEl2bUFCeGpfeWxPbWFZeUVWcE9UTUFKRFpIdnJVZG9xQTd3MTFTMVppcno1cEU0RHUxRmFUYjRMX18xalFWcWlpU2EyUzE2bkRBU0R2V1hzczJQUHNqaGFQLTZYN1p5MDB3VUw0V2U5cks?oc=5",
-     "source": "NutraIngredients.com",
-     "date": "2026-09-28T07:00:00+00:00",
-     "image": "",
-     "image_tries": 3,
-     "ing": [],
-     "form": [],
-     "ev": [],
-     "brands": [],
-     "domain": "nutraingredients.com",
-     "title_ko": "PDRN: 내면에서부터 아름다움을 선사하는 차세대 트렌드 성분?"
     }
    ]
   },
@@ -1693,7 +1711,7 @@
      "source": "時事ドットコム",
      "domain": "jiji.com",
      "date": "2026-12-25T02:46:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "【연말의 단샤리】여성의 가사・육아 시간은 남성의 약 2배. 올해는 '나를 뒷전으로 미루는 것'을 버려보지 않으시겠어요? 에스테틱 원장이 만든 뷰티 서플리먼트 연말연시 캠페인",
      "ing": [],
@@ -1707,7 +1725,7 @@
      "source": "福井新聞社",
      "domain": "fukuishimbun.co.jp",
      "date": "2026-12-22T10:25:27+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "드럭스토어 코스메틱부터 이너 뷰티까지! 한국 거주 뷰티 라이터가 돌아보는 2026년 한국 뷰티 트렌드 3선【한극TIMES】",
      "ing": [],
@@ -2548,7 +2566,7 @@
      "source": "한국영농신문",
      "domain": "youngnong.co.kr",
      "date": "2026-12-24T01:32:05+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -2565,13 +2583,30 @@
      "source": "www.dt.co.kr",
      "domain": "dt.co.kr",
      "date": "2026-12-22T05:48:05+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
      ],
      "form": [],
      "ev": [],
+     "brands": []
+    },
+    {
+     "title": "농심 라이필, 중국 콜라겐 시장 진출 본격화… 173달톤 기술로 3년 누적 1,000억 매출 목표",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04d2VTQWVOTUVrbWdXOS1waFl5cDFHUEFNZGtmSmU4b2dheVJZb0dUal9CM2V6MEwtVk1ZNmFyQzQtNjBfRFlaZ3Y1NVg5STlLQTRNZlFocVM?oc=5",
+     "source": "스포츠서울",
+     "domain": "sportsseoul.com",
+     "date": "2026-12-22T04:42:04+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "진출·유통"
+     ],
      "brands": []
     },
     {
@@ -2628,7 +2663,7 @@
      "source": "프레스맨",
      "domain": "pressman.kr",
      "date": "2026-12-21T07:40:15+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -2701,7 +2736,7 @@
      "source": "쿠키뉴스",
      "domain": "kukinews.com",
      "date": "2026-12-21T04:35:22+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -2716,7 +2751,7 @@
      "source": "S저널",
      "domain": "s-journal.co.kr",
      "date": "2026-12-21T04:19:29+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -2911,7 +2946,7 @@
      "source": "푸드아이콘",
      "domain": "foodicon.co.kr",
      "date": "2026-12-21T00:15:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -3584,7 +3619,7 @@
      "source": "m.thepowernews.co.kr",
      "domain": "m.thepowernews.co.kr",
      "date": "2026-10-29T07:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -3599,7 +3634,7 @@
      "source": "kmjournal",
      "domain": "kmjournal.net",
      "date": "2026-10-16T07:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -3620,7 +3655,7 @@
      "source": "갤러리",
      "domain": "gall.dcinside.com",
      "date": "2026-12-16T00:05:02+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -3979,7 +4014,8 @@
      "brands": [
       "OLLY"
      ],
-     "title_ko": "Olly's Mochi Bites 출시: 대중문화 마케팅을 통해 건강 보조제 카테고리를 혁신하는 브랜드의 방식"
+     "title_ko": "Olly's Mochi Bites 출시: 대중문화 마케팅을 통해 건강 보조제 카테고리를 혁신하는 브랜드의 방식",
+     "domain": "prweek.com"
     },
     {
      "title": "Olly's new mochi supplements are launching exclusively at Target",
@@ -4188,6 +4224,24 @@
      "title_ko": "톰슨(汤臣倍健)이 7천만 위안을 투자하여 키미(Kimi)에 대한 투자를 확대하고, 월지암면(月之暗面)의 F라운드 지분을 전략적으로 인수"
     },
     {
+     "title": "汤臣倍健7000万加注 Kimi，认购月之暗面F轮股份",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8tNTFVUHZZaXlhWFdGRVBjTkwweERWWm1UYWYxTUE4ZjdsOWt5TS1vSURCZXpWWHpxaHFMTGVxSExVSVk3cmtNSVZldWJEUQ?oc=5",
+     "source": "36Kr",
+     "domain": "m.36kr.com",
+     "date": "2026-12-21T17:26:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "톰슨 바이오테크, 키미에 7천만 위안 추가 투자, 월지암면 F라운드 주식 청약",
+     "ing": [],
+     "form": [],
+     "ev": [
+      "투자·증설"
+     ],
+     "brands": [
+      "BY-HEALTH"
+     ]
+    },
+    {
      "title": "再投7000万元！汤臣倍健增资月之暗面",
      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aWFBzdFFKZ0pYWEpWUGpSa2tzNDdnMXpVTTBqT3FsSFFJcXV6REdvWmozdGc1N1dMcmNkc1FSRU9OTndzb1RKTXNPTnowWV9GRndtMWdBUE9DQllMeUxuWjJwNHo2dlFKdm5XOWNqREx6UQ?oc=5",
      "source": "京报网",
@@ -4386,7 +4440,7 @@
      "source": "搜狐网",
      "domain": "m.sohu.com",
      "date": "2026-12-25T15:34:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "한 개의 균주에서 10억 병까지, 완이람은 미생물 생태 연구를 스포츠 분야로 가져왔습니다.",
      "ing": [],
@@ -4511,7 +4565,7 @@
      "source": "TOM",
      "domain": "news.tom.com",
      "date": "2026-12-06T08:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "가치 증대, 힘을 모아 상생｜2026년 Swisse 스위스 대리점 콘퍼런스 성대히 개최",
      "ing": [],
@@ -4749,7 +4803,7 @@
      "source": "WWDJAPAN",
      "domain": "wwdjapan.com",
      "date": "2026-12-21T08:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "시세이도 '더 긴자'가 펼치는 '뷰티 부유층' 개척 전략 연이은 신업태 진출, 그 목표는",
      "ing": [],
@@ -5075,7 +5129,7 @@
      "source": "Excite エキサイト",
      "domain": "excite.co.jp",
      "date": "2026-12-25T19:10:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "DHC에서 보충제 '연소 습관 다이어트'가 새로 출시되었습니다!",
      "ing": [],
@@ -5491,7 +5545,7 @@
      ],
      "domain": "prtimes.jp",
      "title_ko": "DHC에서 보충제 젤리 '백옥 율무 젤리'가 새로 출시되었습니다! | 주식회사 DHC의 보도 자료",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": ""
     },
     {
@@ -5507,7 +5561,7 @@
      ],
      "domain": "classy-online.jp",
      "title_ko": "'DHC 속눈썹 에센스'가 새로운 패키지로! 전액 환불 캠페인 실시",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": ""
     },
     {
@@ -5525,7 +5579,7 @@
      ],
      "domain": "prtimes.jp",
      "title_ko": "'DHC 속눈썹 에센스'가 새로운 패키지로 선보입니다! 전액 환불 캠페인 실시 | 주식회사 DHC의 보도 자료",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": ""
     }
    ]
@@ -5850,7 +5904,7 @@
      "source": "Sin Chew Daily",
      "domain": "sinchew.com.my",
      "date": "2026-12-01T08:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "대만 포도왕 생명과학, 뤼성스 산업단지에 입주 - 경제 - 실시간 경제",
      "ing": [],
@@ -6041,7 +6095,7 @@
       "Grape King"
      ],
      "title_ko": "개별 종목: 그라비올라(1707) 9월 매출액 전년 동기 대비 증가율이 플러스로 전환될 전망. 4분기 성수기 진입으로 상승 전망. 연간으로는 여전히 5%~7% 감소할 것으로 추정됨.",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": ""
     }
    ]
@@ -6112,7 +6166,7 @@
      "source": "UDN",
      "domain": "udn.com",
      "date": "2026-12-17T08:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "대만 CPC 생의학 '2 in 1 신속 진단 키트'가 국가 품질 마크 및 대만 우수 제품상을 동시에 수상하며 그 우수성을 인정받았습니다.",
      "ing": [],
@@ -6451,7 +6505,7 @@
      "brands": [
       "Formosa Biomedical"
      ],
-     "image_tries": 1,
+     "image_tries": 2,
      "image": ""
     }
    ]
