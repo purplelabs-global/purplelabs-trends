@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:21:37.139431+00:00",
+ "updated": "2026-12-28T22:27:26.981083+00:00",
  "countries": {
   "global": {
    "name": "글로벌·종합",
@@ -10,7 +10,7 @@
      "source": "IndexBox",
      "domain": "indexbox.io",
      "date": "2026-12-25T18:46:19+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "더욱 확대되는 웰니스 수요에 힘입어 2035년까지 성장세가 더욱 가팔라질 것으로 예상되는 저탄수화물 콜라겐 파우더 시장 - 뉴스 및 통계",
      "ing": [
@@ -169,6 +169,49 @@
   "kr": {
    "name": "한국",
    "articles": [
+    {
+     "title": "농심 라이필, 中 이너뷰티 재도전…왕라오지약업과 맞손",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOVmhkV3VvbGN0Z0xzSkVZcTFKUFZCaGY4NVplcDVYMmIzRVRzZ3I1VWFfdnZHbmctOGpPaHhIemtMR0NRZVhkN2pPWkV5SWVMT0xUOFRhTVNOSXk1ejUwUkdYbnk0YmRfdGIw?oc=5",
+     "source": "kmjournal",
+     "domain": "kmjournal.net",
+     "date": "2026-12-28T04:31:24+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "센텔리안24, '마데카 크림 콜라겐 파워 리프팅' 출시",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91akt3bjZDUzhIQmJxb25DVGRCRG1kRlhKM3FOeVBNVnk5bExNb0Yxb3ZIbktoXzlCazg4SjZLajJpUC1ldmRHRXh3a2hWUzJ5OE9UT0NRRjFqcEtNYWlORTZjTWdLT2FkVnZvSg?oc=5",
+     "source": "약사공론",
+     "domain": "kpanews.co.kr",
+     "date": "2026-12-28T02:45:23+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [
+      "신제품"
+     ],
+     "brands": []
+    },
+    {
+     "title": "어댑트, 美 아마존 672% 급증…이너뷰티·비건 멀티 브랜드로 글로벌 K-웰니스 주도",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UWHhKTkpaSDZPNGVGNklqVjJtN25hTVVXUW50X0djVERKLTFubXN5Q0tBNTVxV1Z6Slo4Sm16Z3NseS1DMXNMd3NIcS1KX3ZJLThUNWZneHM4c25fOGdDMFFaT01jckRmcXZHMldfSdIBc0FVX3lxTE43aG1sTHFXZFJNcHdsMWdreFF4dnZUSk5sVkxaREpPV0R1T2ZPZ0tPM2E2cTBhODZIRlhIX3Z3VC0zbkp4VjFMODJXMF9mb195XzA0ckd4ZllmRmM4QVJwcnhocDF1bUQzTUI1cFJ0WlJ3REU?oc=5",
+     "source": "가치소비뉴스 컨슈머와이드",
+     "domain": "consumerwide.com",
+     "date": "2026-12-28T02:09:52+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
     {
      "title": "차바이오건강, '유미의 세포들'과 만난 PDRN…이너뷰티에 웹툰 감성 더해",
      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1YSW9iTXlnNHRDRGxwTVVjcnAzdXpnZkpOVDhOLXQ0SnBkVmZOVW1lWHFTZWJqdzh0dTlPQVBrV29KeTd4VFYtX3N4WDNSc2pxeTloV0FpcGZsRkllVVRTV3BmMlFGakxuejRoemtmNA?oc=5",
@@ -995,47 +1038,6 @@
       "신제품"
      ],
      "brands": []
-    },
-    {
-     "title": "동원F&B, 이너뷰티 제품군 확대…‘페이스 브이 이지 샷’ 출시",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3Z3kxRWlBN09tWF9va3NOc3BhTUR0WGFVR2hUM1Z3NmtzcEVMYlNzWHpoZWdMcElBNHFvaDNPTmM3M2NvaEN5MmhVYldkWmo0bWlFVDgwb3MxRmQ5aURxOWJqeHA?oc=5",
-     "source": "디지털데일리",
-     "domain": "ddaily.co.kr",
-     "date": "2026-12-14T08:00:00+00:00",
-     "image_tries": 2,
-     "image": "",
-     "ing": [],
-     "form": [],
-     "ev": [
-      "신제품"
-     ],
-     "brands": []
-    },
-    {
-     "title": "30만 크리에이터와 식품기업의 이너뷰티 합작…동원F&B 뷰틱 ‘페이스 브이 이지 샷’ 출격",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByM1BMd0ZlX1d4aEZRYnB3cUoyamNWRTJPWGFOeXVkSmRuZ05yU0wxdzhEU2c4RUdPeW1mWG1hVjM0OGczOEtIMmo4am1iRGoxRkVnN0ZCVmJXSi1xa2dINXU4OFFtck5ENWpFWG9jb23SAXRBVV95cUxQak1ydDBUb2pKZE83Y1hjSE1KSHp3bUpIZW13c3dic0Y0Q3RyZ3ZMY0JPYVpUR2tkQkhiLXVKeE9TU0JEajFreXY1V2tHeU5rUVcxQTh0UGhWdEJfb28xVjdvMllzSy01ZVNEX2JsUDlFd0d6Vw?oc=5",
-     "source": "더페어",
-     "domain": "thefairnews.co.kr",
-     "date": "2026-12-14T08:00:00+00:00",
-     "image_tries": 2,
-     "image": "",
-     "ing": [],
-     "form": [],
-     "ev": [],
-     "brands": []
-    },
-    {
-     "title": "이너뷰티 '루틴전쟁' 점화...성분 대신 섭취 타이밍",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zX1QwYmV4SE5pODI5TVhzVi15c3ItcTQyUGZNTkE5X1dsQW80WHhIc0lsSkxmTUxGWEhfNlZuZEx5Z3c0eTFrNlkzXzZVVzBKb3A5UGpZRU81b3Fsc0JEUFhvR0RjOTA4NlZB?oc=5",
-     "source": "kmjournal",
-     "date": "2026-12-14T06:34:11+00:00",
-     "image_tries": 3,
-     "image": "",
-     "ing": [],
-     "form": [],
-     "ev": [],
-     "brands": [],
-     "domain": "kmjournal.net"
     }
    ]
   },
@@ -1043,12 +1045,25 @@
    "name": "미국",
    "articles": [
     {
+     "title": "어댑트, 美 아마존 672% 급증…이너뷰티·비건 멀티 브랜드로 글로벌 K-웰니스 주도",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UWHhKTkpaSDZPNGVGNklqVjJtN25hTVVXUW50X0djVERKLTFubXN5Q0tBNTVxV1Z6Slo4Sm16Z3NseS1DMXNMd3NIcS1KX3ZJLThUNWZneHM4c25fOGdDMFFaT01jckRmcXZHMldfSdIBc0FVX3lxTE43aG1sTHFXZFJNcHdsMWdreFF4dnZUSk5sVkxaREpPV0R1T2ZPZ0tPM2E2cTBhODZIRlhIX3Z3VC0zbkp4VjFMODJXMF9mb195XzA0ckd4ZllmRmM4QVJwcnhocDF1bUQzTUI1cFJ0WlJ3REU?oc=5",
+     "source": "가치소비뉴스 컨슈머와이드",
+     "domain": "consumerwide.com",
+     "date": "2026-12-28T02:09:52+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
      "title": "Research Shows Collagen Supplements May Help Support These Overlooked Aging Pathways",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOTc5czFWVjZMYUFOZ2tlNXhMdTNXXzYyUlhXeENfZHJwS19Ibk9mNGhmaUd0N1JscWhoTUF5aVREYzVhWC1mcEZsUk5tRDBpem5hRTZ5U1FOMHNsZm9EanliNk5CanpHaUh0QnpHWjh6ZEMxenF3ZHhMM0h5dks1dnFpVk1SV19qUjhZaEpWeUVQUmZMQW1DMTFJdTZDeHBzbS1QMkxtVlN3Ync?oc=5",
      "source": "Yahoo",
      "domain": "shopping.yahoo.com",
      "date": "2026-12-27T11:09:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "연구에 따르면 콜라겐 보충제가 이러한 간과된 노화 경로를 지원하는 데 도움이 될 수 있습니다.",
      "ing": [
@@ -1064,7 +1079,7 @@
      "source": "IndexBox",
      "domain": "indexbox.io",
      "date": "2026-12-25T18:46:19+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "더욱 확대되는 웰니스 수요에 힘입어 2035년까지 성장세가 더욱 가팔라질 것으로 예상되는 저탄수화물 콜라겐 파우더 시장 - 뉴스 및 통계",
      "ing": [
@@ -1226,7 +1241,7 @@
      "source": "Fortune Business Insights",
      "domain": "fortunebusinessinsights.com",
      "date": "2026-12-07T08:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "소 콜라겐 시장 규모, 점유율 및 전망 보고서 [2034년]",
      "ing": [
@@ -1879,6 +1894,22 @@
      "image_tries": 3,
      "image": "",
      "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "経口ビューティーコラーゲンショット市場、インナービューティーの拡大で2030年に21.1億ドルへ倍増、年平均成長率14.7%",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyME5tOXNwTENHNGpxV0tCQTF1Rl83YXlaQVlvTy1hcnI4Q3FWblJKeTVVQXdERTZCTmFJLWRvYXppejZxd0dxQXVEdi0yZXpPMGJR?oc=5",
+     "source": "ドリームニュース",
+     "domain": "dreamnews.jp",
+     "date": "2026-12-08T00:35:07+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "경구 뷰티 콜라겐 샷 시장, 이너 뷰티 확대에 힘입어 2030년 21억 1,000만 달러로 2배 성장, 연평균 성장률 14.7%",
+     "ing": [
+      "콜라겐"
+     ],
      "form": [],
      "ev": [],
      "brands": []
@@ -2598,7 +2629,7 @@
      "source": "스포츠서울",
      "domain": "sportsseoul.com",
      "date": "2026-12-22T04:42:04+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [
       "콜라겐"
@@ -3619,7 +3650,7 @@
      "source": "m.thepowernews.co.kr",
      "domain": "m.thepowernews.co.kr",
      "date": "2026-10-29T07:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -3655,7 +3686,7 @@
      "source": "갤러리",
      "domain": "gall.dcinside.com",
      "date": "2026-12-16T00:05:02+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -4229,7 +4260,7 @@
      "source": "36Kr",
      "domain": "m.36kr.com",
      "date": "2026-12-21T17:26:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "톰슨 바이오테크, 키미에 7천만 위안 추가 투자, 월지암면 F라운드 주식 청약",
      "ing": [],
@@ -4565,7 +4596,7 @@
      "source": "TOM",
      "domain": "news.tom.com",
      "date": "2026-12-06T08:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "가치 증대, 힘을 모아 상생｜2026년 Swisse 스위스 대리점 콘퍼런스 성대히 개최",
      "ing": [],
@@ -5129,7 +5160,7 @@
      "source": "Excite エキサイト",
      "domain": "excite.co.jp",
      "date": "2026-12-25T19:10:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "DHC에서 보충제 '연소 습관 다이어트'가 새로 출시되었습니다!",
      "ing": [],
@@ -5579,7 +5610,7 @@
      ],
      "domain": "prtimes.jp",
      "title_ko": "'DHC 속눈썹 에센스'가 새로운 패키지로 선보입니다! 전액 환불 캠페인 실시 | 주식회사 DHC의 보도 자료",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": ""
     }
    ]
@@ -5645,46 +5676,6 @@
      ],
      "domain": "japan.storm.mg",
      "title_ko": "메이지가 홋카이도 도카치 브랜드 요거트를 리뉴얼. 새로운 유산균을 채택하여 우유 맛 향상, 카라멜 맛도 등장"
-    },
-    {
-     "title": "十勝産生乳由来の新たな乳酸菌を使用しミルク感アップ！ キャラメルフレーバーも新発売しヨーグルトのデザート需要を喚起 「明治北海道十勝ミルクきわだつヨーグルト」 9月29日より順次 リニューアル／全国 「同ミルクきわだつのむヨーグルト」 「同ミルクきわだつヨーグルト キャラ",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oRm92WEw1ZHFBWHNIbmRmcVVNVVE1UHNiSUhLQ2xIVm1zUm5UaXFndUctdGljWk8xMVB5VW5OMVcwYV9pWEVXV0lsMnpNUjF6ZjlNRFBaYzlkblRPRmZBTUg5MkhnTHo2dkdvWUpPVmRWLV9FRURr?oc=5",
-     "source": "株式会社 明治",
-     "date": "2026-09-29T07:00:00+00:00",
-     "image_tries": 3,
-     "image": "",
-     "ing": [
-      "프로바이오틱스"
-     ],
-     "form": [
-      "음료"
-     ],
-     "ev": [
-      "신제품"
-     ],
-     "brands": [
-      "Meiji"
-     ],
-     "domain": "meiji.co.jp",
-     "title_ko": "도카치산 원유 유래의 새로운 유산균을 사용하여 우유의 풍미가 더욱 살아났습니다! 카라멜 맛도 새로 출시하여 요거트 디저트 수요를 자극 '메이지 홋카이도 도카치 밀크가 돋보이는 요거트' 9월 29일부터 순차적으로 리뉴얼/전국 '밀크가 돋보이는 드링크 요거트' '밀크가 돋보이는 요거트 카라멜'"
-    },
-    {
-     "title": "十勝産生乳由来の新たな乳酸菌を使用！｢明治北海道十勝ミルクきわだつヨーグルト｣リニューアル",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mUlBZU0JmeXNxMEtKaU83bENNX3B6TVg3OEpzdlNUcVFaczBIdm1OS3RkSFh3MFUwWV9nLU9zcFZsWl9YOFpqa2g5cl9BaDg?oc=5",
-     "source": "AGARA 紀伊民報",
-     "date": "2026-09-29T07:00:00+00:00",
-     "image_tries": 3,
-     "image": "",
-     "ing": [
-      "프로바이오틱스"
-     ],
-     "form": [],
-     "ev": [],
-     "brands": [
-      "Meiji"
-     ],
-     "domain": "agara.co.jp",
-     "title_ko": "도카치산 원유 유래의 새로운 유산균 사용! '메이지 홋카이도 도카치 우유가 돋보이는 요거트' 리뉴얼"
     }
    ]
   },
@@ -6083,6 +6074,22 @@
      "image": ""
     },
     {
+     "title": "葡萄王營收／9月月增2.87% 代工、自有品牌與上海事業體同步恢復年增",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iQTdlNlU4Zzhsc3ZSWlpaRThUYlE5bGMxR0o3d2xiaEozQW9pRk9Fd1BaRjhCaXNVUS1HYjY5X3ozc013amlzZEE0YmZHY3Ri0gFWQVVfeXFMTXcyYXU1RDFibm1BX29SN2ZvOS11bHZzUEYtMU9vei1qQVhCQ3NVYWtjc0VMRjZKa3dFT2pCcFBQZV90RXhzaHp4bkpIckVzZlhqTDY1VXc?oc=5",
+     "source": "UDN",
+     "domain": "udn.com",
+     "date": "2026-10-12T07:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "葡萄王 매출/9월 월간 2.87% 증가 OEM, 자체 브랜드, 상하이 사업체 모두 전년 대비 회복",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
+    {
      "title": "個股：葡萄王(1707)9月營收年增率拼轉正，Q4迎旺季看升，全年仍估減5%至7%",
      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGQzdGZXTGgwdzFjRVhzZzdaUktoTGItdklsc3MtdXdXSlpMS0IwRVFfWkF0MlllSnVJdTliQklGUndWUG5OeWdsOFJSZk1zbkdrTGRIQXAtTHpVYXhSUmVDVjMwRnAzS1RyMVJmU2tZd0JsV3F3SWkzZW1ZQS1Ldk5mY0diVzVN?oc=5",
      "source": "富聯網",
@@ -6095,7 +6102,7 @@
       "Grape King"
      ],
      "title_ko": "개별 종목: 그라비올라(1707) 9월 매출액 전년 동기 대비 증가율이 플러스로 전환될 전망. 4분기 성수기 진입으로 상승 전망. 연간으로는 여전히 5%~7% 감소할 것으로 추정됨.",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": ""
     }
    ]
@@ -6473,40 +6480,6 @@
      "image_tries": 3,
      "image": "",
      "title_ko": "대만 포모사 생의학은 이란현 정부 및 지역사회와 협력하여 어도와 하천 등반로를 보존하고 생태 교육을 뿌리내리게 합니다."
-    },
-    {
-     "title": "台化：台塑生醫科技擬參與投資成立台塑中華先進化學，計6億元",
-     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPR0lNeXpwN1RWUzByVE5nVEk0R0Npa2x2RDBzLUtwc0UwWENzcE1Cc3FqYlF0MmpIem0zNUJnSnNxYW5CNjdJLW02SEpIOGx4LWRKdFRzMjZwaHdEcXRWVUR0NVNfZWhvUWhkSGtReXFNY3hLZmNWZ3dOeUFJZlFqcWxxLTJPRDBFUVNOcU5KTzVDUQ?oc=5",
-     "source": "台視全球資訊網",
-     "date": "2026-09-29T07:00:00+00:00",
-     "ing": [],
-     "form": [],
-     "ev": [
-      "투자·증설"
-     ],
-     "brands": [
-      "Formosa Biomedical"
-     ],
-     "domain": "ttv.com.tw",
-     "title_ko": "대화: 대만 포모사 생의학 기술이 대만 포모사 중화 선진 화학 설립에 참여하여 투자할 예정이며, 총액은 6억 위안이다.",
-     "image_tries": 3,
-     "image": ""
-    },
-    {
-     "title": "從護魚到光儲充，台塑生醫的龍潭湖畔轉型",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4TF9kY0pKU0pNLWNEdWVvRXJtdlJHWjRrbnR1Nm9Hb2M5dHdDOGpYX0lxOHNlRUxvMVRUaF9ybVBKZElRQ25xSVZRNWJWRTZDRUZDZFhB?oc=5",
-     "source": "CSR@天下",
-     "domain": "csr.cw.com.tw",
-     "date": "2026-09-29T07:00:00+00:00",
-     "title_ko": "물고기 보호에서 태양광 발전까지, 타이완 포모사 생의학의 룽탄호수변 변신",
-     "ing": [],
-     "form": [],
-     "ev": [],
-     "brands": [
-      "Formosa Biomedical"
-     ],
-     "image_tries": 2,
-     "image": ""
     }
    ]
   }
