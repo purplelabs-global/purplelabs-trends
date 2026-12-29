@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:27:26.981083+00:00",
+ "updated": "2026-12-29T22:23:03.193748+00:00",
  "countries": {
   "global": {
    "name": "글로벌·종합",
@@ -170,12 +170,27 @@
    "name": "한국",
    "articles": [
     {
+     "title": "이너뷰티, 콜라겐 넘어 장건강·수면 공략",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2LVJ2aHJvblNFSklrSk1IOXJIMW1IY290blZfX3lvTm1ZTl92bWpnZnh6TjdQbk5RYUNLNkt5anBieF9IUWdGWjZULUdpR3ZSTkVhZURJZFJoUUVyTTBGWGdpd2Q5ODl4NDAw?oc=5",
+     "source": "kmjournal",
+     "domain": "kmjournal.net",
+     "date": "2026-12-29T02:58:03+00:00",
+     "image_tries": 1,
+     "image": "",
+     "ing": [
+      "콜라겐"
+     ],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
      "title": "농심 라이필, 中 이너뷰티 재도전…왕라오지약업과 맞손",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOVmhkV3VvbGN0Z0xzSkVZcTFKUFZCaGY4NVplcDVYMmIzRVRzZ3I1VWFfdnZHbmctOGpPaHhIemtMR0NRZVhkN2pPWkV5SWVMT0xUOFRhTVNOSXk1ejUwUkdYbnk0YmRfdGIw?oc=5",
      "source": "kmjournal",
      "domain": "kmjournal.net",
      "date": "2026-12-28T04:31:24+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -188,7 +203,7 @@
      "source": "약사공론",
      "domain": "kpanews.co.kr",
      "date": "2026-12-28T02:45:23+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [
       "콜라겐"
@@ -205,7 +220,7 @@
      "source": "가치소비뉴스 컨슈머와이드",
      "domain": "consumerwide.com",
      "date": "2026-12-28T02:09:52+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -1023,21 +1038,6 @@
       "신제품"
      ],
      "brands": []
-    },
-    {
-     "title": "동원F&B 뷰틱, 인플루언서 김무비와 공동개발한 이너뷰티 신제품 출시",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pRWctaEE2SkJYOE5WN2lBZWw5dE1SR2pVMm1WaUJnamgzTTdraVdRYkVkVWVuMlBWS0d1RktIRVJNaVNRUmIwLVEtTjYzSUxMYXI2ZkdtLXZxbUF3bG5FdmVQNEZGT2xXUGQxd2FB0gFyQVVfeXFMUHdrNlE5TEpEa0JSd0xKOG1sUzlnT3paSTBPZVJuVkg2dVdkOGJSNDdKMDB4aGd0dno2UDJqR0hMUFhFZnFzUjFJcWRUR2lfT0RwYUtXS0s1ckFMU2p3YWxwRWNZdXNpWVpONDJ1c0p2eEF3?oc=5",
-     "source": "팝콘뉴스",
-     "domain": "popcornnews.net",
-     "date": "2026-12-14T08:00:00+00:00",
-     "image_tries": 3,
-     "image": "",
-     "ing": [],
-     "form": [],
-     "ev": [
-      "신제품"
-     ],
-     "brands": []
     }
    ]
   },
@@ -1050,7 +1050,7 @@
      "source": "가치소비뉴스 컨슈머와이드",
      "domain": "consumerwide.com",
      "date": "2026-12-28T02:09:52+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -1063,7 +1063,7 @@
      "source": "Yahoo",
      "domain": "shopping.yahoo.com",
      "date": "2026-12-27T11:09:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "연구에 따르면 콜라겐 보충제가 이러한 간과된 노화 경로를 지원하는 데 도움이 될 수 있습니다.",
      "ing": [
@@ -1241,7 +1241,7 @@
      "source": "Fortune Business Insights",
      "domain": "fortunebusinessinsights.com",
      "date": "2026-12-07T08:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "소 콜라겐 시장 규모, 점유율 및 전망 보고서 [2034년]",
      "ing": [
@@ -1904,7 +1904,7 @@
      "source": "ドリームニュース",
      "domain": "dreamnews.jp",
      "date": "2026-12-08T00:35:07+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "경구 뷰티 콜라겐 샷 시장, 이너 뷰티 확대에 힘입어 2030년 21억 1,000만 달러로 2배 성장, 연평균 성장률 14.7%",
      "ing": [
@@ -2512,79 +2512,6 @@
      "image_tries": 3,
      "image": "",
      "title_ko": "뷰티 보충제, 여성 30%가 이용 '내면에서부터' 시장 성장 여력 (교도통신)"
-    },
-    {
-     "title": "韓国発ゴルフウェア「UTAA」、インナービューティーのプロラボHDと資本業務提携 | 株式会社YH JAPANのプレスリリース",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1SWFFVdmxmZFhGUzVJckNNeDFEMlY1NEdNY1V5M09ucmhaUVRpb2p4MWZiYTJOelNPSjc5bVdDMFQ3elhRY2JTMDJ4Q3pQNlBiNjFGdHdhOFpqcHFBNjNSOWdWVThMZVIyc3c?oc=5",
-     "source": "PR TIMES",
-     "date": "2026-09-30T07:00:00+00:00",
-     "ing": [],
-     "form": [],
-     "ev": [],
-     "brands": [],
-     "domain": "prtimes.jp",
-     "image_tries": 3,
-     "image": "",
-     "title_ko": "한국산 골프웨어 'UTAA', 이너 뷰티 전문 랩 프로랩HD와 자본 업무 제휴 | 주식회사 YH JAPAN의 보도 자료"
-    },
-    {
-     "title": "美容習慣は、1日1本から。韓国発インナービューティー食品「ホワイトトマトACE」が2026年10月1日より全国のアインズ＆トルペで先行発売",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zc01wRWY2Y3NqWXY1ZmpzdW95TXl4NzhhUFVYeFZEQXBTSWNWdDkwV3lyNU9sNWJpMThONWFKY2tmYXgtdTNyaFZUbm45WTIwcGtHdTJIcjJBV3ZSNlBKX1VJbm5VWHNCdXc?oc=5",
-     "source": "PR TIMES",
-     "date": "2026-09-30T07:00:00+00:00",
-     "ing": [],
-     "form": [],
-     "ev": [
-      "신제품"
-     ],
-     "brands": [],
-     "domain": "prtimes.jp",
-     "image_tries": 3,
-     "image": "",
-     "title_ko": "뷰티 습관은 하루 1병부터. 한국산 이너 뷰티 식품 '화이트 토마토 ACE'가 2026년 10월 1일부터 전국 Ainz & Tulpe에서 선행 출시됩니다."
-    },
-    {
-     "title": "ロート製薬、美容サプリ「ザリポ」を刷新 ECやドラッグストアで順次発売",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwSTlRSEdWMWVJQ012ZXFSNlZQQnJvdFBiZWM3SV9sLVRUS0QwYkVvUWhpakh1U3VJMkxkUkVCX1ZvamsyVTl1SzhzSjA5WlJ4Vi1nQVB3?oc=5",
-     "source": "日本ネット経済新聞",
-     "date": "2026-09-30T07:00:00+00:00",
-     "ing": [],
-     "form": [],
-     "ev": [
-      "신제품"
-     ],
-     "brands": [],
-     "domain": "netkeizai.com",
-     "image_tries": 3,
-     "image": "",
-     "title_ko": "로토제약, 뷰티 서플리먼트 '자립포' 리뉴얼 EC 및 드럭스토어에서 순차적으로 출시"
-    },
-    {
-     "title": "[일본 이너케어 시장의 진화] ① 바르는 K-뷰티에서 ‘먹는 K-뷰티’로…일본 이너뷰티 시장이 열린다",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tN2ZWSnJaOFBnbldKc3JyYUI1OExKZ2VhOU9Qb19MM3JrVTNyblgtTzJacUJhaVlHcEQwc0hnUGhESU5IbERFVzJIUXNQWWpYc0FfSWFWdk84aXdHeDVwMGkyN011RnY2em11YQ?oc=5",
-     "source": "푸드아이콘",
-     "date": "2026-09-30T07:00:00+00:00",
-     "ing": [],
-     "form": [],
-     "ev": [],
-     "brands": [],
-     "domain": "foodicon.co.kr",
-     "image_tries": 3,
-     "image": ""
-    },
-    {
-     "title": "韓国発ゴルフウェア「UTAA」、インナービューティーのプロラボHDと資本業務提携",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rM29jcGRvRG1qNVBrRk9RSWo0WktvZUJYNE1qa3J5REx2WlpjTlBJMDlRa1paV1hqSWJmRlNjeVdWWjAzaGxaV0g4UGRoMzl2MUgzTnRXNktjU0xUcDJaMjJZVXEwekpSalhIOHpxSnNLOElZU3lxRDcybHlWdw?oc=5",
-     "source": "Excite エキサイト",
-     "date": "2026-09-30T07:00:00+00:00",
-     "ing": [],
-     "form": [],
-     "ev": [],
-     "brands": [],
-     "domain": "excite.co.jp",
-     "image_tries": 3,
-     "image": "",
-     "title_ko": "한국산 골프웨어 'UTAA', 이너 뷰티 전문 연구소 프로랩HD와 자본 업무 제휴"
     }
    ]
   },
@@ -2629,7 +2556,7 @@
      "source": "스포츠서울",
      "domain": "sportsseoul.com",
      "date": "2026-12-22T04:42:04+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -4185,6 +4112,22 @@
    "country": "cn",
    "articles": [
     {
+     "title": "破解体重管理期「少食缺营养」难题：汤臣倍健BINH解码GLPXTRA®正肌能®多维配方逻辑",
+     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pQWZyc0RMZzNVWTNvdFhPZTF2Q3VvZWE3ZjV2bFNYOTZkc0dKOEZOOFI5NVVTWjVyNGtxVThJaDA5VUU2THhyMUJn?oc=5",
+     "source": "凤凰网深圳",
+     "domain": "sz.ifeng.com",
+     "date": "2026-12-24T05:33:33+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "체중 관리 기간 동안 '적게 먹고 영양소가 부족한' 문제 해결: By-Health BINH, GLPXTRA® 정근능® 멀티비타민 포뮬러의 논리 해독",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "BY-HEALTH"
+     ]
+    },
+    {
      "title": "汤臣倍健7000万元完成Kimi母公司F轮增资，年内三度追投AI布局超7亿元",
      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1WeUl6STV3RFF1ZEc2cnR5WWdtMkh2U1pqTy1Xd2k4Tms4bG02eXhlb21lbFRiR1V6ZldBLWxaemZXT19rbi1CZEdGTXp6d2VtNzk4MF9mRXRmaFpYM1RoSW51QWd6MklJbGI2ZkFLX1A2b1RBaEo4?oc=5",
      "source": "珠海网",
@@ -4260,7 +4203,7 @@
      "source": "36Kr",
      "domain": "m.36kr.com",
      "date": "2026-12-21T17:26:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "title_ko": "톰슨 바이오테크, 키미에 7천만 위안 추가 투자, 월지암면 F라운드 주식 청약",
      "ing": [],
@@ -4861,6 +4804,22 @@
      ],
      "title_ko": "@cosme '2026년 상반기 베스트 코스메틱'은 시세이도의 고기능성 스킨! 하반기 뷰티 트렌드 예측 및 최신 한국 트렌드도 발표",
      "domain": "walkerplus.com"
+    },
+    {
+     "title": "資生堂パーソナルビューティーパートナーの専門性が新たな収益を生む―有料美容サービスの成長が示すカウンセリング販売の真価",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GRVV5UE9zQzMyOXRkYXpxV0d3cFBkb183dmRKUXFXSlVUUEpIdFVrZVNjQnczY1lqdE5Gbk9EOW9iZDhEZzZlV2tXYS0wdUZhb3k0ZHFPRTQtQQ?oc=5",
+     "source": "国際商業オンライン",
+     "domain": "kokusaishogyo-online.jp",
+     "date": "2026-12-07T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "시세이도 퍼스널 뷰티 파트너의 전문성이 새로운 수익을 창출하다 - 유료 뷰티 서비스의 성장이 보여주는 상담 판매의 진가",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "SHISEIDO"
+     ]
     },
     {
      "title": "資生堂、ザ・ギンザ誕生25周年記念の最高峰美容液を発売～朝夜各1本、6週間の集中ケアを提案",
@@ -5658,24 +5617,6 @@
       "Meiji"
      ],
      "title_ko": "메이지와 웰나이즈, 질내 유익균 보충제 락토미를 2026년 9월 10일 출시 예정"
-    },
-    {
-     "title": "明治が北海道十勝ブランドのヨーグルト刷新 新乳酸菌採用でミルク感向上、 キャラメル風味も登場",
-     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nVTJlNGhRNjNrT1lFSDByT0V5NndtVGhlbThrZWN5WU5JUmZtd29EU1Z2QnFJaFZfcXJuYlBmWWRYczRJTkhMemREaGFEWGNZ?oc=5",
-     "source": "風傳媒",
-     "date": "2026-09-30T07:00:00+00:00",
-     "image_tries": 3,
-     "image": "",
-     "ing": [
-      "프로바이오틱스"
-     ],
-     "form": [],
-     "ev": [],
-     "brands": [
-      "Meiji"
-     ],
-     "domain": "japan.storm.mg",
-     "title_ko": "메이지가 홋카이도 도카치 브랜드 요거트를 리뉴얼. 새로운 유산균을 채택하여 우유 맛 향상, 카라멜 맛도 등장"
     }
    ]
   },
@@ -5705,6 +5646,22 @@
    "name": "Grape King",
    "country": "tw",
    "articles": [
+    {
+     "title": "葡萄王11月受惠代工需求強勁、上海事業體多元佈局 營收月增37.32%",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yY2tjREZsWmhGYkhzSFUwQS01MGE1bnplVkw3X0dxVVZYczZzdTB4YVJCbFRaZlZQZXQtOEJGYlBzUTdYUFBFS183ZjhoeXdGVWc?oc=5",
+     "source": "蕃新聞",
+     "domain": "n.yam.com",
+     "date": "2026-12-29T02:05:01+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "그레이트 월드, 11월 OEM 수요 호조 및 상하이 사업부의 다각화된 포트폴리오에 힘입어 월 매출 37.32% 증가",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "Grape King"
+     ]
+    },
     {
      "title": "葡萄王集團不到一個月兩度受委外廠商資安事件波及，子公司葡眾接獲統一資訊通知，加密會員資料遭異常存取",
      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9yZXZPeFp1NnRNSjhUWGpNZUVHY01vVFJlZmpRdzJOS2l5cXd6aGpscXFEYkVSQWNiczc2NFVKSGpzdXVXRjVxNXJJMFo?oc=5",
@@ -6079,7 +6036,7 @@
      "source": "UDN",
      "domain": "udn.com",
      "date": "2026-10-12T07:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "葡萄王 매출/9월 월간 2.87% 증가 OEM, 자체 브랜드, 상하이 사업체 모두 전년 대비 회복",
      "ing": [],
