@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:25:52.089608+00:00",
+ "updated": "2027-01-01T22:23:25.454761+00:00",
  "countries": {
   "global": {
    "name": "글로벌·종합",
@@ -175,7 +175,7 @@
      "source": "세계일보",
      "domain": "segye.com",
      "date": "2026-12-31T08:53:59+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -188,6 +188,19 @@
      "source": "미래경제",
      "domain": "mirae-biz.com",
      "date": "2026-12-31T00:00:00+00:00",
+     "image_tries": 2,
+     "image": "",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
+     "title": "에이지엣랩스 올더뮤, ‘딥글로우’ 누적 판매 5000만 포 돌파…뮤신 기반 이너뷰티 사업 확대",
+     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DQVRpNXBuZ1NjT3J5MTRaSjlBQ3EtdUE1MGVpRnNHUklxWG91c19zdFNDRVJ0U1JBZ1V1bFg1b3JmTXF1eFZTUEVhUVVCbjg?oc=5",
+     "source": "벤처스퀘어",
+     "domain": "venturesquare.net",
+     "date": "2026-12-30T20:40:58+00:00",
      "image_tries": 1,
      "image": "",
      "ing": [],
@@ -201,7 +214,7 @@
      "source": "문화일보",
      "domain": "munhwa.com",
      "date": "2026-12-30T00:25:26+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -352,7 +365,7 @@
      "source": "스포츠경향",
      "domain": "sports.khan.co.kr",
      "date": "2026-12-22T05:01:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -1021,19 +1034,6 @@
      "ev": [],
      "brands": [],
      "domain": "widedaily.com"
-    },
-    {
-     "title": "동원F&B, 이너뷰티 시장 공략 강화…인플루언서 협업 제품 선봬",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE83dmFVbEFZZ1MxSW5iYmREblNJUVEtZnJzQmVCZjZfRFdLSTM0OVJ5c0pVRDVGaXotSFNLQ3Q3UkREWlFYRXVGczlZZ1pwTzVaMXRzZnBCTUU2NXMwN2pfeWRFUkJfQnJfZWduM0Zsb2lOZ9IBckFVX3lxTE83dmFVbEFZZ1MxSW5iYmREblNJUVEtZnJzQmVCZjZfRFdLSTM0OVJ5c0pVRDVGaXotSFNLQ3Q3UkREWlFYRXVGczlZZ1pwTzVaMXRzZnBCTUU2NXMwN2pfeWRFUkJfQnJfZWduM0Zsb2lOZw?oc=5",
-     "source": "메가경제",
-     "date": "2026-12-14T11:17:26+00:00",
-     "image_tries": 3,
-     "image": "",
-     "ing": [],
-     "form": [],
-     "ev": [],
-     "brands": [],
-     "domain": "m.megaeconomy.co.kr"
     }
    ]
   },
@@ -1046,7 +1046,7 @@
      "source": "문화일보",
      "domain": "munhwa.com",
      "date": "2026-12-30T00:25:26+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -1716,6 +1716,20 @@
    "name": "일본",
    "articles": [
     {
+     "title": "食と美容・健康をつなぎ、インナービューティーの新たな市場へ アイスタイル、ドットミー、エームサービス、三井物産が 戦略的提携「JAPAN FOOD BEAUTY ALLIANCE」を締結",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcjdLMzBtdEV1TVVVZkRTQTBaYkJza1ZlREtnQW5ydnA3R09seGhhNlFfR01vUHp6cTlHOWszbnU0SkFFYXFESkx5d0ZzdVBPNm5YTnhlWjN4SEFLZFhVZ1lHNllIcGtUNzFDaXZRTGNHTlFxXzF2VnNFTkliVWVkTWNDZTJLRVhk?oc=5",
+     "source": "北海道新聞デジタル",
+     "domain": "hokkaido-np.co.jp",
+     "date": "2026-12-30T23:40:49+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "식품과 뷰티·건강을 연결하여 이너 뷰티의 새로운 시장으로 아이스타일, 닷미, 에임서비스, 미쓰이물산이 전략적 제휴 'JAPAN FOOD BEAUTY ALLIANCE'를 체결",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": []
+    },
+    {
      "title": "【年末の断捨離】女性の家事・育児時間は、男性の約2倍。今年こそ「自分の後回し」を手放しませんか？エステオーナー発の美容サプリが年末年始キャンペーン",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2bmxGcDJNTksyM2NvVU5HNmhDcjlFczIzN3NqaDJsbjQtU283cnhucFRKS0JZSVJ6TkNHTWFlemhPQjNzRDJCX21ZTktkX005LWo3bVFscUg3VmRuZ1RjRGFFM0hpWHRSSVJJ?oc=5",
      "source": "時事ドットコム",
@@ -1760,20 +1774,6 @@
       "DHC"
      ],
      "title_ko": "영양제와 스킨케어의 이중 접근법! DHC가 제안하는 '내외 콜라겐 미용'으로 탄력 있는 피부를 완성하세요."
-    },
-    {
-     "title": "食と美容・健康をつなぎ、インナービューティーの新たな市場へ アイスタイル、ドットミー、エームサービス、三井物産が 戦略的提携「JAPAN FOOD BEAUTY ALLIANCE」を締結",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wNVRoYWxyc00zMXY1bVNUVTJ5S2Q3RjFUbi1wOG5Dc3h1dUw1VFhrYy14OUtXb3FXbHZpdURRNUlHdHBZUEl1MFFjNnpVUWp4WVhQQ0lBMHVIaUEtS2RzMEVKQnE3aE0tbHZpUVVsU0RkWENMNnF2Nm9uNWF2VWc?oc=5",
-     "source": "AGARA 紀伊民報",
-     "domain": "agara.co.jp",
-     "date": "2026-12-22T00:36:18+00:00",
-     "image_tries": 3,
-     "image": "",
-     "ing": [],
-     "form": [],
-     "ev": [],
-     "brands": [],
-     "title_ko": "식품과 뷰티·건강을 연결하여 이너 뷰티의 새로운 시장으로 아이스타일, 닷미, 에임서비스, 미쓰이물산이 전략적 제휴 'JAPAN FOOD BEAUTY ALLIANCE'를 체결"
     },
     {
      "title": "바른데이, 큐텐 재팬·쇼피 입점 추진… 일본·동남아 이너뷰티 시장 공략",
@@ -2144,7 +2144,7 @@
      "source": "코스인코리아닷컴",
      "domain": "cosinkorea.com",
      "date": "2026-11-12T08:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -3623,7 +3623,7 @@
      "source": "바이오타임즈",
      "domain": "biotimes.co.kr",
      "date": "2026-12-31T00:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -3638,7 +3638,7 @@
      "source": "스타데일리뉴스",
      "domain": "stardailynews.co.kr",
      "date": "2026-12-31T00:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "ing": [],
      "form": [],
@@ -3655,7 +3655,7 @@
      "source": "국제뉴스",
      "domain": "gukjenews.com",
      "date": "2026-12-30T00:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -3672,7 +3672,7 @@
      "source": "CWN",
      "domain": "cwn.kr",
      "date": "2026-12-30T00:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -3702,7 +3702,7 @@
      "source": "세계비즈",
      "domain": "segyebiz.com",
      "date": "2026-12-14T08:00:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -3951,7 +3951,7 @@
      "source": "Whole Foods Market",
      "domain": "wholefoodsmarket.com",
      "date": "2026-12-29T16:07:36+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [
       "콜라겐"
@@ -4033,6 +4033,24 @@
    "name": "OLLY",
    "country": "us",
    "articles": [
+    {
+     "title": "OLLY - Benefit-led gummy supplements",
+     "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE5CYUhad2pWOFFwTlVxMjl0VFQxeDdfeGMtWVV5bEtjQUJtdjhFaHJxWklsOVQ1RU9sdWdtOQ?oc=5",
+     "source": "yespress.io",
+     "domain": "yespress.io",
+     "date": "2027-01-01T14:41:55+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "OLLY - 효능 중심의 젤리형 보충제",
+     "ing": [],
+     "form": [
+      "젤리"
+     ],
+     "ev": [],
+     "brands": [
+      "OLLY"
+     ]
+    },
     {
      "title": "How Unilever’s OLLY became the No.1 US gummy supplement brand",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZTVNSkJ1ZmdYcXFGak83REdNVjdwdmNBdWJlZEZaZlVFQVlNemF5OFJwVEpZRUZhbVJzb0ZUQnJJbHBWTEF6MFRZdlNXVVk5SWRaU0drRTJMZXRBUWRxYjhCcnJSVGROWThmX09DZ1pzRm1WZnhtU0w0M0I2Q3gxZzNOUDhDY0NyV1c0MWtxd1cya3ZoVEFFSGRjclNnUWdOcTk0ZlRRelRuX0U?oc=5",
@@ -4411,6 +4429,22 @@
      ]
     },
     {
+     "title": "汤臣倍健释放企稳回升信号",
+     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56bXdkNHpYaEpTSGF3VXZtaUdHTTVLeURGNmR0Z3pHaHAxZ3dPdUlyYW1GNm1LSGZKdjJ4MzVJU19OelVFUHRCbDdXZnMySVpja3c5SU9rblczVHVMdVZNMHpibUFoUWg1YjFUcHVnTQ?oc=5",
+     "source": "新浪财经",
+     "domain": "cj.sina.cn",
+     "date": "2026-12-03T08:00:00+00:00",
+     "image_tries": 1,
+     "image": "",
+     "title_ko": "톰슨(汤臣倍健)이 안정화 및 회복 신호 발신",
+     "ing": [],
+     "form": [],
+     "ev": [],
+     "brands": [
+      "BY-HEALTH"
+     ]
+    },
+    {
      "title": "汤臣倍健：东吴证券、创钰投资等多家机构于11月16日调研我司",
      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4eU12RDJWMVozY0VMc1lqSTZ6QTJtUzRCMFBNZkVWSmtveDZHMXhuOXNxU2FPTjNQbFRqMVNpUUVaODJ0Ykw4SG1IbVMxczNvM2dKc3ZnQ3luQWY4NmRsNw?oc=5",
      "source": "证券之星",
@@ -4488,7 +4522,7 @@
      "source": "经济观察网",
      "domain": "eeo.com.cn",
      "date": "2026-12-25T02:54:02+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "장 건강부터 스포츠 영양까지, 원더랩(WONDERLAB)은 지난난대학교와 함께 스포츠 성과 및 신체 미생물 공동 연구 센터를 설립합니다.",
      "ing": [],
@@ -4592,7 +4626,7 @@
      "source": "TradingView",
      "domain": "fr.tradingview.com",
      "date": "2026-10-22T07:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "옌쯔우(01497.HK), 10월 22일 292,500홍콩달러를 들여 5만 주를 자사주 매수",
      "ing": [],
@@ -5191,7 +5225,7 @@
      "source": "ｄメニューニュース",
      "domain": "topics.smt.docomo.ne.jp",
      "date": "2026-12-30T06:15:00+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -5227,7 +5261,7 @@
      "source": "au Webポータル",
      "domain": "article.auone.jp",
      "date": "2026-12-22T08:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "영양제와 스킨케어의 이중 접근법! DHC가 제안하는 '내외 콜라겐 미용'으로 탄력 있는 피부를 완성하세요.",
      "ing": [
@@ -5736,7 +5770,7 @@
      "source": "vocus.cc",
      "domain": "vocus.cc",
      "date": "2026-12-07T08:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "【프로바이오틱스 추천】대만 프로바이오틱스 5종 비교: 다옌 생물의학, BHK's, 분말 포장 캡슐 구매 가이드! ｜일야서 - 방격자",
      "ing": [
@@ -5763,7 +5797,7 @@
      "source": "工商時報",
      "domain": "ctee.com.tw",
      "date": "2026-12-31T09:06:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "葡萄王康貝特, 대만맥주와 손잡고 클래식한 이종 콜라보로 새로운 맛을 선보이다 - 상정",
      "ing": [],
@@ -5781,7 +5815,7 @@
      "source": "NOWnews今日新聞",
      "domain": "nownews.com",
      "date": "2026-12-31T07:18:02+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "특별 기획/그레이트 월드 컴뱃×타이완 비어 콜라보 신제품 출시! 클래식한 대만 맛으로 새로운 매력을 선보이다| 비즈니스 뉴스",
      "ing": [],
@@ -5897,7 +5931,7 @@
      "source": "富聯網",
      "domain": "ww2.money-link.com.tw",
      "date": "2026-12-11T08:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "《바이오의료주》 그라비올라 OEM 사업 호조",
      "ing": [],
@@ -6243,7 +6277,7 @@
      "source": "CSR@天下",
      "domain": "csr.cw.com.tw",
      "date": "2026-12-23T13:16:56+00:00",
-     "image_tries": 2,
+     "image_tries": 3,
      "image": "",
      "ing": [],
      "form": [],
@@ -6309,7 +6343,7 @@
      "source": "工商時報",
      "domain": "ctee.com.tw",
      "date": "2026-12-17T08:00:00+00:00",
-     "image_tries": 1,
+     "image_tries": 2,
      "image": "",
      "title_ko": "포모사 생의학 '2 in 1 신속 진단 키트'가 국가 품질 마크 및 대만 엑설런스 어워드에서 2관왕을 차지했으며, 누적 판매 실적이 수백만 개를 돌파했습니다.",
      "ing": [],
